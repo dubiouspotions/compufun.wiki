@@ -27,11 +27,11 @@ The game draws three pictures, called buffers, and puts them together in the win
 | --- | --- | --- |
 | **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View the sharp screen buffer on the 3D monitor |
 | **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
-| **Screen buffer** | 800 × 600, fixed | the Win95 desktop of the customer's computer |
+| **Screen buffer** | 1280 × 960, fixed | the Win95 desktop of the customer's computer |
 
 ```mermaid
 flowchart LR
-  screen["screen buffer<br>800 x 600<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
+  screen["screen buffer<br>1280 x 960<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
   world -->|scaled up, 4 x in 1080p| main["main buffer<br>the window<br>UI on top"]
   screen -->|Screen View: on the 3D screen, 1 x in 1080p| main
 ```
@@ -125,7 +125,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | Resource | One file per | What it holds | Folder |
 | --- | --- | --- | --- |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture | `Godot/people/<name>/` |
-| `Customer` | customer | the person, the name in the game, the dialogue, the computer, the problems | `Godot/customers/` |
+| `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colours of the shirt and the trousers | `Godot/customers/` |
+| `Conversation` | conversation | an id, the lines (text and portrait pose), the replies of the player | in the `Customer` file |
 | `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, and the repair steps for hardware and for software | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
@@ -133,7 +134,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 Rules:
 
 - **CompufunDB is made from the problems.** The CompufunDB screen lists each `Problem`: its symptoms and its repair steps. So the database text is never a second copy that can be out of date.
-- **The dialogue** starts as lines in the `Customer` resource: what the customer says and the replies. If that is too slow to write, we choose a dialogue tool then.
+- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time, and then the player picks a reply. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
+- **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
 - **Text that the player reads is in the data**, not in the scenes or the code.
 - **The days are the one shared list.** The person who owns the story edits the `Day` files. Everyone else adds customers and problems as new files.
 
@@ -154,9 +156,9 @@ Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post
 
 Another developer designs and builds the Win95 interface ([[Win95 interface]]). This page only says where it plugs in:
 
-- **Where:** `win95/desktop.tscn` runs in the screen buffer (800 × 600). One desktop shows in two places:
+- **Where:** `win95/desktop.tscn` runs in the screen buffer (1280 × 960). One desktop shows in two places:
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of the screen buffer, so the desktop is live in the room and gets the PSX look.
-  - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 800 × 600 (1 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
+  - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 1280 × 960 (1 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
 - **Why two places:** in the world buffer (480 × 270), the 3D monitor is too small to read the desktop or to click it with precision.
 - **In:** the `Computer` of the current customer. Its Win95 setup (theme, background, icons, emails, files, apps, settings) is a sub-resource that the Win95 developer defines.
 - **Out:** a signal when the player fixes a software problem, with the problem.
@@ -228,6 +230,7 @@ Godot/               the Godot project: everything the game loads
   ui/                loading screen, dialogue overlay, post-it, CompufunDB, screen view, debug menu, F9 screen, theme.tres
   ui/logos/          the CompuFun logos (the loading screen, the boot splash, the sign in the shop)
   win95/             the Win95 interface (the Win95 developer's folder)
+  addons/dialogue_editor/  the Dialogue tab in the editor
 feedback/            the F9 reports (outside Godot, so Godot does not import them)
 tools/               scripts; sync-wiki.sh clones or pulls this wiki into wiki/
 wiki/                this wiki, cloned by tools/sync-wiki.sh (ignored by the repo)
@@ -246,7 +249,7 @@ Main (Node)                              the main buffer: the window
 │  ├─ the UI screens
 │  └─ ScreenView (screen_view.tscn: follows the 3D screen, fades in for the Screen View)
 │     └─ SubViewportContainer
-│        └─ SubViewport (800 × 600)      the screen buffer: updates always, embeds sub-windows
+│        └─ SubViewport (1280 × 960)     the screen buffer: updates always, embeds sub-windows
 │           └─ win95/desktop.tscn
 ├─ DebugMenu (CanvasLayer, F2)
 └─ Feedback (CanvasLayer, on top of everything)
@@ -271,10 +274,10 @@ Do not change these without the team:
 ## Decisions to make
 
 1. **Customers in 3D?** The README says customers are 2D cut-outs only. This page suggests both: a 3D body with the face texture walks in, and the portrait shows when they talk. The fallback is a flat cut-out that walks in.
-2. **Buffers, for now:** we design for 1080p: the main buffer 1920 × 1080, the world buffer 480 × 270 (4 ×) and the screen buffer 800 × 600 (1 ×). **Later:** other window sizes and the itch.io frame size. 480 × 270 does not scale by a whole number into 1280 × 720; 640 × 360 does.
+2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 1280 × 960 (see "Screen and look").
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
 4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
-5. **Dialogue:** lines in the `Customer` resource first, or a dialogue tool from the start?
+5. **Decided:** the dialogue is our own `Conversation` resources in the `Customer` file, with our own Dialogue tab in the editor, and no addon (see "Content data").
 6. **F9:** only Bug and Idea?
 7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
 8. **Save game:** do we save between days, or does a play-through take one sitting?
