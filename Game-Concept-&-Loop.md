@@ -1,1 +1,53 @@
-Welcome to the humanerror wiki!
+# Game Concept & Game Loop
+
+## Concept
+
+The player runs a small retro computer repair shop named CompuFun: customers bring in broken PCs, the player figures out what is wrong, fixes the hardware or the software, and calls the customer back to pick it up.
+
+The game is played from a fixed point of view inside the shop. The player turns between a few static views (storage, counter, work computer) and zooms into close-up views to work on a machine or use its screen. 
+
+- **Setting:** a single repair shop, Windows 95-era hardware and software. 
+- **Core fantasy:** being the person who understands the machine and can make it work again. 
+
+**TODO: ADD INFO / CONCEPT ABOUT THINGS GETTING DARKER / CONFUSING**
+
+## Shop views (rooms)
+
+The shop is three side-by-side views the player turns between, plus three close-up views reached by clicking objects in them.
+
+| View | Type | What the player sees | What the player does | How to get there |
+| --- | --- | --- | --- | --- |
+| **Main View** | Hub | The counter where customers stand and leave their computers | Talks to customers; clicks a computer box on the counter to start working on it | Start view; turn back from the left or right view |
+| **Left View (Storage)** | Side view | Storage shelves and an old computer with keyboard | Presumably picks spare parts for hardware swaps | Turn left from the Main View |
+| **Right View (Work Computer)** | Side view | Desk with the shop's own work computer ("if this, then" on screen) | Opens the Company Database | Turn right from the Main View |
+| **Workview** | Close-up | The customer's computer case on the bench, with a post-it note | Removes the outer shell (ytterskal) and swaps up to 3 exchangeable hardware parts | Click the computer box on the counter |
+| **Screen View** | Close-up | A Windows 95-style desktop on a monitor | Boots the customer's computer and fixes software issues in Windows | Click the monitor to zoom in ("click to zoom") |
+| **Company Database** | Screen / reference | A list of issues on the left, the matching fix on the right (e.g. "remove fan, replace fan") | Looks up which combination of issues leads to which fix | Click the screen of the work computer in the Right View |
+
+The **post-it note** on the computer acts as the repair ticket: it shows the basic issue (e.g. "Sound not working") and gets a checkbox ticked when the job is done.
+
+## Customer dialogue overlay
+
+When a customer is at the counter, a dialogue overlay is laid over the Main View.
+
+- The customer character stands to the right, facing the player.
+- A large text box shows what the customer says.
+- Below it, the player picks from a small set of reply options (two in the sketch).
+- The dialogue is how the player learns the issue. What the customer describes is the first clue to the diagnosis.
+
+## Basic game loop
+
+Each customer is one loop: listen, diagnose with the database, fix the hardware or the software, then call the customer to pick up.
+
+&#91;embedded content: basic game loop · 5 steps, 1 branch\]
+
+The database lookup is the core decision. It tells the player which fix to do, and the fix type decides which close-up view they work in.
+
+1. **Customer enters** (Main View). A dialogue helps the player understand the issue.
+2. **Customer puts the computer on the counter.** The basic issue is written on a post-it stuck to the computer.
+3. **Player checks the Company Database** (Right View). A certain combination of issues points to a specific fix.
+4. **Player fixes the computer**, either:
+   - **Hardware** (Workview): open the shell and exchange a part.
+   - **Software** (Screen View): connect the computer to the screen, boot it and fix it in Windows.
+   - When it is fixed, the player ticks the checkbox on the post-it.
+5. **Call the customer on the phone.** This is only possible once the post-it is ticked. The customer comes back and picks up the computer, and the next customer can come in.
