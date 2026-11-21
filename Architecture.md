@@ -181,7 +181,7 @@ Several computers can be in the shop at the same time (decided in #12):
 - **The phone calls the customer of the oldest finished computer.** A click on the phone plays the sound of a receiver; there is no talk on the phone. The customer comes to the shop at once, and the pickup conversation starts as usual.
 - **Each computer has its own post-it**, with a short note of its problem, so the player can tell the jobs apart. On a finished computer, the post-it shows a green check and "call customer for pickup".
 - **The player clicks a computer to focus it**, for a hardware fix.
-- **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested.
+- **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 
 One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
 
@@ -247,4 +247,4 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 8. **Save game:** do we save between days, or does a play-through take one sitting?
 9. **Decided:** this page keeps the design and the "how to add content" steps. The repo's `docs/architecture.md` keeps the code layout (the folders, the main scene tree, the load-bearing settings) and links here, so a code change carries its layout. Agents load both at the start of each session (`AGENTS.md`).
 10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
-11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?); where the screen stands, and what it shows with no computer connected.
+11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?).
