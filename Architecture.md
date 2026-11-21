@@ -185,16 +185,23 @@ For now, F9 is only for us: it works in a debug run from the editor, not in the 
 1. The game stops and shows a screenshot.
 2. Draw on the picture: circle or underline the thing that you mean. You can draw more than one mark. Ctrl+Z (Cmd+Z) removes the last mark, and Clear removes all of them.
 3. Type a note.
-4. Choose **Bug** or **Idea**. Esc cancels.
+4. Keep **Send to GitHub** ticked (the default) or untick it.
+5. Choose **Bug** or **Idea**. Esc cancels.
 
 The game saves one folder per report, with the time and your name: `feedback/2026-11-21_14-05-33_pierre/`. The name is the first word of `git config user.name`, in lowercase ASCII.
 
 - `shot.png`: the screenshot, with the marks on it.
 - `report.json`: the note, the kind, the marks (their points and bounds), the `Game` state (day, customer, problem, post-it, view), the room, the camera, the open UI screens, the git commit and the OS. For each mark, it also holds the node at the centre of the mark (the hotspot or the UI control), so we know which thing you meant.
 
-The folder goes in the repo, in `feedback/`. Commit it. Each report has its own folder, so reports never cause a merge conflict.
+**The report becomes a GitHub issue.** With Send to GitHub ticked, the game sends the report in the background while you play on, through the GitHub CLI (`gh`):
 
-From a report to a task: a report becomes an issue on the [Human error board](https://github.com/orgs/dubiouspotions/projects/4), with the label `feedback` and a link to the report folder. You or your agent make the issue.
+1. The screenshot (a JPG, 1280 px wide) goes to the branch `feedback`. CI does not build that branch. The game makes the branch from the default branch the first time.
+2. The issue gets the label `feedback`. Its title is `[Bug]` or `[Idea]` and the first line of the note. Its text has the screenshot, a table of the state and the build, and the full `report.json`.
+3. The issue joins the [Human error board](https://github.com/orgs/dubiouspotions/projects/4).
+
+The game then shows "Issue #12 created", or why the send failed. Each person needs `gh` and one login: `gh auth login`, then `gh auth refresh -s project` for the board (see `docs/working-together.md`). The repo is public, so the issues and the screenshots are public.
+
+The `feedback/` folder stays as a local backup, also when the send fails. Git ignores it.
 
 ## Folders
 
