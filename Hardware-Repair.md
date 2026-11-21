@@ -20,7 +20,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 ## A repair, step by step
 
 1. Click the computer on the counter to focus it. The Workview looks at it.
-2. In the Workview the computer stands, with a screwdriver on the counter beside it. Click the screwdriver: the computer switches off and tips onto its side, the side panel up, and a dashed outline of the screwdriver stays where it lay. The computer stays lying, and off, in every view until you click that outline, which works once the side panel is on with both screws in (#69, #76). Its post-it stays on the front (#68). Click the panel's two screws: the screwdriver turns each one out. Then click the panel to lift it off; it leans against the back of the case (#79). A computer that is on does not open.
+2. In the Workview the computer stands, with a screwdriver on the counter beside it. Click the screwdriver: the computer switches off and tips onto its side, the side panel up, and a dashed outline of the screwdriver stays where it lay. The computer stays lying in every view until you click that outline, which works once the side panel is on with both screws in (#69, #76). Its post-it stays on the front (#68). Click the panel's two screws: the screwdriver turns each one out. Then click the panel to lift it off; it leans against the back of the case (#79). A computer that is on does not open.
 3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67).
 4. With a part in your hand, you can click a place, or drag the part from your hand onto it (#74):
    - click its empty place: the part goes in;
@@ -37,7 +37,7 @@ The problem names the broken part (Dust Overheat: the fan). The hardware is fixe
 
 A computer with an empty place does not switch on, except that one RAM module is enough: the BIOS then counts half the memory.
 
-A computer can run open (decided 2026-11-21), so the player can test a part, such as a RAM module, without screwing the panel on. Nothing comes out or goes in while it runs.
+A lying computer can be switched on again with its red button, even open (decided 2026-11-21), so the player can test a part, such as a RAM module, without screwing the panel on or standing it up. Nothing comes out or goes in while it runs.
 
 ## The storage room
 
