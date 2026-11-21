@@ -196,7 +196,7 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 
 | Step ([[Game Concept & Loop]]) | What does it |
 | --- | --- |
-| 1. A customer enters | the room moves the customer along the path; the dialogue overlay opens |
+| 1. A customer enters | the room moves the customer along the path, carrying their computer; the dialogue overlay opens |
 | 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text |
 | 3. The player checks CompufunDB | the CompufunDB screen, in the Right View |
 | 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks that computer's post-it |
