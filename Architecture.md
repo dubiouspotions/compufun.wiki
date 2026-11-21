@@ -196,7 +196,7 @@ Several computers can be in the shop at the same time (decided in #12):
 - **The player ends the day** by clicking the "Open" sign in the shop window and confirming. The sign works only after all of the day's customers have come in and left. The evening fades to black, "DAY N" shows, and the next day starts in the morning; after day 7 the week ends (#47).
 - **No cart.** The computers wait on the counter.
 - **The customer leaves** when the conversation is done and the player has the job. The customer comes back only when the player calls.
-- **The phone calls the customer of the oldest finished computer.** A click on the phone plays the sound of a receiver; there is no talk on the phone. The customer comes to the shop at once, and the pickup conversation starts as usual.
+- **The player picks whom to call.** A click on the phone lists the computers on the counter; the player calls the customer of a fixed one, says it is ready, and hangs up (`ui/phone_call.tscn`, a whitebox for now). Then the customer comes to the shop at once, and the pickup conversation starts as usual.
 - **Each computer has its own post-it**, with a short note of its problem, so the player can tell the jobs apart. On a finished computer, the post-it shows a green check and "call customer for pickup".
 - **The player clicks a computer to focus it**, for a hardware fix.
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player drags the cable's plug onto a computer to connect it (dragging it off disconnects) and starts it (#16, #35). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
@@ -212,7 +212,7 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 | 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text; the customer turns and walks back out to the alley, and the next customer can come in only after they have left |
 | 3. The player checks CompuFunDB | `compufun_db/compufun_db.tscn` in the screen buffer of the work computer, in the Right View |
 | 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; a fixed computer is ready for pickup at once, and its post-it shows the green check |
-| 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer of the oldest one; CompuFunDB is offline during the call (the land-line cuts the modem); the customer comes back at once, takes the computer and carries it out |
+| 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer whom the player picks, until they hang up; CompuFunDB is offline during the call (the land-line cuts the modem); the customer comes back at once, takes the computer and carries it out |
 
 The `Game` state is also what the F9 report saves.
 
