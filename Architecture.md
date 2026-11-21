@@ -56,7 +56,7 @@ A script can make the first version of a room, for example a greybox. Three rule
 
 We photograph ourselves. Each person gives two pictures:
 
-1. **The portrait**: the cut-out picture of the customer in the dialogue overlay, visual-novel style. A person can have more than one pose.
+1. **The portrait**: the cut-out picture of the customer in the dialogue overlay, visual-novel style. Every person is photographed in the same eight poses: `neutral`, `happy`, `angry`, `problem`, `thinking`, `irritated-1`, `irritated-2` and `irritated-3`. Each line of dialogue picks one. The list is `Person.POSES` in the code.
 2. **The face texture**: a square picture on the face of the 3D customer who walks from the door to the counter.
 
 ```mermaid
