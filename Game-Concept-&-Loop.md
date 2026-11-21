@@ -21,7 +21,7 @@ The shop is three side-by-side views the player turns between, plus three close-
 | **Storage View** | Close-up | The storage shelves, one box per part | Takes a new part from a box | Click the storage door in the Left View |
 | **Workview** | Close-up | The customer's computer case on the bench, with a post-it note | Removes the side panel and swaps the parts: motherboard, CPU, fan, GPU and hard drive ([[Hardware Repair]]) | Click the computer box on the counter |
 | **Screen View** | Close-up | A Windows 95-style desktop on a monitor | Boots the customer's computer and fixes software issues in Windows | Click the monitor to zoom in ("click to zoom") |
-| **CompuFunDB** | Screen / reference | A DOS database in the style of dBase, in the CompuFun colours, in three columns: the customers, the symptoms, the repairs | Picks a customer (each computer on the counter is a row, with the customer's name and the issue they reported), marks the symptoms that match (some symptoms are hidden), then ticks off the repairs as they are done | Click the screen of the work computer in the Right View |
+| **CompuFunDB** | Screen / reference | A DOS database in the style of dBase, in the CompuFun colours, in three columns: what the customer reported, what to check, what to fix | Picks a reported issue (each computer on the counter is a row, entered automatically), checks the computer for the things listed and marks what is wrong (some checks are hidden), then ticks off the fixes as they are done | Click the screen of the work computer in the Right View |
 
 The **post-it note** on the computer acts as the repair ticket: it shows the basic issue (e.g. "Sound not working") and gets a checkbox ticked when the job is done.
 
@@ -44,7 +44,7 @@ The database lookup is the core decision. It tells the player which fix to do, a
 
 1. **Customer enters** (Main View). A dialogue helps the player understand the issue.
 2. **Customer puts the computer on the counter.** The basic issue is written on a post-it stuck to the computer.
-3. **Player checks CompuFunDB** (Right View). The player picks the customer, whose computer and reported issue are already entered, and marks the symptoms that match; the symptom list also tells them what to look for. A certain combination of symptoms points to a specific fix, and CompuFunDB lists its repairs. The player ticks each repair once done.
+3. **Player checks CompuFunDB** (Right View). What the customer reported is already entered, one row per computer. The player picks it, and CompuFunDB lists what to check for that report. The player checks the computer and marks what is wrong. A certain combination of what is wrong points to a specific fix, and CompuFunDB lists its steps. The player ticks each step once done.
 4. **Player fixes the computer**, either:
    - **Hardware** (Workview): open the shell and exchange a part.
    - **Software** (Screen View): connect the computer to the screen, boot it and fix it in Windows.
