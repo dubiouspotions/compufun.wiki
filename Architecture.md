@@ -63,7 +63,7 @@ The first build tested the structure and the loop with grey boxes. The placehold
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
 - **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
-- **Not in it yet:** the warp, sound, the hardware parts on the shelf, and the portraits in the dialogue. The Workview has a placeholder panel for the hardware fix.
+- **Not in it yet:** the warp, sound other than the voices, the hardware parts on the shelf, and the portraits in the dialogue. The Workview has a placeholder panel for the hardware fix.
 
 ## Rooms and views
 
@@ -126,7 +126,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | Resource | One file per | What it holds | Folder |
 | --- | --- | --- | --- |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait | `Godot/people/<name>/` |
-| `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers | `Godot/customers/` |
+| `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers, the voice | `Godot/customers/` |
 | `Conversation` | conversation | an id, the lines (text and portrait pose) | in the `Customer` file |
 | `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, and the repair steps for hardware and for software | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
@@ -137,6 +137,7 @@ Rules:
 - **CompufunDB is made from the problems.** The CompufunDB screen lists each `Problem`: its symptoms and its repair steps. So the database text is never a second copy that can be out of date.
 - **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet: they come with the choices, flags and branches. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
 - **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
+- **Voices:** [Chimera](https://www.chimera.audio/), a speech synthesizer (MIT), speaks each line in the customer's voice: male, female or child. `voices/render_voices.gd` renders one WAV per line into `Godot/voices/`. The file name is a hash of the voice and the text, so the text stays the one fact: an edited line never plays old audio, it is silent until the next render. The dialogue overlay plays the file when it shows the line.
 - **Text that the player reads is in the data**, not in the scenes or the code.
 - **The days are the one shared list.** The person who owns the story edits the `Day` files. Everyone else adds customers and problems as new files.
 
