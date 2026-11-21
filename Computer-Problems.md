@@ -70,13 +70,14 @@ Software:
 ### Perceived issue: Computer doesn't start - just a bunch of text
 ### Symptom locations: Hardware
 ### List of symptoms: 
-- Error message when booting "Boot Disk in A:" (Replace with actual erro message)
+- Error message when booting "Non-System disk or disk error
+Replace and press any key when ready"
 - Diskette in Diskdrive
 
 ### Repair solution: 
 Software:
 1. Click eject button for diskette drive
-2. Start computer without disk in A: drive
+2. Turn off and on computer without disk in A: drive
 
 ## Shortname: Noimages
 ### Perceived issue: Can't open images
