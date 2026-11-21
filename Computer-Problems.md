@@ -76,3 +76,14 @@ Software:
 Software:
 1. Go to programs
 2. Add ".exe" back to image editor program
+
+## Shortname: NoClippy
+### Perceived issue: Clippy has dissapeared
+### Symptom locations: Corruption
+### List of symptoms: 
+- when opening office programs, the frame (postit) where clippy normally resides is empty.
+- Computer has been in shop earlier
+- Not Cambion version of windows
+
+### Repair solution: 
+ERROR - No solution.
