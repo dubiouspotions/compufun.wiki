@@ -59,7 +59,7 @@ ACTIVIST GUY
 
 ### Morning
 OLD DUDE
-[[Day 2 Morning]]
+[[Day 2 Morning]] EXACT SAME ISSUE AS FIRST VISIT
 
 ### Noon
 NICE LADY (GENPOP)
@@ -96,7 +96,7 @@ ATTRACTIVE GUY (GENPOP)
 [[Day 4 Noon]]
 
 ### Evening
-
+YOUNG ENTEREPRENEUR (leave computer)
 [[Day 4 Evening]]
 
 
@@ -104,40 +104,44 @@ ATTRACTIVE GUY (GENPOP)
 (Late Corruption signs starts)
 
 ### Morning
+HAT GUY
 [[Day 5 Morning]]
 
 ### Noon
+
 [[Day 5 Noon]]
 
 ### Evening
+
 [[Day 5 Evening]]
 
 
 ## Day 6
 
 ### Morning
+YOUNG ENTREPENEUR (DELETION EVENT)
 [[Day 6 Morning]]
 
 ### Noon
-Young Entrepreneur (DELETION EVENT)
+HAT GUY
 [[Day 6 Noon]]
 
 ### Evening
-Activist Guy
+ACTIVIST GUY
 [[Day 6 Evening]]
 
 
 ## Day 7
 
 ### Morning
-
+SKATER BRO (CORRUPTED)
 [[Day 7 Morning]]
 
 ### Noon
-
+OLD DUDE
 [[Day 7 Noon]]
 
 ### Evening
-Office Girl (REPLACE FOR YOUNG ENTREPRENOUR IF NOT DELETED)
+OFFICE GIRL (REPLACE FOR YOUNG ENTREPRENOUR IF NOT DELETED)
 [[Day 7 Evening]]
 Space and Time Bluescreens
