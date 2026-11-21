@@ -17,11 +17,14 @@ Behind the scenes (Not directly presented to player - Narrative for internal con
 
 A previously unknown version of Win95 (Build 4.06.6612 "cambion") is showing up more and more on customers computers. 
 This version is not part of any known builds from Microsoft.
-Not one customer can (easily) recall how or when they received and installed this version and require deep prodding to even remember that they have done it.
-On a software level Win95 "Cambion" doesn't seem to differ from other builds (Creative Question - "In what hard to notice ways does it differ when using OS?"
-It is however a living entity that has one prime directives - Change the physical world by being installed and to be used.
-People that has used the cambion build and loose access to it will over time change to be more and mote driven to use the OS again.
+Not one customer can (easily) recall how or when they received and installed this version and they require deep prodding to even remember that they have done it.
+On a software level Win95 "Cambion" doesn't seem to differ from other builds (Creative Question - "In what hard to notice ways does it differ when using OS?")
+The truth is that this build of Win95 has become sentient. Cambion is driven by one prime directives - "Perfect" the physical world by remaking it in it's own image. Cambion gets the power to do this by hijacking the minds of it's users. It is driven to being installed in more users and to be used by more minds.
+
+People that has used the cambion build doesn't show any signs of problems first. But after loosing access to it they will over time change to be more and mote driven to use the OS again. The speed of this is different between person to person, but as a baseline: 
+Day one - no issue. Day two - Wonder about computer status. Day 3 - Start to obsess about computer. Day 4 - Feel a physical need to get computer back.
 They will also start getting a urge to contact other people and remind them to update their OS.
+
 When Cambion is installed on a computer it will slowly and incrementally warp reality around the computer to more mimic the perfect esthetic - Win95.
 
 Will the player find out about Win95 Cambion during the Temp-week and find a way to stop it? 
