@@ -1,23 +1,22 @@
 The support errand on [[Storyline]], day 1, evening. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Bad RAM
+### Perceived issue: Stops before Windows starts
+### Symptom locations: Hardware
+### Broken part: RAM, one of the two modules, in a random slot
+### List of symptoms: 
+- Memory test fails at startup
+  - How it shows: the BIOS memory test counts up, stops at the same point whichever module is bad, and says "Memory Test Fail"
+- Halts before Windows
+  - How it shows: "System Halted", until the computer is switched off
 
-### Perceived issue: (How customer is affected)
+Nothing on the modules shows which one is bad: the player finds it by swapping one and switching the computer on.
 
-### Symptom locations: (Hardware/software/Both/Corruption)
-
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
-
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
-
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+### Repair solution: 
+Hardware:
+1. Remove computer shell
+2. Swap one RAM module for a new one from storage
+3. Switch it on, case open: if the memory test passes, the module that came out was bad
+4. If the test still fails, put that module back and swap the other one
+5. Throw the bad module in the trash
+6. Remount shell
