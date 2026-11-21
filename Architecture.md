@@ -180,14 +180,14 @@ The `Game` state is also what the F9 report saves.
 For now, F9 is only for us: it works in a debug run from the editor, not in the published game. Press **F9** anywhere in the game. On a Mac laptop, press **fn+F9**.
 
 1. The game stops and shows a screenshot.
-2. Drag a box around the thing that you mean. You can drag more than one box. Ctrl+Z (Cmd+Z) removes the last box.
+2. Draw on the picture: circle or underline the thing that you mean. You can draw more than one mark. Ctrl+Z (Cmd+Z) removes the last mark, and Clear removes all of them.
 3. Type a note.
 4. Choose **Bug** or **Idea**. Esc cancels.
 
 The game saves one folder per report, with the time and your name: `feedback/2026-11-21_14-05-33_pierre/`. The name is the first word of `git config user.name`, in lowercase ASCII.
 
-- `shot.png`: the screenshot, with the boxes on it.
-- `report.json`: the note, the kind, the boxes, the `Game` state (day, customer, problem, post-it, view), the room, the camera, the open UI screens, the git commit and the OS. For each box, it also holds the node under the box (the hotspot or the UI control), so we know which thing you meant.
+- `shot.png`: the screenshot, with the marks on it.
+- `report.json`: the note, the kind, the marks (their points and bounds), the `Game` state (day, customer, problem, post-it, view), the room, the camera, the open UI screens, the git commit and the OS. For each mark, it also holds the node at the centre of the mark (the hotspot or the UI control), so we know which thing you meant.
 
 The folder goes in the repo, in `feedback/`. Commit it. Each report has its own folder, so reports never cause a merge conflict.
 
