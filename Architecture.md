@@ -89,7 +89,7 @@ A script can make the first version of a room, for example a greybox. Three rule
 
 We photograph ourselves. Each person gives two pictures:
 
-1. **The portrait**: the cut-out picture of the customer in the dialogue overlay, visual-novel style. A person can have more than one pose.
+1. **The portrait**: the cut-out picture of the customer in the dialogue overlay, visual-novel style. Every person is photographed in the same eight poses: `neutral`, `happy`, `angry`, `problem`, `thinking`, `irritated01`, `irritated02` and `irritated03`. Each line of dialogue picks one. The list is `Person.POSES` in the code.
 2. **The face texture**: a square picture on the face of the 3D customer who walks from the door to the counter.
 
 ```mermaid
@@ -127,7 +127,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | --- | --- | --- | --- |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers | `Godot/customers/` |
-| `Conversation` | conversation | an id, the lines (text and portrait pose), the replies of the player | in the `Customer` file |
+| `Conversation` | conversation | an id, the lines (text and portrait pose) | in the `Customer` file |
 | `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, and the repair steps for hardware and for software | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
@@ -135,7 +135,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 Rules:
 
 - **CompufunDB is made from the problems.** The CompufunDB screen lists each `Problem`: its symptoms and its repair steps. So the database text is never a second copy that can be out of date.
-- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time, and then the player picks a reply. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
+- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet: they come with the choices, flags and branches. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
 - **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
 - **Text that the player reads is in the data**, not in the scenes or the code.
 - **The days are the one shared list.** The person who owns the story edits the `Day` files. Everyone else adds customers and problems as new files.
@@ -161,7 +161,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of the screen buffer, so the desktop is live in the room and gets the PSX look.
   - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 1280 × 960 (1 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
 - **Why two places:** in the world buffer (480 × 270), the 3D monitor is too small to read the desktop or to click it with precision.
-- **In:** the `Computer` of the current customer. Its Win95 setup (theme, background, icons, emails, files, apps, settings) is a sub-resource that the Win95 developer defines.
+- **In:** the `Computer` that the keyboard cable is connected to. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. A `ComputerState` node boots from a copy of it, so the running desktop never changes the `.tres`.
 - **Out:** a signal when the player fixes a software problem, with the problem.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
@@ -171,15 +171,24 @@ Two details for the code: the screen buffer updates always, also when the Screen
 
 ## The game state and the loop
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the current customer, the post-it (ticked or not), the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
+Several computers can be in the shop at the same time (decided in #12):
+
+- **At most 3 customers a day.**
+- **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
+- **No cart.** The computers wait on the counter.
+- **The customer leaves** when the conversation is done, and comes back when the player calls.
+- **The player focuses one computer at a time** for a hardware fix.
+- **A software fix goes through the bench screen and the keyboard cable.** The player moves them to a computer on the counter (#16).
+
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
 
 | Step ([[Game Concept & Loop]]) | What does it |
 | --- | --- |
-| 1. The customer enters | the room moves the customer along the path; the dialogue overlay opens |
-| 2. The computer goes on the counter, with the post-it | the room shows the computer; the post-it shows the `Problem` text |
+| 1. A customer enters | the room moves the customer along the path; the dialogue overlay opens |
+| 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text |
 | 3. The player checks CompufunDB | the CompufunDB screen, in the Right View |
-| 4. The player fixes it: hardware (Workview) or software (Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks the post-it |
-| 5. The player calls the customer | the phone works only with a ticked post-it; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back; the next customer comes in |
+| 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks that computer's post-it |
+| 5. The player calls the customer | the phone works only with a ticked post-it; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back and takes the computer |
 
 The `Game` state is also what the F9 report saves.
 
@@ -223,7 +232,7 @@ Godot/               the Godot project: everything the game loads
   props/             one scene per placeholder model: crt_monitor, pc_tower, counter, shelf, ...
   materials/         one shared material per surface; textures/ holds the PNGs
   rooms/             hotspot.tscn and view_marker.gd, shared by all rooms
-  rooms/shop/        shop.tscn, and outside.tscn (the back alley, the sky, day and night, rain)
+  rooms/shop/        shop.tscn, storage.tscn (the storage room), outside.tscn (the back alley, the sky, day and night, rain), their meshes and textures
   people/<name>/     person.tres, portrait_<pose>.png, face.png
   customers/         one .tres per customer, customer_body.tscn
   problems/          one .tres per problem
@@ -284,3 +293,5 @@ Do not change these without the team:
 8. **Save game:** do we save between days, or does a play-through take one sitting?
 9. **Decided:** this page is the only architecture file. The repo has no copy; agents load this page at the start of each session (`AGENTS.md`).
 10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
+11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: how the player picks the computer in focus; when the next customer comes in; what a computer left overnight means (does its customer come back the next day?); where the bench screen stands, what it shows with no computer connected, and how the player connects the cable.
+12. **The home of this page:** the wiki keeps the design and the "how to add content" steps. The repo `docs/architecture.md` keeps the code layout and links here. Then one fact has one home.
