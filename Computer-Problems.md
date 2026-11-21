@@ -1,5 +1,6 @@
 Present computer problems as follows:
-> * Shortname: (Internal reference)
+> ##Shortname: 
+(Internal reference)
 > * Perceived issue: (How customer is affected)
 > * Symptom locations: (Hardware/software/Both)
 > * List of symptoms: (Combined list needs to be unique for specific repair solution)
