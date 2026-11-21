@@ -1,6 +1,8 @@
 A simulacrum of Windows95 that we can strongly control to do gameplay and let user trouble shooting.
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/14e59513-e05e-419a-9b55-809ec09045c4" />
+<img width="632" height="476" alt="image" src="https://github.com/user-attachments/assets/24353d7a-0e85-4836-8533-11d05c7b1f90" />
+
 
 # Features
 
