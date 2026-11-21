@@ -53,7 +53,7 @@ Each effect has a slider. A day can turn them up as the shop warps (see "Days an
 
 The first build tested the structure and the loop with grey boxes. The placeholder build keeps that structure and starts the look. The team still decides the final art.
 
-- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer in a T-shirt and jeans, whose shirt and trousers take the colours of the customer. Each prop is its own scene in `Godot/props/`, used again wherever it appears.
+- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer who walks in. The customer wears the person's photos: the face photo on the face, its average colour on the skin, and the shirt of the neutral portrait. The trousers take the colour of the customer. Each prop is its own scene in `Godot/props/`, used again wherever it appears.
 - **Textures:** small basic textures (64 × 64 px or less) in `Godot/materials/textures/`. Each surface has one shared material in `Godot/materials/`. To change a surface, replace its PNG and keep the name.
 - **The PSX look is on:** the world buffer is 480 × 270, every surface uses `psx_world`, and `psx_post` cuts the colours to 32 steps per channel with a dither.
 - **No labels on things.** The mouse cursor turns into a hand over a hotspot.
@@ -111,6 +111,7 @@ The steps:
 3. Cut out each pose in an image editor (PSD next to the photo). Export a PNG with a transparent background, about 300 px high: `Godot/people/<name>/portrait_<pose>.png`.
 4. Crop the face, from the eyebrows to the chin, to 64 × 64 px: `Godot/people/<name>/face.png`.
 5. In Godot, make `person.tres` in the same folder (a `Person` resource) and drag the pictures into it.
+6. If the 3D customer's shirt shows too much or too little of the neutral portrait, set `shirt_rect` in `person.tres`: the shirt area, from sleeve to sleeve and from the collar down.
 
 Do not colour the photos by hand. The `psx_post` shader puts the palette and the dither on the portraits too, so all photos match the game. A palette change then changes every portrait.
 
@@ -124,8 +125,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 
 | Resource | One file per | What it holds | Folder |
 | --- | --- | --- | --- |
-| `Person` | photographed person | the name, the portraits (one per pose), the face texture | `Godot/people/<name>/` |
-| `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colours of the shirt and the trousers | `Godot/customers/` |
+| `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait | `Godot/people/<name>/` |
+| `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers | `Godot/customers/` |
 | `Conversation` | conversation | an id, the lines (text and portrait pose), the replies of the player | in the `Customer` file |
 | `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, and the repair steps for hardware and for software | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
