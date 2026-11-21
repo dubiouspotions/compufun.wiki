@@ -14,7 +14,7 @@ MID (Weird but "justifiable" changes),Day 3-5:
 - Colours in Compufun logo changes from Red to windows blue
 - A folder window pops up in real world - closes with "x" or after a short time.
 - Pipedream pipes start showing in corner (continues with late effects
-- Jumpscare i millisecond of Clippy in store close to counter.
+- Jumpscare lights go out in storage and blinks for a millisecond showing lifesize Clippy and then blinking away.
 - Pallette changes towards more Windows shades over the week.
 - Windows Mouse pointer can suddenly leave outside of the screen when working in windows
 
