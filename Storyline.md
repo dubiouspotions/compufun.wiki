@@ -88,7 +88,7 @@ OLD DUDE - CLIPPY GONE
 ## Day 4
 
 ### Morning
-SKATER BRO (C)
+YOUNG ENTREPRENEUR (C)
 [[Day 4 Morning]]
 
 ### Noon
@@ -96,7 +96,7 @@ ATTRACTIVE GUY (GENPOP)
 [[Day 4 Noon]]
 
 ### Evening
-YOUNG ENTEREPRENEUR (leave computer for defrag FINISHES EVENING DAY 5)
+SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
 [[Day 4 Evening]]
 
 
@@ -104,7 +104,7 @@ YOUNG ENTEREPRENEUR (leave computer for defrag FINISHES EVENING DAY 5)
 (Late Corruption signs starts)
 
 ### Morning
-YOUNG ENTREPENOUR POPS IN TO CHECK ON DEFRAG
+
 HAT GUY
 [[Day 5 Morning]]
 
@@ -112,10 +112,12 @@ HAT GUY
 OFFICE GIRL
 [[Day 5 Noon]]
 
+SKATER BRO JUMPSCARE - POPS IN TO CHECK ON DEFRAG
+
 ### Evening
 GENPOP?
 [[Day 5 Evening]]
-YOUNG ENTREPRENEUR PICKUP DIALOGUE
+SKATER BRO PICKUP DIALOGUE
 
 
 ## Day 6
