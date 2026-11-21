@@ -1,0 +1,25 @@
+Ideas for in world Cambion corruption changes:
+
+EARLY (Hard to notice) EVENTS, Day 1-3:
+
+- Fonts in some text change to windows logo font
+- Book/literature change to Win95 manual
+- Clippy disappears in all computers, only empty frame where he usually was is left.
+- In world items/actions make windows noises
+
+
+MID (Weird but "justifiable" changes),Day 3-5:
+
+- Windows trashcan blinks in and out replacing office trash
+- Colours in Compufun logo changes from Red to windows blue
+- A folder window pops up in real world - closes with "x" or after a short time.
+- Pipedream pipes start showing in corner (continues with late effects
+- Jumpscare i millisecond of Clippy in store close to counter.
+- Pallette changes towards more Windows shades over the week.
+
+Late (Clearly affected, no questions), Day 5-7:
+- A [x] shows up hovering over top right corner over (regular, non-narrative) cutomer. If you click it - customer dissapears - never comes back
+- Pipedreams from MID-effects spread noticeably in from corner
+- A poster on the wall falls off with the "winning effect" from Solitaire 95.
+- In world computer mouse is replaced by mouse-setting icon.
+- 
