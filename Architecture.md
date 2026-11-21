@@ -211,7 +211,7 @@ The `Game` state is also what the F9 report saves.
 
 In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu. It has three tabs:
 
-- **World:** the time of day (a slider, and Morning, Midday, Afternoon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
+- **World:** the time of day (a slider, and Morning, Noon, Afternoon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
 - **Game:** the `Game` state: the day, the phase, the arrivals, the daypart, the visitor, the jobs on the counter (repair, power, post-it, focus, cable), the flags and the conversations that have played. A change goes through `Game.restore()`.
 - **Presets:** one button per preset, a state that is set all at once, for example "Javve at the counter on day 1, with a flag". The presets are in the code (`ui/debug_presets.gd`). **Copy state** copies the current state in the same format, so a new preset is a paste. The state in an F9 report has the same format too.
 
