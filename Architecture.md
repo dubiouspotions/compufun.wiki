@@ -63,7 +63,7 @@ The first build tested the structure and the loop with grey boxes. The placehold
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
 - **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
-- **Not in it yet:** the warp, sound other than the voices, and the portraits in the dialogue. The Workview panel says what to do next and closes the case; the hardware repair is on [[Hardware Repair]].
+- **Not in it yet:** the warp beyond the Pipedream (see "Days and the warp"), sound other than the voices, and the portraits in the dialogue. The Workview panel says what to do next and closes the case; the hardware repair is on [[Hardware Repair]].
 
 ## Rooms and views
 
@@ -151,6 +151,7 @@ Rules:
 The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1996, so day 7 is 6/6/96; Win95 dates the files that the player saves with the day's date. Each `Day` has a **warp** value from 0 to 1: how far Win95 "Cambion" has changed the shop.
 
 - The warp drives the PSX look: fewer colours, more wobble.
+- **The Pipedream** (`rooms/shop/pipedream.tscn`) is the first corruption sign ([[In-world ‐ Corruption Signs]]): the Win95 Pipes screensaver grows out of the corner behind the player, by the work computer. It starts at the warp `from_warp` (0.3, day 3) with `first_amount` of the pipes and shows all of them at warp 1 (day 7). The pipes are seeded, so a day always shows the same pipes, and a later day shows more of the same pipes. New pipe grows in at `grow_speed`. The space, the colours, the length and the seed are in its inspector; press Regrow to see a change in the editor.
 - In the room, a `Warp` node shows its children only when the warp is at or above its own `from` value. You put the Win95-ified props under it in the editor, and the shop changes day by day without code.
 - **The time of day:** each day has a morning, a noon and an evening ([[Storyline]]). The `Outside` node (`rooms/shop/outside.tscn`) runs the time of day and the weather: the sun (moonlight at night), the sky, the fog, the lamps (on from dusk) and the rain. Its colours over the day are gradients and a curve in its inspector. Its clock can run (`day_minutes`) or stand still.
 - After day 7, if the player did nothing, the game ends with the bluescreen.
