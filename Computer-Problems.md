@@ -66,6 +66,17 @@ Software:
 3. Wait one day
 4. OK defrag result
 
+## Shortname: Bootfloppy
+### Perceived issue: Computer doesn't start - just a bunch of text
+### Symptom locations: Hardware
+### List of symptoms: 
+- Error message when booting "Boot Disk in A:" (Replace with actual erro message)
+- Diskette in Diskdrive
+
+### Repair solution: 
+Software:
+1. Click eject button for diskette drive
+2. Start computer without disk in A: drive
 
 ## Shortname: Noimages
 ### Perceived issue: Can't open images
