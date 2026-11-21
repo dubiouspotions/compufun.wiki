@@ -19,7 +19,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 ## A repair, step by step
 
 1. Click the computer on the counter to focus it. The Workview looks at it.
-2. In the Workview the computer lies on its side, the side panel up. Switch it off with its red button. Click the panel's two screws: a screwdriver turns each one out. Then click the panel to lift it off. A computer that is on does not open.
+2. In the Workview the computer stands. Click its top or a side to lay it down, the side panel up; it stands up again when you leave the Workview (#69). Its post-it stays on the front (#68). Switch it off with its red button. Click the panel's two screws: a screwdriver turns each one out. Then click the panel to lift it off. A computer that is on does not open.
 3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67).
 4. With a part in your hand, you can:
    - click its empty place: the part goes in;
