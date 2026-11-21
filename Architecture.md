@@ -140,7 +140,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 
 Rules:
 
-- **CompuFunDB is made from the problems.** Its three columns are what the customer reported, what to check and what to fix. Each computer on the counter is a row of the first column: its problem's `perceived_issue`. The checks are the symptoms of every problem with that perceived issue, so the player has to check to tell them apart. The fixes are the repair steps of each of those problems whose symptoms are all marked. So the database text is never a second copy that can be out of date.
+- **CompuFunDB is made from the problems.** Its three columns are what the customer reported, what to check and what to fix. Each computer on the counter is a row of the first column: its problem's `perceived_issue`. The checks are the symptoms of every problem, whatever was reported, so the player has to find what applies. The fixes are the repair steps of each problem whose symptoms are all marked. So the database text is never a second copy that can be out of date.
 - **The marks are part of the job.** The symptoms that the player marks and the steps they tick belong to the computer, so `Game.snapshot()` holds them, and the row goes when the customer takes the computer.
 - **CompuFunDB is a DOS screen.** It runs in the work computer's screen buffer like the Win95 desktop in the bench's: dBase style, 80 × 30 characters in the IBM VGA font, black with CompuFun-red bars. It takes the keyboard and the mouse.
 - **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet.
