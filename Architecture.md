@@ -27,18 +27,18 @@ The game draws three pictures, called buffers, and puts them together in the win
 | --- | --- | --- |
 | **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View the sharp screen buffer on the 3D monitor |
 | **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
-| **Screen buffer** | 1280 × 960, fixed | the Win95 desktop of the customer's computer |
+| **Screen buffer** | 640 × 480 (VGA), fixed | the Win95 desktop of the customer's computer |
 
 ```mermaid
 flowchart LR
-  screen["screen buffer<br>1280 x 960<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
+  screen["screen buffer<br>640 x 480<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
   world -->|scaled up, 4 x in 1080p| main["main buffer<br>the window<br>UI on top"]
-  screen -->|Screen View: on the 3D screen, 1 x in 1080p| main
+  screen -->|Screen View: on the 3D screen, 2 x in 1080p| main
 ```
 
 - **The main buffer** renders at the resolution of the window. The UI is drawn here, so its text is sharp. Godot's stretch mode `canvas_items` scales the UI to other window sizes.
 - **The world buffer** has a fixed size, so the PSX feel is the same in every window. The main buffer scales it up with sharp pixels: 4 × in 1080p, 8 × at 4K. In a window where the scale is not a whole number, the pixels are a little uneven, or we add black bars.
-- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 1 × in 1080p, 2 × at 4K. A window that is too small scales it down.
+- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 2 × in 1080p, 4 × at 4K. A window that is too small scales it down.
 - **For now we design for a 1080p window.** Other window sizes and the size of the itch.io frame come later.
 - **Renderer:** GL Compatibility (already set). The web build needs it. It has no decals, no SDFGI and no volumetric fog.
 
@@ -159,9 +159,9 @@ Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post
 
 Another developer designs and builds the Win95 interface ([[Win95 interface]]). This page only says where it plugs in:
 
-- **Where:** `win95/desktop.tscn` runs in the screen buffer (1280 × 960). One desktop shows in two places:
+- **Where:** `win95/desktop.tscn` runs in the screen buffer (640 × 480). One desktop shows in two places:
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of the screen buffer, so the desktop is live in the room and gets the PSX look.
-  - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 1280 × 960 (1 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
+  - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 1280 × 960 (2 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
 - **Why two places:** in the world buffer (480 × 270), the 3D monitor is too small to read the desktop or to click it with precision.
 - **In:** the `Computer` that the keyboard cable is connected to. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. A `ComputerState` node copies it when the computer reaches the bench, so the running desktop never changes the `.tres`, and applies the problem's break to the copy. Until the cable exists (#16), it is the current customer's computer, and a placeholder Power toggle in the Workview starts it; before that the screen shows "NO SIGNAL".
 - **Out:** after every change to the copy, `ComputerState` tells `Game` whether the problem's check passes. Undoing a fix, such as muting again, un-fixes the problem and unticks the post-it.
@@ -242,7 +242,7 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 ## Decisions to make
 
 1. **Customers in 3D?** The README says customers are 2D cut-outs only. This page suggests both: a 3D body with the face texture walks in, and the portrait shows when they talk. The fallback is a flat cut-out that walks in.
-2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 1280 × 960 (see "Screen and look").
+2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 640 × 480, shown 2 × in the Screen View (see "Screen and look").
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
 4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
 5. **Decided:** the dialogue is our own `Conversation` resources in the `Customer` file, with our own Dialogue tab in the editor, and no addon (see "Content data").
