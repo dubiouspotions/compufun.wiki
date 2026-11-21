@@ -38,12 +38,19 @@ If they do nothing win95 cambion will spread freely and the time and space will 
 ## Day 1
 
 ### Morning
+
+MIDDLE MANAGER
+- Tutorial conversation
+
+SKATER BRO
 [[Day 1 Morning]]
 
 ### Noon
+OLD DUDE
 [[Day 1 Noon]]
 
 ### Evening
+ACTIVIST GUY
 [[Day 1 Evening]]
 
 
@@ -51,37 +58,45 @@ If they do nothing win95 cambion will spread freely and the time and space will 
 (Early corruption signs start)
 
 ### Morning
+OLD DUDE
 [[Day 2 Morning]]
 
 ### Noon
+NICE LADY (GENPOP)
 [[Day 2 Noon]]
 
 ### Evening
+YOUNG ENTREPRENEUR (C)
 [[Day 2 Evening]]
-
 
 ## Day 3
 (Mid Corruption signs start)
 
 ### Morning
+OFFICE GIRL
 [[Day 3 Morning]]
 
 ### Noon
+HAT GUY (C)
 [[Day 3 Noon]]
 
 ### Evening
+OLD DUDE - CLIPPY GONE
 [[Day 3 Evening]]
 
 
 ## Day 4
 
 ### Morning
+SKATER BRO (C)
 [[Day 4 Morning]]
 
 ### Noon
+ATTRACTIVE GUY (GENPOP)
 [[Day 4 Noon]]
 
 ### Evening
+
 [[Day 4 Evening]]
 
 
@@ -104,20 +119,25 @@ If they do nothing win95 cambion will spread freely and the time and space will 
 [[Day 6 Morning]]
 
 ### Noon
+Young Entrepreneur (DELETION EVENT)
 [[Day 6 Noon]]
 
 ### Evening
+Activist Guy
 [[Day 6 Evening]]
 
 
 ## Day 7
 
 ### Morning
+
 [[Day 7 Morning]]
 
 ### Noon
+
 [[Day 7 Noon]]
 
 ### Evening
+Office Girl (REPLACE FOR YOUNG ENTREPRENOUR IF NOT DELETED)
 [[Day 7 Evening]]
 Space and Time Bluescreens
