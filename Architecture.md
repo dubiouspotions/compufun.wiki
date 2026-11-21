@@ -73,7 +73,7 @@ A **room** is a 3D scene: `Godot/rooms/<room>/<room>.tscn`. The shop is the firs
 
 A **view** is a fixed point of view in a room: Main View, Left View, Right View, the Up View (straight up at the ceiling), and the close-ups Workview, Screen View, CompuFunDB and Storage View. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right, above it and behind it (for "back"), so the turning is edited in the inspector too.
 
-The player turns with the left and right arrow keys (or A and D); there are no arrow buttons on the screen. From the Main View, the up arrow key or W looks straight up at the ceiling. Esc, the down arrow key, S or the Back button leaves a close-up or the Up View.
+The player turns with the left and right arrow keys (or A and D), or with the arrow buttons at the sides of the screen. From the Main View, the up arrow key, W or the up button looks straight up at the ceiling. The buttons look like the plastic of a PS1 D-pad: pixel art in `Godot/ui/nav_buttons/`, drawn by `tools/make_nav_buttons.py`. Esc, the down arrow key, S or the Back button leaves a close-up or the Up View.
 
 A **hotspot** is a thing that the player clicks: the computer on the counter, the monitor, the phone, the shelf. All hotspots use one scene, `rooms/hotspot.tscn` (an `Area3D` with a shape). Its inspector says what a click does: go to a view, or call the customer. The view marker says which UI screen opens in its view.
 
