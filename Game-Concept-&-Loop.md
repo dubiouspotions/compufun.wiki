@@ -49,4 +49,4 @@ The database lookup is the core decision. It tells the player which fix to do, a
    - **Hardware** (Workview): open the shell and exchange a part.
    - **Software** (Screen View): connect the computer to the screen, boot it and fix it in Windows.
    - When it is fixed, the post-it shows a green check by itself.
-5. **Call the customer on the phone.** The player picks a customer whose computer is fixed and tells them to come. The customer comes back and picks up the computer, and the next customer can come in.
+5. **Call the customer on the phone.** The phone calls the customer of the oldest fixed computer, and the player tells them to come. The customer comes back and picks up the computer, and the next customer can come in.
