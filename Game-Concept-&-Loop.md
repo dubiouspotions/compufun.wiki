@@ -1,5 +1,3 @@
-# Game Concept & Game Loop
-
 ## Concept
 
 The player runs a small retro computer repair shop named CompuFun: customers bring in broken PCs, the player figures out what is wrong, fixes the hardware or the software, and calls the customer back to pick it up.
