@@ -5,32 +5,47 @@ This page says how the game is put together and how content gets into it. The ga
 1. **You can edit everything in the Godot editor.** A room, a customer, a problem, a day: each one is a scene (`.tscn`) or a resource (`.tres`) that you open, change and save.
 2. **A script or an agent can also edit everything.** `.tscn` and `.tres` are text files. A script can make the first version. After that, the file is the source.
 3. **Merges stay simple.** One thing is one file. Two people who add two customers never touch the same file.
-4. **The game runs the same on Windows, macOS and the web.**
+4. **Web first.** The web build on itch.io is the main target. The game also runs on Windows and macOS.
 
 ## Three layers
 
 | Layer | What it is | What is in it |
 | --- | --- | --- |
-| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, CompufunDB, Win95 desktop, F9 screen |
+| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, CompufunDB, the monitor bezel with the Win95 desktop, F9 screen |
 | **World** | 3D, low resolution, PSX look | the shop, the customers who walk in, the computer on the bench |
 | **Data** | resources (`.tres`) | people, customers, problems, computers, days |
 
 - The world renders at a low resolution with the PSX look. The game scales it up with sharp pixels.
-- The UI is drawn on top of the world, at the full game resolution. The PSX look does not change the UI.
+- The UI is drawn on top of the world, at the full resolution of the window. The PSX look does not change the UI.
 - The data says what happens: which customers come on which day, what they say, what is broken. Scenes read the data. The data does not know about the scenes.
 
 ## Screen and look
 
-| Setting | Suggestion | Why |
+The game draws three pictures, called buffers, and puts them together in the window.
+
+| Buffer | Size | What it shows |
 | --- | --- | --- |
-| Game resolution | 800 × 600 (4:3), scaled to the window in whole pixels, with black bars | The Win95 desktop is 800 × 600, so it shows 1:1. The UI is pixel art at this size. |
-| 3D resolution | 400 × 300 | PS1-like. The world has half the resolution of the UI. The scale must be a whole number: 320 × 240 would need 2.5 ×, and the pixels would come out uneven. |
-| Renderer | GL Compatibility (already set) | The web build needs it. It has no decals, no SDFGI and no volumetric fog. |
+| **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View the screen buffer in its bezel |
+| **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
+| **Screen buffer** | 800 × 600, fixed | the Win95 desktop of the customer's computer |
+
+```mermaid
+flowchart LR
+  screen["screen buffer<br>800 x 600<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
+  world -->|scaled up, 4 x in 1080p| main["main buffer<br>the window<br>UI on top"]
+  screen -->|Screen View: in the bezel, 1 x in 1080p| main
+```
+
+- **The main buffer** renders at the resolution of the window. The UI is drawn here, so its text is sharp. Godot's stretch mode `canvas_items` scales the UI to other window sizes.
+- **The world buffer** has a fixed size, so the PSX feel is the same in every window. The main buffer scales it up with sharp pixels: 4 × in 1080p, 8 × at 4K. In a window where the scale is not a whole number, the pixels are a little uneven, or we add black bars.
+- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer shows it inside the monitor bezel at a whole-number scale, so it stays sharp: 1 × in 1080p, 2 × at 4K. A window that is too small for the screen and its bezel scales them down.
+- **For now we design for a 1080p window.** Other window sizes and the size of the itch.io frame come later.
+- **Renderer:** GL Compatibility (already set). The web build needs it. It has no decals, no SDFGI and no volumetric fog.
 
 The PSX look is two small shaders in `Godot/shaders/`:
 
-- `psx_world.gdshader`, on 3D materials: vertices snap to the pixel grid (the PS1 wobble), textures warp (affine mapping), and texels stay sharp. Large polygons warp the most, so split big floors and walls.
-- `psx_post.gdshader`, on the 3D picture: a 4 × 4 ordered dither, then fewer colours. The colours are either 32 steps per channel (15-bit, as on the PS1) or our palette (`original files/fade-grub.gpl`, 8 colours).
+- `psx_world.gdshader`, on 3D materials: vertices snap to the pixel grid of the world buffer (the PS1 wobble), textures warp (affine mapping), and texels stay sharp. Large polygons warp the most, so split big floors and walls.
+- `psx_post.gdshader`, on the world buffer only: a 4 × 4 ordered dither, then fewer colours. The colours are either 32 steps per channel (15-bit, as on the PS1) or our palette (Fade Grub, 8 colours).
 
 Each effect has a slider. A day can turn them up as the shop warps (see "Days and the warp").
 
@@ -61,7 +76,7 @@ We photograph ourselves. Each person gives two pictures:
 
 ```mermaid
 flowchart LR
-  photo["photo (HEIC)<br>original files/"] --> cut["cut-out (PSD)<br>original files/"]
+  photo["photo (HEIC)<br>outside the repo"] --> cut["cut-out (PSD)<br>outside the repo"]
   cut --> portrait["portrait_pose.png"]
   photo --> face["face.png 64 x 64"]
   portrait --> person["person.tres"]
@@ -74,7 +89,7 @@ flowchart LR
 The steps:
 
 1. Take the photos: even light, a plain wall, one photo straight to the camera (for the face) and one photo for each pose.
-2. Put the original photos in `original files/`, outside Godot. Godot cannot import HEIC.
+2. Keep the original photos and the PSDs outside the repo. Godot cannot import HEIC.
 3. Cut out each pose in an image editor (PSD next to the photo). Export a PNG with a transparent background, about 300 px high: `Godot/people/<name>/portrait_<pose>.png`.
 4. Crop the face, from the eyebrows to the chin, to 64 × 64 px: `Godot/people/<name>/face.png`.
 5. In Godot, make `person.tres` in the same folder (a `Person` resource) and drag the pictures into it.
@@ -120,17 +135,17 @@ Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post
 
 Another developer designs and builds the Win95 interface ([[Win95 interface]]). This page only says where it plugs in:
 
-- **Where:** `win95/desktop.tscn` (800 × 600) runs in its own `SubViewport`. One desktop shows in two places:
-  - **On the 3D monitor, always.** The screen material of the monitor uses the texture of that viewport, so the desktop is live in the room and gets the PSX look.
-  - **In the Screen View, 1:1.** The camera moves until the monitor fills the screen. Then a `SubViewportContainer` in the UI layer shows the same viewport at full size, sharp. The container passes the mouse and the keys to the desktop.
-- **Why two displays:** the 3D picture is 400 × 300, so the desktop on the 3D monitor has about a quarter of its pixels. You cannot read its text there or click it with precision.
+- **Where:** `win95/desktop.tscn` runs in the screen buffer (800 × 600). One desktop shows in two places:
+  - **On the 3D monitor, always.** The screen material of the monitor uses the texture of the screen buffer, so the desktop is live in the room and gets the PSX look.
+  - **In the Screen View, sharp.** The camera moves until the monitor fills the view. Then the main buffer shows the monitor bezel (`ui/monitor_bezel.tscn`) with the screen buffer inside, at 1 × in 1080p. The bezel passes the mouse and the keys to the desktop.
+- **Why two places:** in the world buffer (480 × 270), the 3D monitor is too small to read the desktop or to click it with precision.
 - **In:** the `Computer` of the current customer. Its Win95 setup (theme, background, icons, emails, files, apps, settings) is a sub-resource that the Win95 developer defines.
 - **Out:** a signal when the player fixes a software problem, with the problem.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
 Until it exists, `win95/desktop.tscn` is a stub with one "Fix" button that sends that signal.
 
-Two details for the code: the desktop viewport updates always, also when the Screen View is closed, so the 3D monitor stays live. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
+Two details for the code: the screen buffer updates always, also when the Screen View is closed, so the 3D monitor stays live. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
 
 ## The game state and the loop
 
@@ -148,7 +163,7 @@ The `Game` state is also what the F9 report saves.
 
 ## F9: feedback
 
-Press **F9** anywhere in the game. On a Mac laptop, press **fn+F9**.
+For now, F9 is only for us: it works in a debug run from the editor, not in the published game. Press **F9** anywhere in the game. On a Mac laptop, press **fn+F9**.
 
 1. The game stops and shows a screenshot.
 2. Drag a box around the thing that you mean. You can drag more than one box. Ctrl+Z (Cmd+Z) removes the last box.
@@ -160,18 +175,16 @@ The game saves one folder per report, with the time and your name: `feedback/202
 - `shot.png`: the screenshot, with the boxes on it.
 - `report.json`: the note, the kind, the boxes, the `Game` state (day, customer, problem, post-it, view), the room, the camera, the open UI screens, the git commit and the OS. For each box, it also holds the node under the box (the hotspot or the UI control), so we know which thing you meant.
 
-Where the folder goes:
-
-- A run from the editor writes it in the repo, in `feedback/`. Commit it. Each report has its own folder, so reports never cause a merge conflict.
-- An exported game writes it to its user folder and shows the path. Send us the folder.
+The folder goes in the repo, in `feedback/`. Commit it. Each report has its own folder, so reports never cause a merge conflict.
 
 From a report to a task: a report becomes an issue on the [Human error board](https://github.com/orgs/dubiouspotions/projects/4), with the label `feedback` and a link to the report folder. You or your agent make the issue.
 
 ## Folders
 
 ```
-Godot/
-  main.tscn          the game: the world viewport, the UI layer, the F9 layer
+Godot/               the Godot project: everything the game loads
+  main.tscn          the game: the world viewport, the UI layer, the F9 layer (run/main_scene)
+  export_presets.cfg Web, Windows Desktop, MacOS, Linux; CI exports them by name
   game.gd            the Game autoload
   shaders/           psx_world.gdshader, psx_post.gdshader
   rooms/shop/        shop.tscn, its meshes and textures
@@ -179,26 +192,39 @@ Godot/
   customers/         one .tres per customer, customer_body.tscn
   problems/          one .tres per problem
   days/              day_1.tres to day_7.tres
-  ui/                dialogue overlay, post-it, CompufunDB, F9 screen, theme.tres
+  ui/                dialogue overlay, post-it, CompufunDB, monitor bezel, F9 screen, theme.tres
   win95/             the Win95 interface (the Win95 developer's folder)
 feedback/            the F9 reports (outside Godot, so Godot does not import them)
-original files/      the source files: photos, PSD, palettes
+tools/               scripts; sync-wiki.sh clones or pulls this wiki into wiki/
+wiki/                this wiki, cloned by tools/sync-wiki.sh (ignored by the repo)
+docs/                the rules for people and agents: code standard, build, gotchas, glossary
+.github/workflows/   CI: export on push, itch.io deploy, Discord notifications
 ```
 
 The main scene:
 
 ```
-Main (Node)
-├─ World (SubViewportContainer, psx_post material, 2 × scale)
-│  └─ SubViewport (400 × 300)
-│     └─ the room (shop.tscn); its monitor shows the Desktop texture
+Main (Node)                              the main buffer: the window
+├─ World (SubViewportContainer, psx_post material, scaled to the window)
+│  └─ SubViewport (480 × 270)            the world buffer
+│     └─ the room (shop.tscn); its monitor shows the screen buffer
 ├─ UI (CanvasLayer)
 │  ├─ the UI screens
-│  └─ ScreenView (SubViewportContainer, visible only in the Screen View)
-│     └─ Desktop (SubViewport 800 × 600, updates always, embeds sub-windows)
-│        └─ win95/desktop.tscn
+│  └─ ScreenView (monitor_bezel.tscn, visible only in the Screen View)
+│     └─ SubViewportContainer
+│        └─ SubViewport (800 × 600)      the screen buffer: updates always, embeds sub-windows
+│           └─ win95/desktop.tscn
 └─ Feedback (CanvasLayer, on top of everything)
 ```
+
+### Load-bearing settings
+
+Do not change these without the team:
+
+- **The Godot project is in `Godot/`, not the repo root.** Docs, CI and art sources stay out of Godot's import scan. CI's `working-directory` and artifact paths assume it.
+- **GL Compatibility renderer.** The web export needs it. Forward+ breaks the web build.
+- **`textures/vram_compression/import_etc2_astc=true`.** The macOS export is universal (arm64) and needs ETC2/ASTC textures. Without it, the macOS export fails.
+- **The names of the export presets** (`Web`, `Windows Desktop`, `MacOS`, `Linux`). CI exports them by name.
 
 ## Who edits what
 
@@ -210,11 +236,12 @@ Main (Node)
 ## Decisions to make
 
 1. **Customers in 3D?** The README says customers are 2D cut-outs only. This page suggests both: a 3D body with the face texture walks in, and the portrait shows when they talk. The fallback is a flat cut-out that walks in.
-2. **Resolution:** 800 × 600 for the game (the size of the Win95 desktop) and 400 × 300 for the 3D?
+2. **Buffers, for now:** we design for 1080p: the main buffer 1920 × 1080, the world buffer 480 × 270 (4 ×) and the screen buffer 800 × 600 (1 ×). **Later:** other window sizes and the itch.io frame size. 480 × 270 does not scale by a whole number into 1280 × 720; 640 × 360 does.
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
 4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
 5. **Dialogue:** lines in the `Customer` resource first, or a dialogue tool from the start?
 6. **F9:** only Bug and Idea?
 7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
 8. **Save game:** do we save between days, or does a play-through take one sitting?
-9. **The home of this page:** the wiki keeps the design and the "how to add content" steps. The repo `docs/architecture.md` keeps the code layout and links here. Then one fact has one home.
+9. **Decided:** this page is the only architecture file. The repo has no copy; agents load this page at the start of each session (`AGENTS.md`).
+10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
