@@ -197,10 +197,10 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 | Step ([[Game Concept & Loop]]) | What does it |
 | --- | --- |
 | 1. A customer enters | the room moves the customer along the path, carrying their computer; the dialogue overlay opens |
-| 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text |
+| 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text; the customer turns and walks back out to the alley, and the next customer can come in only after they have left |
 | 3. The player checks CompufunDB | the CompufunDB screen, in the Right View |
 | 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks that computer's post-it |
-| 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer of the oldest one; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back at once and takes the computer |
+| 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer of the oldest one; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back at once, takes the computer and carries it out |
 
 The `Game` state is also what the F9 report saves.
 
