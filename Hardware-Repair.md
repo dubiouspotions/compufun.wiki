@@ -28,6 +28,8 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 5. Get a new part from the storage room: turn left, click the storage door, and click the box of that part on the parts desk. The boxes never run out.
 6. Put the new part in and screw it in. Press **Put the side panel on** in the Workview panel, screw the panel's two screws in, and switch the computer on.
 
+What the player can use now has a yellow outline (a part, an empty place, a screw, the side panel, the mat), and the one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
+
 ## When the hardware is fixed
 
 The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, every screw is in, and the side panel is on. Then the player ticks the post-it, as before.
