@@ -1,4 +1,4 @@
-> Present computer problems as follows:
+Present computer problems as follows:
 > * Shortname: (Internal reference)
 > * Perceived issue: (How customer is affected)
 > * Symptom locations: Hardware/software/Both
