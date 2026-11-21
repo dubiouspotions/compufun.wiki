@@ -189,6 +189,7 @@ Several computers can be in the shop at the same time (decided in #12):
 - **Each computer has its own post-it**, with a short note of its problem, so the player can tell the jobs apart. On a finished computer, the post-it shows a green check and "call customer for pickup".
 - **The player clicks a computer to focus it**, for a hardware fix.
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
+- **Computers keep running when the cable moves.** Each computer keeps its own Win95 desktop; reconnecting the cable shows it as it was, without a reboot. Only the first connection boots it.
 
 One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags and the conversations that have played. All other state is in the scenes.
 
