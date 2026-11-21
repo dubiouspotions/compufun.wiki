@@ -70,7 +70,7 @@ Software:
 ### List of symptoms: 
 - Error message when opening images (can't find .exe)
 - Customer tampering (If asked customer informs problem appeared after their action)
-- Error message when following link to image program in start menu
+- Error message/Link corrupted when following link to image program in start menu
 
 ### Repair solution: 
 Software:
