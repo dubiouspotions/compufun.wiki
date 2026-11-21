@@ -26,7 +26,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
    - click its empty place: the part goes in;
    - click the mat beside the computer: the part lies there until you take it again (a faint preview shows where, while the mouse is over the mat);
    - click the trash can under the work desk: the part is gone.
-5. Get a new part from the storage room: turn left, click the storage door, and click the box of that part on the parts desk. The boxes never run out.
+5. Get a new part from the storage room: turn left, click the storage door, and click the tray of that part on the parts desk. The trays never run out. With an unused part in your hand (one from storage that has not been in a computer), click its tray, or drag the part onto it, to put it back (#95). A part that was in a computer can't go back; it goes in the trash.
 6. Put the new part in. Click the side panel behind the case to put it back on, screw its two screws in, click the screwdriver's outline to stand the computer up, and switch it on.
 
 What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it (its empty place, the mat). The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
@@ -41,7 +41,7 @@ A lying computer can be switched on again with its red button, even open (decide
 
 ## The storage room
 
-- A desk in the storage room holds one box per part. Each box shows its part on top, so it needs no label.
+- A desk in the storage room holds one plastic sorting tray per part, with several of the part in it and a label with the part's name (#97).
 - From the Left View, a click on the storage door goes to the **Storage View**, a close-up of the parts desk. Back returns to the Left View.
 - The **storage bin** is the bottom-right blue bin on the wall above the desk. While the hand holds a part, it is outlined, like the trash can. A click with a part in the hand puts the part away in it. A click with an empty hand takes the last part back out.
 
@@ -49,5 +49,5 @@ A lying computer can be switched on again with its red button, even open (decide
 
 - **`Part`**: a resource, one file per part in `Godot/parts/`: the name, the part that it sits on, and the 3D model. A place is a `Part` too (`Part.IDS`); a place whose `takes` names another part holds that part's pieces, as `ram_1` and `ram_2` hold `ram`. The computer mouse (`mouse.tres`) is a part too, but no computer has a place for it: the ceiling mouse drops it ([[Architecture]]).
 - **`Problem`**: `broken_part`, the part that is broken. It is empty for a software problem. When several places take that part, as the RAM slots do, one of them, at random, holds the broken piece.
-- **`Piece`**: one real part, which part it is and whether it is broken.
+- **`Piece`**: one real part, which part it is, whether it is broken, and whether it is unused: from storage and never in a computer.
 - **`Game`** keeps the piece in the player's hand and the pieces in the storage bin. Each job keeps the parts in its places, the side panel and its two screws, and the parts on its mat. `Job.hardware_fixed` follows from these, so it is never a second copy.
