@@ -65,7 +65,7 @@ The first build tested the structure and the loop with grey boxes. The placehold
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
 - **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
-- **Not in it yet:** the warp beyond the Pipedream (see "Days and the warp"), sound other than the voices, and the portraits in the dialogue. The Workview panel says what to do next and closes the case; the hardware repair is on [[Hardware Repair]].
+- **Not in it yet:** the warp beyond the Pipedream (see "Days and the warp"), and the portraits in the dialogue. The Workview panel says what to do next and closes the case; the hardware repair is on [[Hardware Repair]].
 
 ## Rooms and views
 
@@ -145,6 +145,7 @@ Rules:
 - **Flags** are the facts of the story, a name and a number, for example `pierre_installed_cambion = 1`. A flag that is 0 or missing is not set. `Game` holds them.
 - **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
 - **Voices:** [Chimera](https://www.chimera.audio/), a speech synthesizer (MIT), speaks each line in the customer's voice (male, female or child) and in the mood of the line's pose: each pose has a `VoiceMood` with the speed, the pitch and the pitch swing. In the Dialogue tab you pick the voice and press Play to hear a line. `voices/render_voices.gd` renders one WAV per line into `Godot/voices/`. The file name is a hash of the voice, the mood and the text, so the text stays the one fact: an edited line never plays old audio, it is silent until the next render. The game speaks each line live with Chimera as it shows it: as wasm in a Web Worker in the browser, as a Godot extension (`native/chimera_voice/`) on desktop. Where neither is built, it plays the rendered WAV, so the WAVs stay the fallback.
+- **Sound effects:** each effect is a `SoundSet` (`sounds/<effect>.tres`): a few takes of one sound, a volume and a pitch range; each play picks a take and a pitch at random. The scene where the effect happens exports it, so a designer swaps a sound in the inspector. The shop plays what changed since its last sync, whatever made the change: a part coming into or leaving the hand, the keyboard cable going into or out of a computer. The counter plays a computer being put down and picked up, the customer's walk plays the footsteps, and the Win95 screen plays a floppy going into or out of drive A:. All are CC0 from Freesound; the README credits each one.
 - **Text that the player reads is in the data**, not in the scenes or the code.
 - **The days are the one shared list.** The person who owns the story edits the `Day` files. Everyone else adds customers and problems as new files.
 
