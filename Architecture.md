@@ -71,9 +71,9 @@ The first build tested the structure and the loop with grey boxes. The placehold
 
 A **room** is a 3D scene: `Godot/rooms/<room>/<room>.tscn`. The shop is the first room.
 
-A **view** is a fixed point of view in a room: Main View, Left View, Right View, and the close-ups Workview, Screen View, CompuFunDB and Storage View. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right and behind it (for "back"), so the turning is edited in the inspector too.
+A **view** is a fixed point of view in a room: Main View, Left View, Right View, the Up View (straight up at the ceiling), and the close-ups Workview, Screen View, CompuFunDB and Storage View. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right, above it and behind it (for "back"), so the turning is edited in the inspector too.
 
-The player turns with the left and right arrow keys or the arrow buttons at the sides of the screen, and leaves a close-up with Esc or the Back button.
+The player turns with the left and right arrow keys or the arrow buttons at the sides of the screen. From the Main View, the up arrow key, W or the arrow button at the top looks straight up at the ceiling. Esc, the down arrow key, S or the Back button leaves a close-up or the Up View.
 
 A **hotspot** is a thing that the player clicks: the computer on the counter, the monitor, the phone, the shelf. All hotspots use one scene, `rooms/hotspot.tscn` (an `Area3D` with a shape). Its inspector says what a click does: go to a view, or call the customer. The view marker says which UI screen opens in its view.
 
@@ -127,7 +127,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 
 | Resource | One file per | What it holds | Folder |
 | --- | --- | --- | --- |
-| `Part` | part (motherboard, CPU, fan, GPU, hard drive) | the kind, the name, the 3D model. Every computer has one of each ([[Hardware Repair]]) | `Godot/parts/` |
+| `Part` | part (motherboard, CPU, fan, GPU, hard drive, computer mouse) | the kind, the name, the 3D model. Every computer has one of each, except the computer mouse ([[Hardware Repair]]) | `Godot/parts/` |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers, the voice | `Godot/customers/` |
 | `VoiceMood` | pose | the speed, the pitch and the pitch swing of the voice in that pose | `Godot/voices/moods/` |
@@ -163,6 +163,16 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1
 - In the room, a `Warp` node shows its children only when the warp is at or above its own `from` value. You put the Win95-ified props under it in the editor, and the shop changes day by day without code.
 - **The time of day:** each day has a morning, a midday, an afternoon and an evening ([[Storyline]]). The `Outside` node (`rooms/shop/outside.tscn`) runs the time of day and the weather: the sun (moonlight at night), the sky, the fog, the lamps (on from dusk) and the rain. Its colours over the day are gradients and a curve in its inspector. Its clock can run (`day_minutes`) or stand still.
 - After day 7, if the player did nothing, the game ends with the bluescreen.
+
+### The ceiling mouse (an easter egg)
+
+A mouse lives in a small hole in the shop ceiling, right above the player (`rooms/shop/ceiling_mouse.tscn`). It comes out once in the whole game:
+
+1. At a random time 30 s to 2 min after the game starts, it squeaks. Dust trickles from the hole, the up arrow pulses, and it squeaks again every few seconds.
+2. When the player looks straight up, it peeks out of the hole with a computer mouse, squeaks and drops it into the player's hand. With a full hand, it keeps the computer mouse and peeks out again on the next look up.
+3. The player carries the computer mouse to the storage room and puts it away in the storage bin ([[Hardware Repair]]).
+
+Which customer needs the computer mouse is not decided yet. The flag `ceiling_mouse` says how far it got (0: in the hole, 1: squeaking, 2: dropped into the hand), so a conversation can check it. The wait, the time between two squeaks and the part that it drops are in the inspector of the `CeilingMouse` node.
 
 ## The UI
 
@@ -202,7 +212,7 @@ Several computers can be in the shop at the same time (decided in #12):
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player drags the cable's plug onto a computer to connect it (dragging it off disconnects) and starts it (#16, #35). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 - **Computers keep running when the cable moves.** Each computer keeps its own Win95 desktop; reconnecting the cable shows it as it was, without a reboot. Only the first connection boots it.
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem, its parts and their screws, its side panel and its mat), the records in CompuFunDB, the part in the player's hand, the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags, the conversations that have played and the running copy of each computer's Win95 setup. All other state is in the scenes.
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem, its parts and their screws, its side panel and its mat), the records in CompuFunDB, the part in the player's hand, the parts in the storage bin, the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags, the conversations that have played and the running copy of each computer's Win95 setup. All other state is in the scenes.
 
 `Game.snapshot()` gives the state as plain data, and `Game.restore()` sets it from that data. Every scene draws itself from the state, not from the step that led to it, so a restore can jump into the middle of a day.
 

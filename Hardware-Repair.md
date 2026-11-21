@@ -40,10 +40,11 @@ A computer with an empty place does not switch on.
 
 - A desk in the storage room holds one box per part. Each box shows its part on top, so it needs no label.
 - From the Left View, a click on the storage door goes to the **Storage View**, a close-up of the parts desk. Back returns to the Left View.
+- The **storage bin** is a bin on the wall above the desk. A click with a part in the hand puts the part away in it. A click with an empty hand takes the last part back out.
 
 ## In the data and the code
 
-- **`Part`**: a resource, one file per part in `Godot/parts/`: the name, the part that it sits on, and the 3D model.
+- **`Part`**: a resource, one file per part in `Godot/parts/`: the name, the part that it sits on, and the 3D model. The computer mouse (`mouse.tres`) is a part too, but no computer has a place for it: the ceiling mouse drops it ([[Architecture]]).
 - **`Problem`**: `broken_part`, the part that is broken. It is empty for a software problem.
 - **`Piece`**: one real part, which part it is and whether it is broken.
-- **`Game`** keeps the piece in the player's hand. Each job keeps the parts in its places, the side panel and its two screws, and the parts on its mat. `Job.hardware_fixed` follows from these, so it is never a second copy.
+- **`Game`** keeps the piece in the player's hand and the pieces in the storage bin. Each job keeps the parts in its places, the side panel and its two screws, and the parts on its mat. `Job.hardware_fixed` follows from these, so it is never a second copy.
