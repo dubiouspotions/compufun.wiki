@@ -28,3 +28,30 @@ Late (Clearly affected, no questions), Day 5-7:
 - CompuFun logo starts reading "CambIon"
 - The curser becomes a windows cursor in real life
 - Some of the houses along the street get's replaced with folders
+
+## In the game
+
+Every idea above is a corruption sign in the game: one scene, `Godot/corruption/<id>.tscn` ([[Architecture]], "Corruption signs"). Nothing starts a sign by itself yet: the trigger layer sets its flag `sign_<id>`, and for now the F2 Signs tab does. Each sign has an `enabled` box in its inspector, and the F2 Signs tab switches it on and off while the game runs.
+
+| Idea | Sign | Stages | In the game |
+| --- | --- | --- | --- |
+| Fonts change to the Windows font | `win_font` | 1 | The post-its, the week calendar and the STORAGE sign switch to the bold W95FA pixel font. |
+| Book becomes the Win95 manual | `win95_manual` | 1 | The PC manual on the work desk gets a Windows 95 manual cover. Easy to miss. |
+| Clippy disappears | `no_clippy` | 1 | Every computer's WordPad shows the assistant's frame empty. |
+| Things make Windows noises | `windows_noises` | 1 | A hotspot click, a part taken or put, and the cable sometimes also play ding, chord or tada. |
+| 666 in the calculator | `calc_666` | 1 | In a computer that runs Cambion (`Computer.cambion`, for now the young entrepreneur's), every result is 666. |
+| The bell plays a Windows sound once | `bell_sound` | 2 | The next ring plays the Win95 tada; then the sign is done (2) and the bell is a bell again. |
+| Trash can blinks into the Recycle Bin | `win_trash` | 1 | Now and then the trash can blinks into the Recycle Bin for a moment; it still works. |
+| Logo turns Windows blue | `logo_blue` | 1 | Both CompuFun logo signs turn from red to Windows blue. |
+| A folder window pops up | `folder_popup` | 2 | A Win95 folder window floats in the Main View; its [X], or a while, closes it for good (2). |
+| Pipedream, and its spread | `pipedream` | 2 | 1: the Pipes grow in the corner with the warp. 2: they spread to all of them. |
+| Clippy in the dark storage | `clippy_jumpscare` | 2 | On the next visit to the Storage View the lights go out and a life-size Clippy flashes up; then done (2). |
+| Palette drifts to Windows shades | `win_palette` | 3 | The world's colours move towards the 16 Windows 95 colours, further at each stage. |
+| The pointer leaves the screen | `pointer_escape` | 1 | On the bench screen, the Windows pointer now and then slides off an edge and comes back. |
+| [x] over a regular customer | `customer_x` | 1 | A customer with `Customer.regular` gets a Win95 [x]; a click sends them and their computer away for good. No customer is regular yet. |
+| A poster falls with the Solitaire win | `poster_falls` | 2 | The poster falls and bounces with a trail of copies, then leans on the floor (2). It waits until the player sees it. |
+| Computer mouse becomes the mouse icon | `mouse_icon` | 1 | The mouse on the bench becomes the Win95 Mouse icon, standing like a cut-out. |
+| Shop windows become Windows-logo windows | `shop_windows` | 1 | Four coloured panes, with the alley still visible behind them. |
+| Logo reads "CambIon" | `logo_cambion` | 1 | Both logo signs read CambIon in the logo's style; with `logo_blue` on too, in blue. |
+| The cursor becomes a Windows cursor | `win_cursor` | 1 | The arrow and the hotspot hand over the shop become the Win95 arrow and a Windows hand. |
+| Houses become folders | `alley_folders` | 1 | Three of the four houses behind the alley become giant yellow Win95 folders. |
