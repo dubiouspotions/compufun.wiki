@@ -86,4 +86,4 @@ Software:
 - Not Cambion version of windows
 
 ### Repair solution: 
-ERROR - No solution.
+ERROR - No solution. Can call customer when tested. After this report clippy dissapears from all following submitted computers.
