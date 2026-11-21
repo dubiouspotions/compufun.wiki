@@ -20,7 +20,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 
 1. Click the computer on the counter to focus it. The Workview looks at it.
 2. In the Workview the computer lies on its side, the side panel up. Switch it off with its red button. Click the panel's two screws: a screwdriver turns each one out. Then click the panel to lift it off. A computer that is on does not open.
-3. Click a part: it comes out, into your hand. You hold one part at a time; a panel in the bottom-left corner shows it, turning, with its name.
+3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67).
 4. With a part in your hand, you can:
    - click its empty place: the part goes in;
    - click the mat beside the computer: the part lies there until you take it again;
