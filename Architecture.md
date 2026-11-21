@@ -177,7 +177,8 @@ Several computers can be in the shop at the same time (decided in #12):
 
 - **3 customers a day**, on a timer: morning, midday and evening, so the player can work between them. A door bell rings when a customer comes in, so the player hears it while focused on a computer.
 - **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
-- **A full counter pauses the day.** Time stops until a place on the counter is free; then the day goes on and the next customer comes in. The arrivals are scripted: this is a narrative-first game.
+- **A full counter pauses the day.** The next customer waits until the player has cleared a computer from the counter. The arrivals are scripted: this is a narrative-first game.
+- **The customers move the day forward; time doesn't move on its own.** Each arrival sets the time of day (morning, midday, evening), and the sky outside follows. The player is never rushed by a clock.
 - **The player ends the day** by clicking the "Open" sign in the shop window, which closes the shop for the night. The sign works only after all three of the day's customers have come in.
 - **No cart.** The computers wait on the counter.
 - **The customer leaves** when the conversation is done and the player has the job. The customer comes back only when the player calls.
@@ -250,4 +251,4 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 8. **Save game:** do we save between days, or does a play-through take one sitting?
 9. **Decided:** this page keeps the design and the "how to add content" steps. The repo's `docs/architecture.md` keeps the code layout (the folders, the main scene tree, the load-bearing settings) and links here, so a code change carries its layout. Agents load both at the start of each session (`AGENTS.md`).
 10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
-11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?); whether the arrivals run on seconds or on the clock of the day outside.
+11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?).
