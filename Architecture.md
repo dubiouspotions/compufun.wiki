@@ -169,6 +169,8 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1
 
 ### The ceiling mouse (an easter egg)
 
+**It is off.** The playtesters did not enjoy finding it, so the `enabled` box of the `CeilingMouse` node in the shop is unticked (2026-11-21). Tick it to try the egg. Off, the ceiling has no hole and nothing squeaks; Up still looks at the ceiling.
+
 A mouse lives in the shop ceiling, just in front of the player's head (`rooms/shop/ceiling_mouse.tscn`). It comes out once in the whole game:
 
 1. The ceiling has no hole at the start. At a random time 30 s to 2 min after the game starts, the mouse chews a hole and squeaks. Bits of ceiling fall past the player's eyes with each bite and each squeak, and it squeaks again every few seconds.
