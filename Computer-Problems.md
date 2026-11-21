@@ -15,15 +15,15 @@ Present computer problems as follows:
 
 ***
 
-### Shortname: Dust Overheat
-* Perceived issue: Windows starts and turns off
-* Symptom locations: Hardware
-* List of symptoms: 
+## Shortname: Dust Overheat
+### Perceived issue: Windows starts and turns off
+### Symptom locations: Hardware
+### List of symptoms: 
 - Windows starts booting but comp turns off (heat warning?)
 - Fan is full of dust
 
-* Repair solution: 
-- Hardware:
+### Repair solution: 
+Hardware:
 1. Remove computer shell 
 2. Remove fan, throw in trash
 3. Get new fan from storage
@@ -31,13 +31,13 @@ Present computer problems as follows:
 5. Remount shell
 
 
-### Shortname: NoSound
-* Perceived issue: Canät hear sounds
-* Symptom locations: Software
-* List of symptoms: 
+## Shortname: NoSound
+### Perceived issue: Canät hear sounds
+### Symptom locations: Software
+### List of symptoms: 
 - Sound is muted
 - No other issues
 
-* Repair solution: 
-- Software:
+### Repair solution: 
+Software:
 1. Unmute
