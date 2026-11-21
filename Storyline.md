@@ -1,13 +1,13 @@
-You are a temp hire ("Funployee") at the formerly prolific, but currently slowly dying computer chain Compufun [NAME PENDING]. 
+You are a temp hire ("Funployee") at the formerly prolific, but currently slowly dying computer chain CompuFun [NAME PENDING]. 
 You've been asked to mind the store for a week while the manager is off on vacation.
 
-Compufun is the home brand chain for computer owners to drop off their failing computers for a quick repair - Both hardware issues and software issues are accepted.
+CompuFun is the home brand chain for computer owners to drop off their failing computers for a quick repair - Both hardware issues and software issues are accepted.
 
-As a Compufun Funployee your job is to welcome the customers and listen to the customers report of the percieved issues with their computer.
-You then attach a post-it with the what is reported wrong and consult the Compufun Database CompufunDB to find out what is wrong.
-The top of the line 1988 CompufunDB helps you collect and compare the issues you find in the computer to get a solution report back that will solve the issue for the customer. 
+As a CompuFun Funployee your job is to welcome the customers and listen to the customers report of the percieved issues with their computer.
+You then attach a post-it with the what is reported wrong and consult the CompuFun Database CompuFunDB to find out what is wrong.
+The top of the line 1988 CompuFunDB helps you collect and compare the issues you find in the computer to get a solution report back that will solve the issue for the customer. 
 
-When the issue is solved, the post-it is marked as solved and you can use the land-line (will disconnect the modem for the CompufunDB) to call the customer for pickup!
+When the issue is solved, the post-it is marked as solved and you can use the land-line (will disconnect the modem for the CompuFunDB) to call the customer for pickup!
 
 It's a cushy gig - With pretty basic computer-knowledge the database does the job for you! The week will fly by!
 

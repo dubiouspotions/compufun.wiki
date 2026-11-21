@@ -12,7 +12,7 @@ EARLY (Hard to notice) EVENTS, Day 1-3:
 MID (Weird but "justifiable" changes),Day 3-5:
 
 - Windows trashcan blinks in and out replacing office trash
-- Colours in Compufun logo changes from Red to windows blue
+- Colours in CompuFun logo changes from Red to windows blue
 - A folder window pops up in real world - closes with "x" or after a short time.
 - Pipedream pipes start showing in corner (continues with late effects
 - Jumpscare lights go out in storage and blinks for a millisecond showing lifesize Clippy and then blinking away.

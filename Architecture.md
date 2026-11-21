@@ -11,7 +11,7 @@ This page says how the game is put together and how content gets into it. The ga
 
 | Layer | What it is | What is in it |
 | --- | --- | --- |
-| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, the sharp screens in the Screen View and CompufunDB, F9 screen |
+| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, the sharp screens in the Screen View and CompuFunDB, F9 screen |
 | **World** | 3D, low resolution, PSX look | the shop, the customers who walk in, the computer on the bench |
 | **Data** | resources (`.tres`) | people, customers, problems, computers, days |
 
@@ -25,9 +25,9 @@ The game draws three pictures, called buffers, and puts them together in the win
 
 | Buffer | Size | What it shows |
 | --- | --- | --- |
-| **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View and CompufunDB the sharp screen buffer on the 3D monitor |
+| **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View and CompuFunDB the sharp screen buffer on the 3D monitor |
 | **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
-| **Screen buffer** | 640 × 480 (VGA), fixed, one per monitor | the bench screen: the Win95 desktop of the customer's computer; the work computer: CompufunDB in DOS |
+| **Screen buffer** | 640 × 480 (VGA), fixed, one per monitor | the bench screen: the Win95 desktop of the customer's computer; the work computer: CompuFunDB in DOS |
 
 ```mermaid
 flowchart LR
@@ -71,7 +71,7 @@ The first build tested the structure and the loop with grey boxes. The placehold
 
 A **room** is a 3D scene: `Godot/rooms/<room>/<room>.tscn`. The shop is the first room.
 
-A **view** is a fixed point of view in a room: Main View, Left View, Right View, and the close-ups Workview, Screen View, CompufunDB and Storage View. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right and behind it (for "back"), so the turning is edited in the inspector too.
+A **view** is a fixed point of view in a room: Main View, Left View, Right View, and the close-ups Workview, Screen View, CompuFunDB and Storage View. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right and behind it (for "back"), so the turning is edited in the inspector too.
 
 The player turns with the left and right arrow keys or the arrow buttons at the sides of the screen, and leaves a close-up with Esc or the Back button.
 
@@ -139,8 +139,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 
 Rules:
 
-- **CompufunDB is made from the problems.** It lists the symptoms of every `Problem`, and the repair steps of each problem whose symptoms are all marked. So the database text is never a second copy that can be out of date.
-- **CompufunDB is a DOS screen.** It runs in the work computer's screen buffer like the Win95 desktop in the bench's: dBase style, 80 × 30 characters in the IBM VGA font, black with CompuFun-red bars. It takes the keyboard and the mouse.
+- **CompuFunDB is made from the problems.** It lists the symptoms of every `Problem`, and the repair steps of each problem whose symptoms are all marked. So the database text is never a second copy that can be out of date.
+- **CompuFunDB is a DOS screen.** It runs in the work computer's screen buffer like the Win95 desktop in the bench's: dBase style, 80 × 30 characters in the IBM VGA font, black with CompuFun-red bars. It takes the keyboard and the mouse.
 - **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet.
 - **Which conversation plays:** each conversation has a **trigger**, the moment it can play (`ARRIVE`: the customer brings a computer; `PICKUP`: the customer comes back for it, and with no matching conversation just takes it), and a **condition**: the days and the flags. When the trigger happens, `Game` plays the first conversation of the customer, from the top, whose trigger and condition match and which has not played yet if it plays **once**. So put the specific conversations above the general ones, and end with one that has no condition.
 - **Flags** are the facts of the story, a name and a number, for example `pierre_installed_cambion = 1`. A flag that is 0 or missing is not set. `Game` holds them.
@@ -207,9 +207,9 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 | --- | --- |
 | 1. A customer enters | the room moves the customer along the path, carrying their computer; the dialogue overlay opens once the player faces them (a view marker with `faces_customer`), and until then the customer calls out (`ui/customer_calling.tscn`) |
 | 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text; the customer turns and walks back out to the alley, and the next customer can come in only after they have left |
-| 3. The player checks CompufunDB | `compufun_db/compufun_db.tscn` in the screen buffer of the work computer, in the Right View |
+| 3. The player checks CompuFunDB | `compufun_db/compufun_db.tscn` in the screen buffer of the work computer, in the Right View |
 | 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks that computer's post-it |
-| 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer of the oldest one; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back at once, takes the computer and carries it out |
+| 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer of the oldest one; CompuFunDB is offline during the call (the land-line cuts the modem); the customer comes back at once, takes the computer and carries it out |
 
 The `Game` state is also what the F9 report saves.
 
@@ -262,7 +262,7 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 1. **Customers in 3D?** The README says customers are 2D cut-outs only. This page suggests both: a 3D body with the face texture walks in, and the portrait shows when they talk. The fallback is a flat cut-out that walks in.
 2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 640 × 480, shown 2 × in the Screen View (see "Screen and look").
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
-4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
+4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompuFunDB** (not Company Database or BBS), **portrait** (not person card), **CompuFun** (the spelling).
 5. **Decided:** the dialogue is our own `Conversation` resources in the `Customer` file, with our own Dialogue tab in the editor, and no addon (see "Content data").
 6. **F9:** only Bug and Idea?
 7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
