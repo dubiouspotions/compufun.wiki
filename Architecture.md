@@ -53,7 +53,7 @@ Each effect has a slider. A day can turn them up as the shop warps (see "Days an
 
 The first build tested the structure and the loop with grey boxes. The placeholder build keeps that structure and starts the look. The team still decides the final art.
 
-- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer who walks in. The customer wears the person's photos: the face photo on the face, its average colour on the skin, and the shirt of the neutral portrait. The trousers take the colour of the customer. Each prop is its own scene in `Godot/props/`, used again wherever it appears.
+- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer who walks in. The customer wears the person's photos: the face photo on the face, its average colour on the skin, and the shirt of the neutral portrait. The trousers take the colour of the customer. A customer whose portrait wears a hat wears it on the body too: a hat prop on the `Customer` (#56). Each prop is its own scene in `Godot/props/`, used again wherever it appears.
 - **Textures:** small basic textures (64 × 64 px or less) in `Godot/materials/textures/`. Each surface has one shared material in `Godot/materials/`. To change a surface, replace its PNG and keep the name.
 - **The PSX look is on:** the world buffer is 480 × 270, every surface uses `psx_world`, and `psx_post` cuts the colours to 32 steps per channel with a dither.
 - **No labels on things.** The mouse cursor turns into a hand over a hotspot.
