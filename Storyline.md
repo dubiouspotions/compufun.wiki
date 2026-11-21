@@ -79,7 +79,7 @@ OFFICE GIRL
 
 ### Noon
 HAT GUY (C)
-[[Day 3 Noon]]
+[[Day 3 Noon]] NOIMAGE
 
 ### Evening
 OLD DUDE - CLIPPY GONE
