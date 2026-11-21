@@ -128,7 +128,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers, the voice | `Godot/customers/` |
 | `VoiceMood` | pose | the speed, the pitch and the pitch swing of the voice in that pose | `Godot/voices/moods/` |
-| `Conversation` | conversation | an id, the lines (text and portrait pose) | in the `Customer` file |
+| `Conversation` | conversation | an id, the trigger, the condition, once or not, the lines (text and portrait pose) | in the `Customer` file |
+| `Condition` | condition | the days (from, to), the flags that must be set, the flags that must not be set | in the file that uses it |
 | `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, the repair steps for hardware and for software, and for a software problem its check (`SoftwareCheck`): how it breaks a healthy Win95 setup and when that is fixed | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
@@ -136,7 +137,9 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 Rules:
 
 - **CompufunDB is made from the problems.** The CompufunDB screen lists each `Problem`: its symptoms and its repair steps. So the database text is never a second copy that can be out of date.
-- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet: they come with the choices, flags and branches. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
+- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet.
+- **Which conversation plays:** each conversation has a **trigger**, the moment it can play (`ARRIVE`: the customer reaches the counter; more triggers come with their moments), and a **condition**: the days and the flags. When the trigger happens, `Game` plays the first conversation of the customer, from the top, whose trigger and condition match and which has not played yet if it plays **once**. So put the specific conversations above the general ones, and end with one that has no condition.
+- **Flags** are the facts of the story, a name and a number, for example `pierre_installed_cambion = 1`. A flag that is 0 or missing is not set. `Game` holds them.
 - **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
 - **Voices:** [Chimera](https://www.chimera.audio/), a speech synthesizer (MIT), speaks each line in the customer's voice (male, female or child) and in the mood of the line's pose: each pose has a `VoiceMood` with the speed, the pitch and the pitch swing. In the Dialogue tab you pick the voice and press Play to hear a line. `voices/render_voices.gd` renders one WAV per line into `Godot/voices/`. The file name is a hash of the voice, the mood and the text, so the text stays the one fact: an edited line never plays old audio, it is silent until the next render. The dialogue overlay plays the file when it shows the line.
 - **Text that the player reads is in the data**, not in the scenes or the code.
@@ -187,7 +190,9 @@ Several computers can be in the shop at the same time (decided in #12):
 - **The player clicks a computer to focus it**, for a hardware fix.
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags and the conversations that have played. All other state is in the scenes.
+
+`Game.snapshot()` gives the state as plain data, and `Game.restore()` sets it from that data. Every scene draws itself from the state, not from the step that led to it, so a restore can jump into the middle of a day.
 
 | Step ([[Game Concept & Loop]]) | What does it |
 | --- | --- |
@@ -201,7 +206,11 @@ The `Game` state is also what the F9 report saves.
 
 ## F2: debug menu
 
-In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu: the time of day (a slider, and Morning, Noon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
+In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu. It has three tabs:
+
+- **World:** the time of day (a slider, and Morning, Noon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
+- **Game:** the `Game` state: the day, the customer, the phase, the repair, the post-it, the flags and the conversations that have played. A change goes through `Game.restore()`.
+- **Presets:** one button per preset, a state that is set all at once, for example "Javve at the counter on day 1, with a flag". The presets are in the code (`ui/debug_presets.gd`). **Copy state** copies the current state in the same format, so a new preset is a paste. The state in an F9 report has the same format too.
 
 ## F9: feedback
 
