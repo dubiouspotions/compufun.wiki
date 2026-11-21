@@ -23,11 +23,14 @@ Late (Clearly affected, no questions), Day 5-7:
 - A [x] shows up hovering over top right corner over (regular, non-narrative-connected) cutomer. If you click it - customer dissapears - never comes back
 - Pipedreams from MID-effects spread noticeably in from corner
 - A poster on the wall falls off with the "winning effect" from Solitaire 95.
-- In world computer mouse is replaced by mouse-setting icon.
+- In world computer mouse is replaced by mouse-setting icon. THIS LOOKED BAD - DON'T DO THIS
 - Shop windows are turned into windows-logo windows
 - CompuFun logo starts reading "CambIon"
 - The curser becomes a windows cursor in real life
 - Some of the houses along the street get's replaced with folders
+- The phone is replaced by a 3D model of the phone on modem icon from Windows settings:
+<img width="101" height="82" alt="image" src="https://github.com/user-attachments/assets/192c33ba-f153-4d20-a8cf-613f056866d8" />
+
 
 ## In the game
 
