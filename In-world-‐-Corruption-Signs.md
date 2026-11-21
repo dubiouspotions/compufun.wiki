@@ -16,6 +16,7 @@ MID (Weird but "justifiable" changes),Day 3-5:
 - Pipedream pipes start showing in corner (continues with late effects
 - Jumpscare i millisecond of Clippy in store close to counter.
 - Pallette changes towards more Windows shades over the week.
+- Mouse pointer leaves screen when working in windows
 
 Late (Clearly affected, no questions), Day 5-7:
 - A [x] shows up hovering over top right corner over (regular, non-narrative) cutomer. If you click it - customer dissapears - never comes back
