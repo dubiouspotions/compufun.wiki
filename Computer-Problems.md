@@ -22,7 +22,7 @@ Present computer problems as follows:
 - Windows starts booting but comp turns off (heat warning?)
 - Fan is full of dust
 
-* Repair solution: (Step by step, mark hardware/software if/when applicable)
+* Repair solution: 
 Hardware:
 1. Remove computer shell 
 2. Remove fan, throw in trash
@@ -38,6 +38,6 @@ Hardware:
 - Sound is muted
 - No other issues
 
-* Repair solution: (Step by step, mark hardware/software if/when applicable)
-* Software:
+* Repair solution: 
+Software:
 1. Unmute
