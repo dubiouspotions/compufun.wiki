@@ -23,3 +23,4 @@ Late (Clearly affected, no questions), Day 5-7:
 - A poster on the wall falls off with the "winning effect" from Solitaire 95.
 - In world computer mouse is replaced by mouse-setting icon.
 - Shop windows are turned into windows-logo windows
+- CompuFun logo starts reading "CambIon"
