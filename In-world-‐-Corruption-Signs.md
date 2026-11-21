@@ -27,3 +27,4 @@ Late (Clearly affected, no questions), Day 5-7:
 - Shop windows are turned into windows-logo windows
 - CompuFun logo starts reading "CambIon"
 - The curser becomes a windows cursor in real life
+- Some of the houses along the street get's replaced with folders
