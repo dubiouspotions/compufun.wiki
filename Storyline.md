@@ -98,7 +98,7 @@ ATTRACTIVE GUY (GENPOP)
 
 ### Evening
 SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
-[[Day 4 Evening]]
+[[Day 4 Evening]] DEFRAG
 
 
 ## Day 5
