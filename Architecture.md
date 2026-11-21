@@ -45,7 +45,7 @@ flowchart LR
 The PSX look is two small shaders in `Godot/shaders/`:
 
 - `psx_world.gdshader`, on 3D materials: vertices snap to the pixel grid of the world buffer (the PS1 wobble), textures warp (affine mapping), and texels stay sharp. Large polygons warp the most, so split big floors and walls. With `world_uv` on, the texture follows the world, so boxes of any size tile the same; `uv_scale` sets the repeats per metre.
-- `psx_post.gdshader`, on the world buffer only: a 4 × 4 ordered dither, then fewer colours. The colours are either 32 steps per channel (15-bit, as on the PS1) or our palette (Fade Grub, 8 colours).
+- `psx_post.gdshader`, on the world buffer only: a light vignette toward the corners, a 4 × 4 ordered dither, then fewer colours. The colours are either 32 steps per channel (15-bit, as on the PS1) or our palette (Fade Grub, 8 colours).
 
 Each effect has a slider. A day can turn them up as the shop warps (see "Days and the warp").
 
