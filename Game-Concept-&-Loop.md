@@ -23,7 +23,7 @@ The shop is three side-by-side views the player turns between, plus three close-
 | **Screen View** | Close-up | A Windows 95-style desktop on a monitor | Boots the customer's computer and fixes software issues in Windows | Click the monitor to zoom in ("click to zoom") |
 | **CompuFunDB** | Screen / reference | A DOS database in the style of dBase, in the CompuFun colours, in three columns: the customers, what to check, what to fix | On opening it, the character types up each new customer's report (with keystroke sounds); then the player marks what is wrong among every symptom in the database (some are hidden), and ticks off the fixes as they are done | Click the screen of the work computer in the Right View |
 
-The **post-it note** on the computer acts as the repair ticket: it shows the basic issue (e.g. "Sound not working") and gets a checkbox ticked when the job is done.
+The **post-it note** on the computer acts as the repair ticket: it shows the basic issue (e.g. "Sound not working") and shows a green check by itself once the job is done.
 
 ## Customer dialogue overlay
 
@@ -48,5 +48,5 @@ The database lookup is the core decision. It tells the player which fix to do, a
 4. **Player fixes the computer**, either:
    - **Hardware** (Workview): open the shell and exchange a part.
    - **Software** (Screen View): connect the computer to the screen, boot it and fix it in Windows.
-   - When it is fixed, the player ticks the checkbox on the post-it.
-5. **Call the customer on the phone.** This is only possible once the post-it is ticked. The customer comes back and picks up the computer, and the next customer can come in.
+   - When it is fixed, the post-it shows a green check by itself.
+5. **Call the customer on the phone.** This is only possible once a computer is fixed. The customer comes back and picks up the computer, and the next customer can come in.
