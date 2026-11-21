@@ -131,7 +131,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | `VoiceMood` | pose | the speed, the pitch and the pitch swing of the voice in that pose | `Godot/voices/moods/` |
 | `Conversation` | conversation | an id, the trigger, the condition, once or not, the lines (text and portrait pose) | in the `Customer` file |
 | `Condition` | condition | the days (from, to), the flags that must be set, the flags that must not be set | in the file that uses it |
-| `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, the repair steps for hardware and for software, and for a software problem its check (`SoftwareCheck`): how it breaks a healthy Win95 setup and when that is fixed, the broken part (hardware) | `Godot/problems/` |
+| `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, the repair steps for hardware and for software, and for a software problem its check (`SoftwareCheck`): how it breaks a healthy Win95 setup and when that is fixed. `SettingCheck` checks one setting (muted); `FileCheck` checks one file: its name, or a line of its text; the broken part, for a hardware problem | `Godot/problems/` |
 | `Computer` | computer that a customer brings | Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
 
@@ -148,7 +148,7 @@ Rules:
 
 ## Days and the warp
 
-The game is one week, day 1 to day 7 ([[Storyline]]). Each `Day` has a **warp** value from 0 to 1: how far Win95 "Cambion" has changed the shop.
+The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1996, so day 7 is 6/6/96; Win95 dates the files that the player saves with the day's date. Each `Day` has a **warp** value from 0 to 1: how far Win95 "Cambion" has changed the shop.
 
 - The warp drives the PSX look: fewer colours, more wobble.
 - In the room, a `Warp` node shows its children only when the warp is at or above its own `from` value. You put the Win95-ified props under it in the editor, and the shop changes day by day without code.
@@ -167,7 +167,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of the screen buffer, so the desktop is live in the room and gets the PSX look.
   - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 1280 × 960 (2 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
 - **Why two places:** in the world buffer (480 × 270), the 3D monitor is too small to read the desktop or to click it with precision.
-- **In:** the `Computer` that the keyboard cable is connected to. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. A `ComputerState` node copies it when the computer reaches the bench, so the running desktop never changes the `.tres`, and applies the problem's break to the copy. Until the cable exists (#16), it is the current customer's computer, and a placeholder Power toggle in the Workview starts it; before that the screen shows "NO SIGNAL".
+- **In:** the `Computer` that the keyboard cable is connected to. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. At its first boot, `Game` copies it into the computer's **running copy**, so the running desktop never changes the `.tres`. The running copy lasts for the whole game: a customer who comes back brings the computer as the player left it. Each new job applies its problem's break to the running copy, on top of what is there. A `ComputerState` node shows the running copy and changes it. Notepad and Paint save files into it (File > Save, and a Yes/No/Cancel prompt before unsaved changes are lost). The red power button on its case starts and stops it (#44); before it starts, the screen shows "NO SIGNAL".
 - **Out:** after every change to the copy, `ComputerState` tells `Game` whether the problem's check passes. Undoing a fix, such as muting again, un-fixes the problem and unticks the post-it.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
@@ -192,7 +192,7 @@ Several computers can be in the shop at the same time (decided in #12):
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player drags the cable's plug onto a computer to connect it (dragging it off disconnects) and starts it (#16, #35). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 - **Computers keep running when the cable moves.** Each computer keeps its own Win95 desktop; reconnecting the cable shows it as it was, without a reboot. Only the first connection boots it.
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem, its post-it (ticked or not), its parts, its mat and whether its case is open), the part in the player's hand, the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags and the conversations that have played. All other state is in the scenes.
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem, its post-it (ticked or not), its parts and their screws, its side panel and its mat), the part in the player's hand, the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags, the conversations that have played and the running copy of each computer's Win95 setup. All other state is in the scenes.
 
 `Game.snapshot()` gives the state as plain data, and `Game.restore()` sets it from that data. Every scene draws itself from the state, not from the step that led to it, so a restore can jump into the middle of a day.
 

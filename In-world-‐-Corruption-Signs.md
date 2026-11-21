@@ -7,6 +7,7 @@ EARLY (Hard to notice) EVENTS, Day 1-3:
 - Clippy disappears in all computers, only empty frame where he usually was is left.
 - In world items/actions make windows noises
 - In one of the computers with Cambion Build (not all) all results in the calculator is always 666
+- The entry bell plays a windows sound once
 
 MID (Weird but "justifiable" changes),Day 3-5:
 
