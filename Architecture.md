@@ -27,18 +27,18 @@ The game draws three pictures, called buffers, and puts them together in the win
 | --- | --- | --- |
 | **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View the sharp screen buffer on the 3D monitor |
 | **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
-| **Screen buffer** | 1280 × 960, fixed | the Win95 desktop of the customer's computer |
+| **Screen buffer** | 640 × 480 (VGA), fixed | the Win95 desktop of the customer's computer |
 
 ```mermaid
 flowchart LR
-  screen["screen buffer<br>1280 x 960<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
+  screen["screen buffer<br>640 x 480<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
   world -->|scaled up, 4 x in 1080p| main["main buffer<br>the window<br>UI on top"]
-  screen -->|Screen View: on the 3D screen, 1 x in 1080p| main
+  screen -->|Screen View: on the 3D screen, 2 x in 1080p| main
 ```
 
 - **The main buffer** renders at the resolution of the window. The UI is drawn here, so its text is sharp. Godot's stretch mode `canvas_items` scales the UI to other window sizes.
 - **The world buffer** has a fixed size, so the PSX feel is the same in every window. The main buffer scales it up with sharp pixels: 4 × in 1080p, 8 × at 4K. In a window where the scale is not a whole number, the pixels are a little uneven, or we add black bars.
-- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 1 × in 1080p, 2 × at 4K. A window that is too small scales it down.
+- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 2 × in 1080p, 4 × at 4K. A window that is too small scales it down.
 - **For now we design for a 1080p window.** Other window sizes and the size of the itch.io frame come later.
 - **Renderer:** GL Compatibility (already set). The web build needs it. It has no decals, no SDFGI and no volumetric fog.
 
@@ -128,7 +128,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers, the voice | `Godot/customers/` |
 | `VoiceMood` | pose | the speed, the pitch and the pitch swing of the voice in that pose | `Godot/voices/moods/` |
-| `Conversation` | conversation | an id, the lines (text and portrait pose) | in the `Customer` file |
+| `Conversation` | conversation | an id, the trigger, the condition, once or not, the lines (text and portrait pose) | in the `Customer` file |
+| `Condition` | condition | the days (from, to), the flags that must be set, the flags that must not be set | in the file that uses it |
 | `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, the repair steps for hardware and for software, and for a software problem its check (`SoftwareCheck`): how it breaks a healthy Win95 setup and when that is fixed | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
@@ -136,7 +137,9 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 Rules:
 
 - **CompufunDB is made from the problems.** The CompufunDB screen lists each `Problem`: its symptoms and its repair steps. So the database text is never a second copy that can be out of date.
-- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet: they come with the choices, flags and branches. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
+- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet.
+- **Which conversation plays:** each conversation has a **trigger**, the moment it can play (`ARRIVE`: the customer reaches the counter; more triggers come with their moments), and a **condition**: the days and the flags. When the trigger happens, `Game` plays the first conversation of the customer, from the top, whose trigger and condition match and which has not played yet if it plays **once**. So put the specific conversations above the general ones, and end with one that has no condition.
+- **Flags** are the facts of the story, a name and a number, for example `pierre_installed_cambion = 1`. A flag that is 0 or missing is not set. `Game` holds them.
 - **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
 - **Voices:** [Chimera](https://www.chimera.audio/), a speech synthesizer (MIT), speaks each line in the customer's voice (male, female or child) and in the mood of the line's pose: each pose has a `VoiceMood` with the speed, the pitch and the pitch swing. In the Dialogue tab you pick the voice and press Play to hear a line. `voices/render_voices.gd` renders one WAV per line into `Godot/voices/`. The file name is a hash of the voice, the mood and the text, so the text stays the one fact: an edited line never plays old audio, it is silent until the next render. The dialogue overlay plays the file when it shows the line.
 - **Text that the player reads is in the data**, not in the scenes or the code.
@@ -159,9 +162,9 @@ Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post
 
 Another developer designs and builds the Win95 interface ([[Win95 interface]]). This page only says where it plugs in:
 
-- **Where:** `win95/desktop.tscn` runs in the screen buffer (1280 × 960). One desktop shows in two places:
+- **Where:** `win95/desktop.tscn` runs in the screen buffer (640 × 480). One desktop shows in two places:
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of the screen buffer, so the desktop is live in the room and gets the PSX look.
-  - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 1280 × 960 (1 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
+  - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 1280 × 960 (2 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
 - **Why two places:** in the world buffer (480 × 270), the 3D monitor is too small to read the desktop or to click it with precision.
 - **In:** the `Computer` that the keyboard cable is connected to. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. A `ComputerState` node copies it when the computer reaches the bench, so the running desktop never changes the `.tres`, and applies the problem's break to the copy. Until the cable exists (#16), it is the current customer's computer, and a placeholder Power toggle in the Workview starts it; before that the screen shows "NO SIGNAL".
 - **Out:** after every change to the copy, `ComputerState` tells `Game` whether the problem's check passes. Undoing a fix, such as muting again, un-fixes the problem and unticks the post-it.
@@ -177,7 +180,8 @@ Several computers can be in the shop at the same time (decided in #12):
 
 - **3 customers a day**, on a timer: morning, midday and evening, so the player can work between them. A door bell rings when a customer comes in, so the player hears it while focused on a computer.
 - **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
-- **A full counter pauses the day.** Time stops until a place on the counter is free; then the day goes on and the next customer comes in. The arrivals are scripted: this is a narrative-first game.
+- **A full counter pauses the day.** The next customer waits until the player has cleared a computer from the counter. The arrivals are scripted: this is a narrative-first game.
+- **The customers move the day forward; time doesn't move on its own.** Each arrival sets the time of day (morning, midday, evening), and the sky outside follows. The player is never rushed by a clock.
 - **The player ends the day** by clicking the "Open" sign in the shop window, which closes the shop for the night. The sign works only after all three of the day's customers have come in.
 - **No cart.** The computers wait on the counter.
 - **The customer leaves** when the conversation is done and the player has the job. The customer comes back only when the player calls.
@@ -186,7 +190,9 @@ Several computers can be in the shop at the same time (decided in #12):
 - **The player clicks a computer to focus it**, for a hardware fix.
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags and the conversations that have played. All other state is in the scenes.
+
+`Game.snapshot()` gives the state as plain data, and `Game.restore()` sets it from that data. Every scene draws itself from the state, not from the step that led to it, so a restore can jump into the middle of a day.
 
 | Step ([[Game Concept & Loop]]) | What does it |
 | --- | --- |
@@ -200,7 +206,11 @@ The `Game` state is also what the F9 report saves.
 
 ## F2: debug menu
 
-In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu: the time of day (a slider, and Morning, Noon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
+In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu. It has three tabs:
+
+- **World:** the time of day (a slider, and Morning, Noon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
+- **Game:** the `Game` state: the day, the customer, the phase, the repair, the post-it, the flags and the conversations that have played. A change goes through `Game.restore()`.
+- **Presets:** one button per preset, a state that is set all at once, for example "Javve at the counter on day 1, with a flag". The presets are in the code (`ui/debug_presets.gd`). **Copy state** copies the current state in the same format, so a new preset is a paste. The state in an F9 report has the same format too.
 
 ## F9: feedback
 
@@ -241,7 +251,7 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 ## Decisions to make
 
 1. **Customers in 3D?** The README says customers are 2D cut-outs only. This page suggests both: a 3D body with the face texture walks in, and the portrait shows when they talk. The fallback is a flat cut-out that walks in.
-2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 1280 × 960 (see "Screen and look").
+2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 640 × 480, shown 2 × in the Screen View (see "Screen and look").
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
 4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
 5. **Decided:** the dialogue is our own `Conversation` resources in the `Customer` file, with our own Dialogue tab in the editor, and no addon (see "Content data").
@@ -250,4 +260,4 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 8. **Save game:** do we save between days, or does a play-through take one sitting?
 9. **Decided:** this page keeps the design and the "how to add content" steps. The repo's `docs/architecture.md` keeps the code layout (the folders, the main scene tree, the load-bearing settings) and links here, so a code change carries its layout. Agents load both at the start of each session (`AGENTS.md`).
 10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
-11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?); whether the arrivals run on seconds or on the clock of the day outside.
+11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?).
