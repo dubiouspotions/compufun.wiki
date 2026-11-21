@@ -68,7 +68,7 @@ NICE LADY (GENPOP)
 
 ### Evening
 YOUNG ENTREPRENEUR (C)
-[[Day 2 Evening]]
+[[Day 2 Evening]] BOOTFLOPPY
 
 ## Day 3
 (Mid Corruption signs start)
