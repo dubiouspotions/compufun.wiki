@@ -44,7 +44,7 @@ The database lookup is the core decision. It tells the player which fix to do, a
 
 1. **Customer enters** (Main View). A dialogue helps the player understand the issue.
 2. **Customer puts the computer on the counter.** The basic issue is written on a post-it stuck to the computer.
-3. **Player checks CompuFunDB** (Right View). As the player opens it, the character types up each new customer's name and what they reported, key by key. CompuFunDB lists every symptom it knows, so the report alone does not say what to check: the player checks the computer and marks what is wrong. Marking the wrong symptoms leads to the wrong fix. A certain combination of what is wrong points to a specific fix, and CompuFunDB lists its steps. The player ticks each step once done.
+3. **Player checks CompuFunDB** (Right View). The first time each day, the work computer boots and its modem dials up CompuFun HQ. As the player opens it, the character types up each new customer's name and what they reported, key by key. CompuFunDB lists every symptom it knows, so the report alone does not say what to check: the player checks the computer and marks what is wrong. Marking the wrong symptoms leads to the wrong fix. A certain combination of what is wrong points to a specific fix, and CompuFunDB lists its steps. The player ticks each step once done.
 4. **Player fixes the computer**, either:
    - **Hardware** (Workview): open the shell and exchange a part.
    - **Software** (Screen View): connect the computer to the screen, boot it and fix it in Windows.
