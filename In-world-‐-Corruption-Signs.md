@@ -16,7 +16,7 @@ MID (Weird but "justifiable" changes),Day 3-5:
 - Pipedream pipes start showing in corner (continues with late effects
 - Jumpscare i millisecond of Clippy in store close to counter.
 - Pallette changes towards more Windows shades over the week.
-- Mouse pointer leaves screen when working in windows
+- Windows Mouse pointer can suddenly leave outside of the screen when working in windows
 
 Late (Clearly affected, no questions), Day 5-7:
 - A [x] shows up hovering over top right corner over (regular, non-narrative-connected) cutomer. If you click it - customer dissapears - never comes back
@@ -25,3 +25,4 @@ Late (Clearly affected, no questions), Day 5-7:
 - In world computer mouse is replaced by mouse-setting icon.
 - Shop windows are turned into windows-logo windows
 - CompuFun logo starts reading "CambIon"
+- The curser becomes a windows cursor in real life
