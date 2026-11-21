@@ -31,3 +31,72 @@ Will the player find out about Win95 Cambion during the Temp-week and find a way
 If they do nothing win95 cambion will spread freely and the time and space will bluescreen after day 7.  
 
 
+
+
+# Timeline
+
+## Day 1
+
+### Morning
+
+### Noon
+
+### Evening
+
+
+## Day 2
+(Early corruption signs start)
+
+### Morning
+
+### Noon
+
+### Evening
+
+
+## Day 3
+(Mid Corruption signs start)
+
+### Morning
+
+### Noon
+
+### Evening
+
+
+## Day 4
+
+### Morning
+
+### Noon
+
+### Evening
+
+
+## Day 5
+(Late Corruption signs starts)
+
+### Morning
+
+### Noon
+
+### Evening
+
+
+## Day 6
+
+### Morning
+
+### Noon
+
+### Evening
+
+
+## Day 7
+
+### Morning
+
+### Noon
+
+### Evening
+Space and Time Bluescreens
