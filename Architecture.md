@@ -93,7 +93,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | --- | --- | --- | --- |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems | `Godot/customers/` |
-| `Conversation` | conversation | an id, the lines (text and portrait pose), the replies of the player | in the `Customer` file |
+| `Conversation` | conversation | an id, the lines (text and portrait pose) | in the `Customer` file |
 | `Problem` | problem | the post-it text, the symptoms, the fix (hardware or software), the CompufunDB entry | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
@@ -101,7 +101,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 Rules:
 
 - **CompufunDB is made from the problems.** Each `Problem` holds its own CompufunDB entry, and the CompufunDB screen lists them. So the database text is never a second copy that can be out of date.
-- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time, and then the player picks a reply. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
+- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet: they come with the choices, flags and branches. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
 - **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
 - **Text that the player reads is in the data**, not in the scenes or the code.
 - **The days are the one shared list.** The person who owns the story edits the `Day` files. Everyone else adds customers and problems as new files.
