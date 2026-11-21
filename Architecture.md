@@ -58,8 +58,8 @@ The first build tests the structure and the loop, not the look. The team decides
 - **People:** a grey box with a name, until we have portraits in the game.
 - **The look settings are in place but neutral:** the buffers exist, the 3D renders at full resolution, and the PSX shaders are off.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two now), as `.tres` files. The names and the lines of the customers are samples.
-- **Not in it yet:** F9, the warp, sound and the hardware parts on the shelf. The Workview has a placeholder panel for the hardware fix.
-- **Done when:** you can play one day from the first customer to the last phone call.
+- **Not in it yet:** the warp, sound and the hardware parts on the shelf. The Workview has a placeholder panel for the hardware fix.
+- **Done when:** you can play one day from the first customer to the last phone call, and F9 saves a report.
 
 ## Rooms and views
 
@@ -184,7 +184,7 @@ For now, F9 is only for us: it works in a debug run from the editor, not in the 
 3. Type a note.
 4. Choose **Bug** or **Idea**. Esc cancels.
 
-The game saves one folder per report, with the time and your name: `feedback/2026-11-21_14-05-33_pierre/`.
+The game saves one folder per report, with the time and your name: `feedback/2026-11-21_14-05-33_pierre/`. The name is the first word of `git config user.name`, in lowercase ASCII.
 
 - `shot.png`: the screenshot, with the boxes on it.
 - `report.json`: the note, the kind, the boxes, the `Game` state (day, customer, problem, post-it, view), the room, the camera, the open UI screens, the git commit and the OS. For each box, it also holds the node under the box (the hotspot or the UI control), so we know which thing you meant.
