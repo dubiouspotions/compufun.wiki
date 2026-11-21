@@ -52,7 +52,7 @@ OLD DUDE
 
 ### Evening
 ACTIVIST GUY
-[[Day 1 Evening]] 
+[[Day 1 Evening]] BADRAM
 
 
 ## Day 2
