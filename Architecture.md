@@ -49,13 +49,27 @@ The PSX look is two small shaders in `Godot/shaders/`:
 
 Each effect has a slider. A day can turn them up as the shop warps (see "Days and the warp").
 
+## First build: wireframe
+
+The first build tests the structure and the loop, not the look. The team decides the look later.
+
+- **3D:** grey boxes and planes. Each thing has a label with its name: COUNTER, SHELF, PHONE, MONITOR.
+- **UI:** Godot's default theme, plain panels and text. A grey box with a label shows where art will go.
+- **People:** a grey box with a name, until we have portraits in the game.
+- **The look settings are in place but neutral:** the buffers exist, the 3D renders at full resolution, and the PSX shaders are off.
+- **Content:** one day with one customer for each problem on [[Computer Problems]] (two now), as `.tres` files. The names and the lines of the customers are samples.
+- **Not in it yet:** F9, the warp, sound and the hardware parts on the shelf. The Workview has a placeholder panel for the hardware fix.
+- **Done when:** you can play one day from the first customer to the last phone call.
+
 ## Rooms and views
 
 A **room** is a 3D scene: `Godot/rooms/<room>/<room>.tscn`. The shop is the first room.
 
-A **view** is a fixed point of view in a room: Main View, Left View, Right View, and the close-ups Workview, Screen View and CompufunDB. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers.
+A **view** is a fixed point of view in a room: Main View, Left View, Right View, and the close-ups Workview, Screen View and CompufunDB. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right and behind it (for "back"), so the turning is edited in the inspector too.
 
-A **hotspot** is a thing that the player clicks: the computer on the counter, the monitor, the phone, the shelf. All hotspots use one scene, `hotspot.tscn` (an `Area3D` with a shape). Its inspector says what a click does: go to a view, or open a UI screen.
+The player turns with the left and right arrow keys or the arrow buttons at the sides of the screen, and leaves a close-up with Esc or the Back button.
+
+A **hotspot** is a thing that the player clicks: the computer on the counter, the monitor, the phone, the shelf. All hotspots use one scene, `rooms/hotspot.tscn` (an `Area3D` with a shape). Its inspector says what a click does: go to a view, or call the customer. The view marker says which UI screen opens in its view.
 
 The **customer path** is a `Path3D` in the room, from the door to the counter. Draw it in the editor.
 
@@ -108,13 +122,13 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | --- | --- | --- | --- |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the dialogue, the computer, the problems | `Godot/customers/` |
-| `Problem` | problem | the post-it text, the symptoms, the fix (hardware or software), the CompufunDB entry | `Godot/problems/` |
+| `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, and the repair steps for hardware and for software | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
 
 Rules:
 
-- **CompufunDB is made from the problems.** Each `Problem` holds its own CompufunDB entry, and the CompufunDB screen lists them. So the database text is never a second copy that can be out of date.
+- **CompufunDB is made from the problems.** The CompufunDB screen lists each `Problem`: its symptoms and its repair steps. So the database text is never a second copy that can be out of date.
 - **The dialogue** starts as lines in the `Customer` resource: what the customer says and the replies. If that is too slow to write, we choose a dialogue tool then.
 - **Text that the player reads is in the data**, not in the scenes or the code.
 - **The days are the one shared list.** The person who owns the story edits the `Day` files. Everyone else adds customers and problems as new files.
@@ -143,7 +157,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
 - **Out:** a signal when the player fixes a software problem, with the problem.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
-Until it exists, `win95/desktop.tscn` is a stub with one "Fix" button that sends that signal.
+Until it exists, the main scene uses `win95/desktop_stub.tscn`: a stub with one "Fix" button that sends that signal. The main scene has the desktop scene as an inspector field, so the real desktop replaces the stub without a code change.
 
 Two details for the code: the screen buffer updates always, also when the Screen View is closed, so the 3D monitor stays live. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
 
@@ -187,6 +201,7 @@ Godot/               the Godot project: everything the game loads
   export_presets.cfg Web, Windows Desktop, MacOS, Linux; CI exports them by name
   game.gd            the Game autoload
   shaders/           psx_world.gdshader, psx_post.gdshader
+  rooms/             hotspot.tscn and view_marker.gd, shared by all rooms
   rooms/shop/        shop.tscn, its meshes and textures
   people/<name>/     person.tres, portrait_<pose>.png, face.png
   customers/         one .tres per customer, customer_body.tscn
