@@ -1,5 +1,3 @@
-**Status: suggestion** (Pierre, 2026-11-21). Nothing here is built yet. Comment, change it, or say yes. When we agree, we build from this page. The open decisions are at the end.
-
 This page says how the game is put together and how content gets into it. The game is on [[Game Concept & Loop]] and [[Storyline]]. The code rules are in the repo: `AGENTS.md` and `docs/`.
 
 ## Goals
