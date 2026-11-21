@@ -45,7 +45,6 @@ Hardware:
 ### Symptom locations: Software
 ### List of symptoms: 
 - Sound is muted
-- No other issues
 
 ### Repair solution: 
 Software:
