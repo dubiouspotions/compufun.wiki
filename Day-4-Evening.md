@@ -1,23 +1,21 @@
 The support errand on [[Storyline]], day 4, evening. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Defrag
+### Perceived issue: Mouse glitches
+### Symptom locations: Software
+### List of symptoms: 
+- Slow to boot
+  - How it shows: Windows boots slower than a healthy computer
+- Mouse pointer jumps
+  - How it shows: the mouse skips when moved
+- Folders open slowly
+  - How it shows: a folder takes about 2 seconds to open
 
-### Perceived issue: (How customer is affected)
+### Repair solution: 
+Software:
+1. Go to settings
+2. Start defrag
+3. Wait one day
+4. OK defrag result
 
-### Symptom locations: (Hardware/software/Both/Corruption)
-
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
-
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
-
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+WILL TAKE UNTIL EVENING NEXT DAY
