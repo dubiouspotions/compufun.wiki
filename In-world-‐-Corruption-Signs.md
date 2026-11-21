@@ -7,7 +7,6 @@ EARLY (Hard to notice) EVENTS, Day 1-3:
 - Clippy disappears in all computers, only empty frame where he usually was is left.
 - In world items/actions make windows noises
 
-
 MID (Weird but "justifiable" changes),Day 3-5:
 
 - Windows trashcan blinks in and out replacing office trash
@@ -19,8 +18,8 @@ MID (Weird but "justifiable" changes),Day 3-5:
 - Mouse pointer leaves screen when working in windows
 
 Late (Clearly affected, no questions), Day 5-7:
-- A [x] shows up hovering over top right corner over (regular, non-narrative) cutomer. If you click it - customer dissapears - never comes back
+- A [x] shows up hovering over top right corner over (regular, non-narrative-connected) cutomer. If you click it - customer dissapears - never comes back
 - Pipedreams from MID-effects spread noticeably in from corner
 - A poster on the wall falls off with the "winning effect" from Solitaire 95.
 - In world computer mouse is replaced by mouse-setting icon.
-- 
+- Shop windows are turned into windows-logo windows
