@@ -16,9 +16,10 @@ The shop is three side-by-side views the player turns between, plus three close-
 | View | Type | What the player sees | What the player does | How to get there |
 | --- | --- | --- | --- | --- |
 | **Main View** | Hub | The counter where customers stand and leave their computers | Talks to customers; clicks a computer box on the counter to start working on it | Start view; turn back from the left or right view |
-| **Left View (Storage)** | Side view | Storage shelves and an old computer with keyboard | Presumably picks spare parts for hardware swaps | Turn left from the Main View |
+| **Left View (Storage)** | Side view | Storage shelves and an old computer with keyboard | Clicks the storage door to pick new parts from the shelves ([[Hardware Repair]]) | Turn left from the Main View |
 | **Right View (Work Computer)** | Side view | Desk with the shop's own work computer ("if this, then" on screen) | Opens the Company Database | Turn right from the Main View |
-| **Workview** | Close-up | The customer's computer case on the bench, with a post-it note | Removes the outer shell (ytterskal) and swaps up to 3 exchangeable hardware parts | Click the computer box on the counter |
+| **Storage View** | Close-up | The storage shelves, one box per part | Takes a new part from a box | Click the storage door in the Left View |
+| **Workview** | Close-up | The customer's computer case on the bench, with a post-it note | Removes the side panel and swaps the parts: motherboard, CPU, fan, GPU and hard drive ([[Hardware Repair]]) | Click the computer box on the counter |
 | **Screen View** | Close-up | A Windows 95-style desktop on a monitor | Boots the customer's computer and fixes software issues in Windows | Click the monitor to zoom in ("click to zoom") |
 | **Company Database** | Screen / reference | A list of issues on the left, the matching fix on the right (e.g. "remove fan, replace fan") | Looks up which combination of issues leads to which fix | Click the screen of the work computer in the Right View |
 

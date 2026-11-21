@@ -63,13 +63,13 @@ The first build tested the structure and the loop with grey boxes. The placehold
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
 - **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
-- **Not in it yet:** the warp, sound other than the voices, the hardware parts on the shelf, and the portraits in the dialogue. The Workview has a placeholder panel for the hardware fix.
+- **Not in it yet:** the warp, sound other than the voices, and the portraits in the dialogue. The Workview has a placeholder panel for the hardware fix.
 
 ## Rooms and views
 
 A **room** is a 3D scene: `Godot/rooms/<room>/<room>.tscn`. The shop is the first room.
 
-A **view** is a fixed point of view in a room: Main View, Left View, Right View, and the close-ups Workview, Screen View and CompufunDB. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right and behind it (for "back"), so the turning is edited in the inspector too.
+A **view** is a fixed point of view in a room: Main View, Left View, Right View, and the close-ups Workview, Screen View, CompufunDB and Storage View. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right and behind it (for "back"), so the turning is edited in the inspector too.
 
 The player turns with the left and right arrow keys or the arrow buttons at the sides of the screen, and leaves a close-up with Esc or the Back button.
 
@@ -125,13 +125,14 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 
 | Resource | One file per | What it holds | Folder |
 | --- | --- | --- | --- |
+| `Part` | part (motherboard, CPU, fan, GPU, hard drive) | the kind, the name, the 3D model. Every computer has one of each ([[Hardware Repair]]) | `Godot/parts/` |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems, the colour of the trousers, the voice | `Godot/customers/` |
 | `VoiceMood` | pose | the speed, the pitch and the pitch swing of the voice in that pose | `Godot/voices/moods/` |
 | `Conversation` | conversation | an id, the trigger, the condition, once or not, the lines (text and portrait pose) | in the `Customer` file |
 | `Condition` | condition | the days (from, to), the flags that must be set, the flags that must not be set | in the file that uses it |
-| `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, the repair steps for hardware and for software, and for a software problem its check (`SoftwareCheck`): how it breaks a healthy Win95 setup and when that is fixed | `Godot/problems/` |
-| `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
+| `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, the repair steps for hardware and for software, and for a software problem its check (`SoftwareCheck`): how it breaks a healthy Win95 setup and when that is fixed, the broken part (hardware) | `Godot/problems/` |
+| `Computer` | computer that a customer brings | Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
 
 Rules:
@@ -191,7 +192,7 @@ Several computers can be in the shop at the same time (decided in #12):
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 - **Computers keep running when the cable moves.** Each computer keeps its own Win95 desktop; reconnecting the cable shows it as it was, without a reboot. Only the first connection boots it.
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags and the conversations that have played. All other state is in the scenes.
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem, its post-it (ticked or not), its parts, its mat and whether its case is open), the part in the player's hand, the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view, the flags and the conversations that have played. All other state is in the scenes.
 
 `Game.snapshot()` gives the state as plain data, and `Game.restore()` sets it from that data. Every scene draws itself from the state, not from the step that led to it, so a restore can jump into the middle of a day.
 

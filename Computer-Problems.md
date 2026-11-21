@@ -5,6 +5,8 @@ Present computer problems as follows:
 
 > ###Symptom locations: (Hardware/software/Both/Corruption)
 
+> ###Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+
 > ###List of symptoms: (Combined list needs to be unique for specific repair solution)
 
 > ###Repair solution: (Step by step, mark hardware/software if/when applicable)
@@ -24,6 +26,7 @@ Present computer problems as follows:
 ## Shortname: Dust Overheat
 ### Perceived issue: Windows starts and turns off
 ### Symptom locations: Hardware
+### Broken part: Fan
 ### List of symptoms: 
 - Windows starts booting but comp turns off (heat warning?)
 - Fan is full of dust
