@@ -7,7 +7,7 @@ Present computer problems as follows:
 
 > ###Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
 
-> ###List of symptoms: (Combined list needs to be unique for specific repair solution)
+> ###List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
 
 > ###Repair solution: (Step by step, mark hardware/software if/when applicable)
 
@@ -28,8 +28,10 @@ Present computer problems as follows:
 ### Symptom locations: Hardware
 ### Broken part: Fan
 ### List of symptoms: 
-- Windows starts booting but comp turns off (heat warning?)
-- Fan is full of dust
+- Shuts down while booting
+  - How it shows: Windows starts booting, then the computer turns off (a heat warning?)
+- Fan clogged with dust
+  - How it shows: the fan is full of dust in the Workview
 
 ### Repair solution: 
 Hardware:
@@ -45,6 +47,7 @@ Hardware:
 ### Symptom locations: Software
 ### List of symptoms: 
 - Sound is muted
+  - How it shows: the volume is muted in Windows
 
 ### Repair solution: 
 Software:
@@ -54,9 +57,12 @@ Software:
 ### Perceived issue: Mouse glitches
 ### Symptom locations: Software
 ### List of symptoms: 
-- Windows boots slower
-- Mouse skips when moved
-- Folder opening is slow (2 sec delay
+- Slow to boot
+  - How it shows: Windows boots slower than a healthy computer
+- Mouse pointer jumps
+  - How it shows: the mouse skips when moved
+- Folders open slowly
+  - How it shows: a folder takes about 2 seconds to open
 
 ### Repair solution: 
 Software:
@@ -82,9 +88,12 @@ Software:
 ### Perceived issue: Can't open images
 ### Symptom locations: Software
 ### List of symptoms: 
-- Error message when opening images (can't find .exe)
-- Customer tampering (If asked customer informs problem appeared after their action)
-- Error message/Link corrupted when following link to image program in start menu
+- Images won't open: program not found
+  - How it shows: an error message when opening an image (can't find the .exe)
+- Customer changed something
+  - How it shows: if asked, the customer says the problem appeared after something they did
+- Start menu shortcut broken
+  - How it shows: an error message, or a corrupted link, when following the Start menu link to the image program
 
 ### Repair solution: 
 Software:
