@@ -32,7 +32,7 @@ Hardware:
 
 
 ## Shortname: NoSound
-### Perceived issue: Canät hear sounds
+### Perceived issue: Can't hear sounds
 ### Symptom locations: Software
 ### List of symptoms: 
 - Sound is muted
