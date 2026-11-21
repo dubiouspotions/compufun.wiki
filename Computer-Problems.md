@@ -15,7 +15,7 @@ Present computer problems as follows:
 
 ***
 
-Shortname: Dust Overheat
+### Shortname: Dust Overheat
 Perceived issue: Windows starts and turns off
 Symptom locations: Hardware
 List of symptoms: 
@@ -31,7 +31,7 @@ Hardware:
 5. Remount shell
 
 
-Shortname: NoSound
+### Shortname: NoSound
 Perceived issue: Canät hear sounds
 Symptom locations: Software
 List of symptoms: 
