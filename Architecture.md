@@ -92,7 +92,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | Resource | One file per | What it holds | Folder |
 | --- | --- | --- | --- |
 | `Person` | photographed person | the name, the portraits (one per pose), the face texture | `Godot/people/<name>/` |
-| `Customer` | customer | the person, the name in the game, the dialogue, the computer, the problems | `Godot/customers/` |
+| `Customer` | customer | the person, the name in the game, the conversations, the computer, the problems | `Godot/customers/` |
+| `Conversation` | conversation | an id, the lines (text and portrait pose), the replies of the player | in the `Customer` file |
 | `Problem` | problem | the post-it text, the symptoms, the fix (hardware or software), the CompufunDB entry | `Godot/problems/` |
 | `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
@@ -100,7 +101,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 Rules:
 
 - **CompufunDB is made from the problems.** Each `Problem` holds its own CompufunDB entry, and the CompufunDB screen lists them. So the database text is never a second copy that can be out of date.
-- **The dialogue** starts as lines in the `Customer` resource: what the customer says and the replies. If that is too slow to write, we choose a dialogue tool then.
+- **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time, and then the player picks a reply. The counter plays the conversation `arrive`. Which conversation plays in which situation (the day, the phone, flags) comes next.
+- **The Dialogue tab** in the Godot editor (`addons/dialogue_editor/`) lists every customer and its conversations, so you can read and edit all the text in one place. It saves the same `Customer` files as the inspector. It works only in the editor, because an exported game cannot write its own files.
 - **Text that the player reads is in the data**, not in the scenes or the code.
 - **The days are the one shared list.** The person who owns the story edits the `Day` files. Everyone else adds customers and problems as new files.
 
@@ -181,6 +183,7 @@ Godot/
   days/              day_1.tres to day_7.tres
   ui/                dialogue overlay, post-it, CompufunDB, F9 screen, theme.tres
   win95/             the Win95 interface (the Win95 developer's folder)
+  addons/dialogue_editor/  the Dialogue tab in the editor
 feedback/            the F9 reports (outside Godot, so Godot does not import them)
 original files/      the source files: photos, PSD, palettes
 ```
@@ -213,7 +216,7 @@ Main (Node)
 2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 1280 × 960 (see "Screen and look").
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
 4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
-5. **Dialogue:** lines in the `Customer` resource first, or a dialogue tool from the start?
+5. **Decided:** the dialogue is our own `Conversation` resources in the `Customer` file, with our own Dialogue tab in the editor, and no addon (see "Content data").
 6. **F9:** only Bug and Idea?
 7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
 8. **Save game:** do we save between days, or does a play-through take one sitting?
