@@ -131,7 +131,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | `Conversation` | conversation | an id, the trigger, the condition, once or not, the lines (text and portrait pose) | in the `Customer` file |
 | `Condition` | condition | the days (from, to), the flags that must be set, the flags that must not be set | in the file that uses it |
 | `Problem` | problem | the fields of [[Computer Problems]]: the short name, the perceived issue (the post-it text), where the symptoms are (hardware, software or both), the symptoms, the repair steps for hardware and for software, and for a software problem its check (`SoftwareCheck`): how it breaks a healthy Win95 setup and when that is fixed. `SettingCheck` checks one setting (muted); `FileCheck` checks one file: its name, or a line of its text | `Godot/problems/` |
-| `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the Win95 setup (see below) | in the `Customer` file |
+| `Computer` | computer that a customer brings | the 3 hardware parts, Cambion or not, the case material and the sticker, the Win95 setup (see below) | in the `Customer` file |
 | `Day` | day of the week (1 to 7) | the customers in order, the warp of the day | `Godot/days/` |
 
 Rules:
