@@ -126,7 +126,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of that viewport, so the desktop is live in the room and gets the PSX look.
   - **In the Screen View, 1:1.** The camera moves until the monitor fills the screen. Then a `SubViewportContainer` in the UI layer shows the same viewport at full size, sharp. The container passes the mouse and the keys to the desktop.
 - **Why two displays:** the 3D picture is 480 × 270, so the desktop on the 3D monitor has a small fraction of its pixels. You cannot read its text there or click it with precision.
-- **In:** the `Computer` of the current customer. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. A `ComputerState` node boots from a copy of it, so the running desktop never changes the `.tres`.
+- **In:** the `Computer` that the keyboard cable is connected to. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. A `ComputerState` node boots from a copy of it, so the running desktop never changes the `.tres`.
 - **Out:** a signal when the player fixes a software problem, with the problem.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
@@ -136,15 +136,24 @@ Two details for the code: the desktop viewport updates always, also when the Scr
 
 ## The game state and the loop
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the current customer, the post-it (ticked or not), the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
+Several computers can be in the shop at the same time (decided in #12):
+
+- **At most 3 customers a day.**
+- **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
+- **No cart.** The computers wait on the counter.
+- **The customer leaves** when the conversation is done, and comes back when the player calls.
+- **The player focuses one computer at a time** for a hardware fix.
+- **A software fix goes through the bench screen and the keyboard cable.** The player moves them to a computer on the counter (#16).
+
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
 
 | Step ([[Game Concept & Loop]]) | What does it |
 | --- | --- |
-| 1. The customer enters | the room moves the customer along the path; the dialogue overlay opens |
-| 2. The computer goes on the counter, with the post-it | the room shows the computer; the post-it shows the `Problem` text |
+| 1. A customer enters | the room moves the customer along the path; the dialogue overlay opens |
+| 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text |
 | 3. The player checks CompufunDB | the CompufunDB screen, in the Right View |
-| 4. The player fixes it: hardware (Workview) or software (Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks the post-it |
-| 5. The player calls the customer | the phone works only with a ticked post-it; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back; the next customer comes in |
+| 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks that computer's post-it |
+| 5. The player calls the customer | the phone works only with a ticked post-it; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back and takes the computer |
 
 The `Game` state is also what the F9 report saves.
 
@@ -220,4 +229,5 @@ Main (Node)
 6. **F9:** only Bug and Idea?
 7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
 8. **Save game:** do we save between days, or does a play-through take one sitting?
-9. **The home of this page:** the wiki keeps the design and the "how to add content" steps. The repo `docs/architecture.md` keeps the code layout and links here. Then one fact has one home.
+9. **Several computers (#12, #16, #27):** the loop above is decided. Still open: how the player picks the computer in focus; when the next customer comes in; what a computer left overnight means (does its customer come back the next day?); where the bench screen stands, what it shows with no computer connected, and how the player connects the cable.
+10. **The home of this page:** the wiki keeps the design and the "how to add content" steps. The repo `docs/architecture.md` keeps the code layout and links here. Then one fact has one home.
