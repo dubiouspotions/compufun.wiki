@@ -236,7 +236,7 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 
 | Step ([[Game Concept & Loop]]) | What does it |
 | --- | --- |
-| 1. A customer enters | the room moves the customer along the path, carrying their computer; the dialogue overlay opens once the player faces them (a view marker with `faces_customer`), and until then the customer calls out (`ui/customer_calling.tscn`) |
+| 1. A customer enters | the room moves the customer along the path, carrying their computer; the dialogue overlay opens once the player faces them (a view marker with `faces_customer`), and until then the customer calls out (`ui/customer_calling.tscn`), in a box at the edge of the screen toward them, with an arrow that points at them |
 | 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text; the customer turns and walks back out to the alley, and the next customer can come in only after they have left |
 | 3. The player checks CompuFunDB | `compufun_db/compufun_db.tscn` in the screen buffer of the work computer, in the Right View |
 | 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; a fixed computer is ready for pickup at once, and its post-it shows the green check |
