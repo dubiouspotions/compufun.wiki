@@ -1,4 +1,4 @@
-This page says how the game is put together and how content gets into it. The game is on [[Game Concept & Loop]] and [[Storyline]]. The code rules are in the repo: `AGENTS.md` and `docs/`.
+This page says how the game is put together and how content gets into it. The game is on [[Game Concept & Loop]] and [[Storyline]]. The code rules and the code layout are in the repo: `AGENTS.md`, `docs/architecture.md` and `docs/`.
 
 ## Goals
 
@@ -223,56 +223,7 @@ The `feedback/` folder stays as a local backup, also when the send fails. Git ig
 
 ## Folders
 
-```
-Godot/               the Godot project: everything the game loads
-  main.tscn          the game: the world viewport, the UI layer, the F9 layer (run/main_scene)
-  export_presets.cfg Web, Windows Desktop, MacOS, Linux; CI exports them by name
-  game.gd            the Game autoload
-  shaders/           psx_world.gdshader, psx_post.gdshader, psx_post_world.tres (the world's post material)
-  props/             one scene per placeholder model: crt_monitor, pc_tower, counter, shelf, ...
-  materials/         one shared material per surface; textures/ holds the PNGs
-  rooms/             hotspot.tscn and view_marker.gd, shared by all rooms
-  rooms/shop/        shop.tscn, storage.tscn (the storage room), outside.tscn (the back alley, the sky, day and night, rain), their meshes and textures
-  people/<name>/     person.tres, portrait_<pose>.png, face.png
-  customers/         one .tres per customer, customer_body.tscn
-  problems/          one .tres per problem
-  days/              day_1.tres to day_7.tres
-  ui/                loading screen, dialogue overlay, post-it, CompufunDB, screen view, debug menu, F9 screen, theme.tres
-  ui/logos/          the CompuFun logos (the loading screen, the boot splash, the sign in the shop)
-  win95/             the Win95 interface (the Win95 developer's folder)
-  addons/dialogue_editor/  the Dialogue tab in the editor
-feedback/            the F9 reports (outside Godot, so Godot does not import them)
-tools/               scripts; sync-wiki.sh clones or pulls this wiki into wiki/
-wiki/                this wiki, cloned by tools/sync-wiki.sh (ignored by the repo)
-docs/                the rules for people and agents: code standard, build, gotchas, glossary
-.github/workflows/   CI: export on push, itch.io deploy, Discord notifications
-```
-
-Play starts `ui/loading_screen.tscn`, which loads the main scene in the background:
-
-```
-Main (Node)                              the main buffer: the window
-├─ World (SubViewportContainer, psx_post material, scaled to the window)
-│  └─ SubViewport (480 × 270)            the world buffer
-│     └─ the room (shop.tscn); its monitor shows the screen buffer
-├─ UI (CanvasLayer)
-│  ├─ the UI screens
-│  └─ ScreenView (screen_view.tscn: follows the 3D screen, fades in for the Screen View)
-│     └─ SubViewportContainer
-│        └─ SubViewport (1280 × 960)     the screen buffer: updates always, embeds sub-windows
-│           └─ win95/desktop.tscn
-├─ DebugMenu (CanvasLayer, F2)
-└─ Feedback (CanvasLayer, on top of everything)
-```
-
-### Load-bearing settings
-
-Do not change these without the team:
-
-- **The Godot project is in `Godot/`, not the repo root.** Docs, CI and art sources stay out of Godot's import scan. CI's `working-directory` and artifact paths assume it.
-- **GL Compatibility renderer.** The web export needs it. Forward+ breaks the web build.
-- **`textures/vram_compression/import_etc2_astc=true`.** The macOS export is universal (arm64) and needs ETC2/ASTC textures. Without it, the macOS export fails.
-- **The names of the export presets** (`Web`, `Windows Desktop`, `MacOS`, `Linux`). CI exports them by name.
+The folders, the main scene tree and the load-bearing settings are in the repo, in `docs/architecture.md`, so they change in the same commit as the code.
 
 ## Who edits what
 
@@ -291,7 +242,6 @@ Do not change these without the team:
 6. **F9:** only Bug and Idea?
 7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
 8. **Save game:** do we save between days, or does a play-through take one sitting?
-9. **Decided:** this page is the only architecture file. The repo has no copy; agents load this page at the start of each session (`AGENTS.md`).
+9. **Decided:** this page keeps the design and the "how to add content" steps. The repo's `docs/architecture.md` keeps the code layout (the folders, the main scene tree, the load-bearing settings) and links here, so a code change carries its layout. Agents load both at the start of each session (`AGENTS.md`).
 10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
 11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: how the player picks the computer in focus; when the next customer comes in; what a computer left overnight means (does its customer come back the next day?); where the bench screen stands, what it shows with no computer connected, and how the player connects the cable.
-12. **The home of this page:** the wiki keeps the design and the "how to add content" steps. The repo `docs/architecture.md` keeps the code layout and links here. Then one fact has one home.
