@@ -216,10 +216,11 @@ Two details for the code: the screen buffer updates always, also when the Screen
 
 Several computers can be in the shop at the same time (decided in #12):
 
-- **3 customers a day**, on a timer: the first comes 5 to 8 s after the day starts, and each next one 20 to 40 s after the previous one leaves, so the player can work between them. A door bell rings when a customer comes in, so the player hears it while focused on a computer.
+- **3 customers a day**, on a timer: the first comes 5 to 8 s after the player opens the shop, and each next one 20 to 40 s after the previous one leaves, so the player can work between them. A door bell rings when a customer comes in, so the player hears it while focused on a computer.
 - **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
 - **A full counter pauses the day.** The next customer waits until the player has cleared a computer from the counter. The arrivals are scripted: this is a narrative-first game.
-- **The customers move the day forward; time doesn't move on its own.** The day starts in the morning; the second and third arrivals make it midday and afternoon, and closing the shop makes it evening. The sky outside follows. The player is never rushed by a clock.
+- **The customers move the day forward; time doesn't move on its own.** The day starts in the morning with the shop closed; the second and third arrivals make it midday and afternoon, and closing the shop makes it evening. The sky outside follows. The player is never rushed by a clock.
+- **The player opens the shop each morning** by clicking the "Open" sign in the shop window, with no confirm; no customer comes until then (Mascolls, #100).
 - **The player ends the day** by clicking the "Open" sign in the shop window and confirming. The sign works only after all of the day's customers have come in and left. The evening fades to black, "DAY N" shows, and the next day starts in the morning; after day 7 the week ends (#47).
 - **No cart.** The computers wait on the counter.
 - **The customer leaves** when the conversation is done and the player has the job. The customer comes back only when the player calls.
