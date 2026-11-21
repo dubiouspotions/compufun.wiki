@@ -4,13 +4,14 @@ Decided with Pierre on 2026-11-21: five parts, the real order, old parts go in t
 
 ## The parts
 
-Every computer has five parts, one in each place:
+Every computer has seven places. Each takes one part; the two RAM slots both take RAM:
 
 | Part | Where it sits | Comes out only after |
 | --- | --- | --- |
-| Motherboard | on the side wall of the case | the CPU, the fan and the GPU |
+| Motherboard | on the side wall of the case | the CPU, the fan, the RAM and the GPU |
 | CPU | on the motherboard | the fan |
 | Fan | on the CPU | – |
+| RAM (two modules) | in the two RAM slots of the motherboard | – |
 | GPU (graphics card) | in a slot of the motherboard | – |
 | Hard drive | in a drive bay | – |
 
@@ -34,7 +35,9 @@ What the player can use now has a thin pulsing outline that follows its shape (a
 
 The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, and the side panel is on with its two screws in. Then the player ticks the post-it, as before.
 
-A computer with an empty place does not switch on.
+A computer with an empty place does not switch on, except that one RAM module is enough: the BIOS then counts half the memory.
+
+A computer can run open (decided 2026-11-21), so the player can test a part, such as a RAM module, without screwing the panel on. Nothing comes out or goes in while it runs.
 
 ## The storage room
 
@@ -44,7 +47,7 @@ A computer with an empty place does not switch on.
 
 ## In the data and the code
 
-- **`Part`**: a resource, one file per part in `Godot/parts/`: the name, the part that it sits on, and the 3D model. The computer mouse (`mouse.tres`) is a part too, but no computer has a place for it: the ceiling mouse drops it ([[Architecture]]).
-- **`Problem`**: `broken_part`, the part that is broken. It is empty for a software problem.
+- **`Part`**: a resource, one file per part in `Godot/parts/`: the name, the part that it sits on, and the 3D model. A place is a `Part` too (`Part.IDS`); a place whose `takes` names another part holds that part's pieces, as `ram_1` and `ram_2` hold `ram`. The computer mouse (`mouse.tres`) is a part too, but no computer has a place for it: the ceiling mouse drops it ([[Architecture]]).
+- **`Problem`**: `broken_part`, the part that is broken. It is empty for a software problem. When several places take that part, as the RAM slots do, one of them, at random, holds the broken piece.
 - **`Piece`**: one real part, which part it is and whether it is broken.
 - **`Game`** keeps the piece in the player's hand and the pieces in the storage bin. Each job keeps the parts in its places, the side panel and its two screws, and the parts on its mat. `Job.hardware_fixed` follows from these, so it is never a second copy.
