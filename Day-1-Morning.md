@@ -1,23 +1,19 @@
 The support errand on [[Storyline]], day 1, morning. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Dust Overheat
+### Perceived issue: Windows starts and turns off
+### Symptom locations: Hardware
+### Broken part: Fan
+### List of symptoms: 
+- Hangs and reboots at startup
+  - How it shows: a second into the Windows startup sound, the computer stops answering and the sound sags, then it freezes in a buzz, and a few seconds later it reboots
+- Fan clogged with dust
+  - How it shows: the fan is full of dust in the Workview
 
-### Perceived issue: (How customer is affected)
-
-### Symptom locations: (Hardware/software/Both/Corruption)
-
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
-
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
-
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+### Repair solution: 
+Hardware:
+1. Remove computer shell 
+2. Remove fan, throw in trash
+3. Get new fan from storage
+4. install fan
+5. Remount shell
