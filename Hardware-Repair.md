@@ -25,7 +25,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
    - click its empty place: the part goes in;
    - click the mat beside the computer: the part lies there until you take it again;
    - click the trash can under the work desk: the part is gone.
-5. Get a new part from the storage room: turn left, click the storage door, and click the box of that part on the shelf. The shelves never run out.
+5. Get a new part from the storage room: turn left, click the storage door, and click the box of that part on the parts desk. The boxes never run out.
 6. Put the new part in, press **Close the case** in the Workview panel, and switch the computer on.
 
 ## When the hardware is fixed
@@ -36,8 +36,8 @@ A computer with an empty place does not switch on.
 
 ## The storage room
 
-- The shelves hold one box per part. Each box shows its part, so it needs no label.
-- From the Left View, a click on the storage door goes to the **Storage View**, a close-up of the shelves. Back returns to the Left View.
+- A desk in the storage room holds one box per part. Each box shows its part on top, so it needs no label.
+- From the Left View, a click on the storage door goes to the **Storage View**, a close-up of the parts desk. Back returns to the Left View.
 
 ## In the data and the code
 
