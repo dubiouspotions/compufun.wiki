@@ -57,7 +57,9 @@ The first build tested the structure and the loop with grey boxes. The placehold
 - **Textures:** small basic textures (64 × 64 px or less) in `Godot/materials/textures/`. Each surface has one shared material in `Godot/materials/`. To change a surface, replace its PNG and keep the name.
 - **The PSX look is on:** the world buffer is 480 × 270, every surface uses `psx_world`, and `psx_post` cuts the colours to 32 steps per channel with a dither.
 - **No labels on things.** The mouse cursor turns into a hand over a hotspot.
-- **The street:** the shop windows and the open door show the street: the sidewalk, the road, a parked car, lamp posts and the buildings across the street. Customers walk in from the street.
+- **The back alley:** the shop windows and the open door show a back alley: asphalt with puddles, a dumpster, boxes, a lamp post, a low garden wall with a hedge, trees behind it, and the backs of other buildings. Customers walk in along the alley.
+- **Day and night, and rain:** see "Days and the warp". The debug menu (F2) changes them.
+- **Loading:** the boot splash shows the red CompuFun sign; then a loading screen with the black logo loads the game.
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
 - **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
@@ -141,7 +143,7 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Each `Day` has a **warp** 
 
 - The warp drives the PSX look: fewer colours, more wobble.
 - In the room, a `Warp` node shows its children only when the warp is at or above its own `from` value. You put the Win95-ified props under it in the editor, and the shop changes day by day without code.
-- **The time of day:** each day has a morning, a noon and an evening ([[Storyline]]). The street outside the windows can show it: the shop's `Sun` light and the sky colour are the place to change it.
+- **The time of day:** each day has a morning, a noon and an evening ([[Storyline]]). The `Outside` node (`rooms/shop/outside.tscn`) runs the time of day and the weather: the sun (moonlight at night), the sky, the fog, the lamps (on from dusk) and the rain. Its colours over the day are gradients and a curve in its inspector. Its clock can run (`day_minutes`) or stand still.
 - After day 7, if the player did nothing, the game ends with the bluescreen.
 
 ## The UI
@@ -177,6 +179,10 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 | 5. The player calls the customer | the phone works only with a ticked post-it; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back; the next customer comes in |
 
 The `Game` state is also what the F9 report saves.
+
+## F2: debug menu
+
+In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu: the time of day (a slider, and Morning, Noon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
 
 ## F9: feedback
 
@@ -214,12 +220,13 @@ Godot/               the Godot project: everything the game loads
   props/             one scene per placeholder model: crt_monitor, pc_tower, counter, shelf, ...
   materials/         one shared material per surface; textures/ holds the PNGs
   rooms/             hotspot.tscn and view_marker.gd, shared by all rooms
-  rooms/shop/        shop.tscn, and street.tscn (the street outside the windows)
+  rooms/shop/        shop.tscn, and outside.tscn (the back alley, the sky, day and night, rain)
   people/<name>/     person.tres, portrait_<pose>.png, face.png
   customers/         one .tres per customer, customer_body.tscn
   problems/          one .tres per problem
   days/              day_1.tres to day_7.tres
-  ui/                dialogue overlay, post-it, CompufunDB, screen view, F9 screen, theme.tres
+  ui/                loading screen, dialogue overlay, post-it, CompufunDB, screen view, debug menu, F9 screen, theme.tres
+  ui/logos/          the CompuFun logos (the loading screen, the boot splash, the sign in the shop)
   win95/             the Win95 interface (the Win95 developer's folder)
 feedback/            the F9 reports (outside Godot, so Godot does not import them)
 tools/               scripts; sync-wiki.sh clones or pulls this wiki into wiki/
@@ -228,7 +235,7 @@ docs/                the rules for people and agents: code standard, build, gotc
 .github/workflows/   CI: export on push, itch.io deploy, Discord notifications
 ```
 
-The main scene:
+Play starts `ui/loading_screen.tscn`, which loads the main scene in the background:
 
 ```
 Main (Node)                              the main buffer: the window
@@ -241,6 +248,7 @@ Main (Node)                              the main buffer: the window
 │     └─ SubViewportContainer
 │        └─ SubViewport (800 × 600)      the screen buffer: updates always, embeds sub-windows
 │           └─ win95/desktop.tscn
+├─ DebugMenu (CanvasLayer, F2)
 └─ Feedback (CanvasLayer, on top of everything)
 ```
 
