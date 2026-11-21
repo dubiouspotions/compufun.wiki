@@ -147,7 +147,7 @@ Rules:
 
 ## Days and the warp
 
-The game is one week, day 1 to day 7 ([[Storyline]]). Each `Day` has a **warp** value from 0 to 1: how far Win95 "Cambion" has changed the shop.
+The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1996, so day 7 is 6/6/96; Win95 dates the files that the player saves with the day's date. Each `Day` has a **warp** value from 0 to 1: how far Win95 "Cambion" has changed the shop.
 
 - The warp drives the PSX look: fewer colours, more wobble.
 - In the room, a `Warp` node shows its children only when the warp is at or above its own `from` value. You put the Win95-ified props under it in the editor, and the shop changes day by day without code.
