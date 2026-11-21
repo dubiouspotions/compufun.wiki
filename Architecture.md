@@ -63,7 +63,7 @@ The first build tested the structure and the loop with grey boxes. The placehold
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
 - **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
-- **Not in it yet:** the warp, sound other than the voices, and the portraits in the dialogue. The Workview has a placeholder panel for the hardware fix.
+- **Not in it yet:** the warp, sound other than the voices, and the portraits in the dialogue. The Workview panel says what to do next and closes the case; the hardware repair is on [[Hardware Repair]].
 
 ## Rooms and views
 
