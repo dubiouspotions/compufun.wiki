@@ -1,23 +1,14 @@
 The support errand on [[Storyline]], day 2, evening. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Bootfloppy
+### Perceived issue: Computer doesn't start - just a bunch of text
+### Symptom locations: Hardware
+### List of symptoms: 
+- Error message when booting "Non-System disk or disk error
+Replace and press any key when ready"
+- Diskette in Diskdrive
 
-### Perceived issue: (How customer is affected)
-
-### Symptom locations: (Hardware/software/Both/Corruption)
-
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
-
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
-
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+### Repair solution: 
+Software:
+1. Click eject button for diskette drive
+2. Turn off and on computer without disk in A: drive
