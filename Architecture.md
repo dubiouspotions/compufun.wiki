@@ -175,13 +175,16 @@ Two details for the code: the screen buffer updates always, also when the Screen
 
 Several computers can be in the shop at the same time (decided in #12):
 
-- **At most 3 customers a day.**
+- **3 customers a day**, on a timer: morning, midday and evening, so the player can work between them. A door bell rings when a customer comes in, so the player hears it while focused on a computer.
 - **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
+- **A full counter pauses the day.** Time stops until a place on the counter is free; then the day goes on and the next customer comes in. The arrivals are scripted: this is a narrative-first game.
+- **The player ends the day** by clicking the "Open" sign in the shop window, which closes the shop for the night. The sign works only after all three of the day's customers have come in.
 - **No cart.** The computers wait on the counter.
-- **The customer leaves** when the conversation is done and the player has the job. The customer comes back only after the player has fixed the computer and called.
-- **Each computer has its own post-it**, with a short note of its problem, so the player can tell the jobs apart.
+- **The customer leaves** when the conversation is done and the player has the job. The customer comes back only when the player calls.
+- **The phone calls the customer of the oldest finished computer.** A click on the phone plays the sound of a receiver; there is no talk on the phone. The customer comes to the shop at once, and the pickup conversation starts as usual.
+- **Each computer has its own post-it**, with a short note of its problem, so the player can tell the jobs apart. On a finished computer, the post-it shows a green check and "call customer for pickup".
 - **The player clicks a computer to focus it**, for a hardware fix.
-- **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested.
+- **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player clicks the cable, then a computer, and starts it (#16). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 
 One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem and its post-it, ticked or not), the computer in focus, the computer that the cable is connected to, the phone (on a call or not), the current view and the story flags. All other state is in the scenes.
 
@@ -191,7 +194,7 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 | 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text |
 | 3. The player checks CompufunDB | the CompufunDB screen, in the Right View |
 | 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks that computer's post-it |
-| 5. The player calls the customer | the phone works only with a ticked post-it; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back and takes the computer |
+| 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer of the oldest one; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back at once and takes the computer |
 
 The `Game` state is also what the F9 report saves.
 
@@ -247,4 +250,4 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 8. **Save game:** do we save between days, or does a play-through take one sitting?
 9. **Decided:** this page keeps the design and the "how to add content" steps. The repo's `docs/architecture.md` keeps the code layout (the folders, the main scene tree, the load-bearing settings) and links here, so a code change carries its layout. Agents load both at the start of each session (`AGENTS.md`).
 10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
-11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: when the next customer comes in; what a computer left overnight means (does its customer come back the next day?); where the screen stands, and what it shows with no computer connected.
+11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?); whether the arrivals run on seconds or on the clock of the day outside.
