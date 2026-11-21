@@ -19,14 +19,14 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 ## A repair, step by step
 
 1. Click the computer on the counter to focus it. The Workview looks at it.
-2. In the Workview the computer stands. Click its top or a side to lay it down, the side panel up; it stands up again when you leave the Workview (#69). Its post-it stays on the front (#68). Switch it off with its red button. Click the panel's two screws: a screwdriver turns each one out. Then click the panel to lift it off. A computer that is on does not open.
+2. In the Workview the computer stands. Click its top or a side to lay it down, the side panel up; it stays lying in every view until you press **Stand it up** in the Workview panel, which needs the side panel on (#69, #76). Its post-it stays on the front (#68). Switch it off with its red button. Click the panel's two screws: a screwdriver turns each one out. Then click the panel to lift it off; it leans against the back of the case (#79). A computer that is on does not open.
 3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67).
 4. With a part in your hand, you can click a place, or drag the part from your hand onto it (#74):
    - click its empty place: the part goes in;
    - click the mat beside the computer: the part lies there until you take it again (a faint preview shows where, while the mouse is over the mat);
    - click the trash can under the work desk: the part is gone.
 5. Get a new part from the storage room: turn left, click the storage door, and click the box of that part on the parts desk. The boxes never run out.
-6. Put the new part in. Press **Put the side panel on** in the Workview panel, screw the panel's two screws in, and switch the computer on.
+6. Put the new part in. Click the side panel behind the case, or press **Put the side panel on** in the Workview panel, screw the panel's two screws in, and switch the computer on.
 
 What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it (its empty place, the mat). The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
 
