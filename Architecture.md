@@ -44,22 +44,24 @@ flowchart LR
 
 The PSX look is two small shaders in `Godot/shaders/`:
 
-- `psx_world.gdshader`, on 3D materials: vertices snap to the pixel grid of the world buffer (the PS1 wobble), textures warp (affine mapping), and texels stay sharp. Large polygons warp the most, so split big floors and walls.
+- `psx_world.gdshader`, on 3D materials: vertices snap to the pixel grid of the world buffer (the PS1 wobble), textures warp (affine mapping), and texels stay sharp. Large polygons warp the most, so split big floors and walls. With `world_uv` on, the texture follows the world, so boxes of any size tile the same; `uv_scale` sets the repeats per metre.
 - `psx_post.gdshader`, on the world buffer only: a 4 × 4 ordered dither, then fewer colours. The colours are either 32 steps per channel (15-bit, as on the PS1) or our palette (Fade Grub, 8 colours).
 
 Each effect has a slider. A day can turn them up as the shop warps (see "Days and the warp").
 
-## First build: wireframe
+## The placeholder build
 
-The first build tests the structure and the loop, not the look. The team decides the look later.
+The first build tested the structure and the loop with grey boxes. The placeholder build keeps that structure and starts the look. The team still decides the final art.
 
-- **3D:** grey boxes and planes. Each thing has a label with its name: COUNTER, SHELF, PHONE, MONITOR.
-- **UI:** Godot's default theme, plain panels and text. A grey box with a label shows where art will go.
-- **People:** a grey box with a name, until we have portraits in the game.
-- **The look settings are in place but neutral:** the buffers exist, the 3D renders at full resolution, and the PSX shaders are off.
-- **Content:** one day with one customer for each problem on [[Computer Problems]] (two now), as `.tres` files. The names and the lines of the customers are samples.
-- **Not in it yet:** the warp, sound and the hardware parts on the shelf. The Workview has a placeholder panel for the hardware fix.
-- **Done when:** you can play one day from the first customer to the last phone call, and F9 saves a report.
+- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer. Each prop is its own scene in `Godot/props/`, used again wherever it appears.
+- **Textures:** small basic textures (64 × 64 px or less) in `Godot/materials/textures/`. Each surface has one shared material in `Godot/materials/`. To change a surface, replace its PNG and keep the name.
+- **The PSX look is on:** the world buffer is 480 × 270, every surface uses `psx_world`, and `psx_post` cuts the colours to 32 steps per channel with a dither.
+- **No labels on things.** The mouse cursor turns into a hand over a hotspot.
+- **The street:** the shop windows and the open door show the street: the sidewalk, the road, a parked car, lamp posts and the buildings across the street. Customers walk in from the street.
+- **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
+- **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
+- **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
+- **Not in it yet:** the warp, sound, the hardware parts on the shelf, and the portraits in the dialogue. The Workview has a placeholder panel for the hardware fix.
 
 ## Rooms and views
 
@@ -139,6 +141,7 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Each `Day` has a **warp** 
 
 - The warp drives the PSX look: fewer colours, more wobble.
 - In the room, a `Warp` node shows its children only when the warp is at or above its own `from` value. You put the Win95-ified props under it in the editor, and the shop changes day by day without code.
+- **The time of day:** each day has a morning, a noon and an evening ([[Storyline]]). The street outside the windows can show it: the shop's `Sun` light and the sky colour are the place to change it.
 - After day 7, if the player did nothing, the game ends with the bluescreen.
 
 ## The UI
@@ -200,9 +203,11 @@ Godot/               the Godot project: everything the game loads
   main.tscn          the game: the world viewport, the UI layer, the F9 layer (run/main_scene)
   export_presets.cfg Web, Windows Desktop, MacOS, Linux; CI exports them by name
   game.gd            the Game autoload
-  shaders/           psx_world.gdshader, psx_post.gdshader
+  shaders/           psx_world.gdshader, psx_post.gdshader, psx_post_world.tres (the world's post material)
+  props/             one scene per placeholder model: crt_monitor, pc_tower, counter, shelf, ...
+  materials/         one shared material per surface; textures/ holds the PNGs
   rooms/             hotspot.tscn and view_marker.gd, shared by all rooms
-  rooms/shop/        shop.tscn, its meshes and textures
+  rooms/shop/        shop.tscn, and street.tscn (the street outside the windows)
   people/<name>/     person.tres, portrait_<pose>.png, face.png
   customers/         one .tres per customer, customer_body.tscn
   problems/          one .tres per problem
