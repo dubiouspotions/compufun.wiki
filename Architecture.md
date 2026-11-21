@@ -126,7 +126,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of that viewport, so the desktop is live in the room and gets the PSX look.
   - **In the Screen View, 1:1.** The camera moves until the monitor fills the screen. Then a `SubViewportContainer` in the UI layer shows the same viewport at full size, sharp. The container passes the mouse and the keys to the desktop.
 - **Why two displays:** the 3D picture is 480 × 270, so the desktop on the 3D monitor has a small fraction of its pixels. You cannot read its text there or click it with precision.
-- **In:** the `Computer` of the current customer. Its Win95 setup (theme, background, icons, emails, files, apps, settings) is a sub-resource that the Win95 developer defines.
+- **In:** the `Computer` of the current customer. Its Win95 setup is a `Win95Setup` sub-resource (`win95/win95_setup.gd`): the palette, the wallpaper, the desktop icons and the files on drive C (`Win95File`), the emails (`Email`), the installed apps and the sound settings. A `ComputerState` node boots from a copy of it, so the running desktop never changes the `.tres`.
 - **Out:** a signal when the player fixes a software problem, with the problem.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
