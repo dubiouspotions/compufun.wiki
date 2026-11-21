@@ -25,7 +25,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 4. With a part in your hand, you can click a place, or drag the part from your hand onto it (#74):
    - click its empty place: the part goes in;
    - click the mat beside the computer: the part lies there until you take it again (a faint preview shows where, while the mouse is over the mat);
-   - click the trash can under the work desk: the part is gone.
+   - click the trash can beside the work desk: the part goes in the trash (see "The trash can").
 5. Get a new part from the storage room: turn left, click the storage door, and click the tray of that part on the parts desk. The trays never run out. With an unused part in your hand (one from storage that has not been in a computer), click its tray, or drag the part onto it, to put it back (#95). A part that was in a computer can't go back; it goes in the trash.
 6. Put the new part in. Click the side panel behind the case to put it back on, screw its two screws in, click the screwdriver's outline to stand the computer up, and switch it on.
 
@@ -44,6 +44,13 @@ A lying computer can be switched on again with its red button, even open (decide
 - A desk in the storage room holds one plastic sorting tray per part, with several of the part in it and a label with the part's name (#97).
 - From the Left View, a click on the storage door goes to the **Storage View**, a close-up of the parts desk. Back returns to the Left View.
 - The **storage bin** is the bottom-right blue bin on the wall above the desk. While the hand holds a part, it is outlined, like the trash can. A click with a part in the hand puts the part away in it. A click with an empty hand takes the last part back out.
+
+## The trash can
+
+Decided 2026-11-22: the trash keeps what the player throws away, so a misclick can be undone, and a broken part can be fished out again by mistake.
+
+- A part thrown in the trash can lies in it, on top of the parts thrown before. The trash is never emptied, also not overnight.
+- With an empty hand, a click on the trash can goes to the **Trash View**, a close-up that looks down into it. There, a click on the can takes the part on top back into the hand, and a click with a part in the hand throws it in. Back returns to the Right View.
 
 ## In the data and the code
 
