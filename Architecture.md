@@ -120,7 +120,7 @@ Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post
 
 Another developer designs and builds the Win95 interface ([[Win95 interface]]). This page only says where it plugs in:
 
-- **Where:** `win95/desktop.tscn` (800 × 600) runs in its own `SubViewport`. One desktop shows in two places:
+- **Where:** `win95/desktop.tscn` (1280 × 960) runs in its own `SubViewport`. One desktop shows in two places:
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of that viewport, so the desktop is live in the room and gets the PSX look.
   - **In the Screen View, 1:1.** The camera moves until the monitor fills the screen. Then a `SubViewportContainer` in the UI layer shows the same viewport at full size, sharp. The container passes the mouse and the keys to the desktop.
 - **Why two displays:** the 3D picture is 400 × 300, so the desktop on the 3D monitor has about a quarter of its pixels. You cannot read its text there or click it with precision.
@@ -195,7 +195,7 @@ Main (Node)
 ├─ UI (CanvasLayer)
 │  ├─ the UI screens
 │  └─ ScreenView (SubViewportContainer, visible only in the Screen View)
-│     └─ Desktop (SubViewport 800 × 600, updates always, embeds sub-windows)
+│     └─ Desktop (SubViewport 1280 × 960, updates always, embeds sub-windows)
 │        └─ win95/desktop.tscn
 └─ Feedback (CanvasLayer, on top of everything)
 ```
