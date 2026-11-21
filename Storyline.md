@@ -38,65 +38,86 @@ If they do nothing win95 cambion will spread freely and the time and space will 
 ## Day 1
 
 ### Morning
+[[Day 1 Morning]]
 
 ### Noon
+[[Day 1 Noon]]
 
 ### Evening
+[[Day 1 Evening]]
 
 
 ## Day 2
 (Early corruption signs start)
 
 ### Morning
+[[Day 2 Morning]]
 
 ### Noon
+[[Day 2 Noon]]
 
 ### Evening
+[[Day 2 Evening]]
 
 
 ## Day 3
 (Mid Corruption signs start)
 
 ### Morning
+[[Day 3 Morning]]
 
 ### Noon
+[[Day 3 Noon]]
 
 ### Evening
+[[Day 3 Evening]]
 
 
 ## Day 4
 
 ### Morning
+[[Day 4 Morning]]
 
 ### Noon
+[[Day 4 Noon]]
 
 ### Evening
+[[Day 4 Evening]]
 
 
 ## Day 5
 (Late Corruption signs starts)
 
 ### Morning
+[[Day 5 Morning]]
 
 ### Noon
+[[Day 5 Noon]]
 
 ### Evening
+[[Day 5 Evening]]
 
 
 ## Day 6
 
 ### Morning
+[[Day 6 Morning]]
 
 ### Noon
+[[Day 6 Noon]]
 
 ### Evening
+[[Day 6 Evening]]
 
 
 ## Day 7
 
 ### Morning
+[[Day 7 Morning]]
 
 ### Noon
+[[Day 7 Noon]]
 
 ### Evening
+[[Day 7 Evening]]
 Space and Time Bluescreens
