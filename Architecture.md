@@ -59,7 +59,7 @@ The first build tested the structure and the loop with grey boxes. The placehold
 - **No labels on things.** The mouse cursor turns into a hand over a hotspot.
 - **The back alley:** the shop windows and the open door show a back alley: asphalt with puddles, a dumpster, boxes, lantern lamp posts that light up at night, a low garden wall with a hedge, trees behind it, and the backs of other buildings. Customers walk in along the alley.
 - **Day and night, and rain:** see "Days and the warp". The debug menu (F2) changes them.
-- **Loading:** the boot splash shows the red CompuFun sign; then a loading screen with the black logo loads the game.
+- **Loading:** the boot splash shows the red CompuFun sign; then the loading screen draws the black logo in on white, first its outline and then its fill, as the game loads.
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
 - **UI:** Godot's default theme with plain panels. The dialogue still shows a PORTRAIT box.
 - **Content:** one day with one customer for each problem on [[Computer Problems]] (two in the game now). The names and the lines of the customers are samples.
