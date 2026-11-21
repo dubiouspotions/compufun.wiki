@@ -23,7 +23,7 @@ Present computer problems as follows:
 - Fan is full of dust
 
 * Repair solution: 
-Hardware:
+- Hardware:
 1. Remove computer shell 
 2. Remove fan, throw in trash
 3. Get new fan from storage
@@ -39,5 +39,5 @@ Hardware:
 - No other issues
 
 * Repair solution: 
-Software:
+- Software:
 1. Unmute
