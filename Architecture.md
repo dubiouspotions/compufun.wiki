@@ -30,7 +30,7 @@ This page says how the game is put together and how content gets into it. The ga
 The PSX look is two small shaders in `Godot/shaders/`:
 
 - `psx_world.gdshader`, on 3D materials: vertices snap to the pixel grid (the PS1 wobble), textures warp (affine mapping), and texels stay sharp. Large polygons warp the most, so split big floors and walls.
-- `psx_post.gdshader`, on the 3D picture: a 4 × 4 ordered dither, then fewer colours. The colours are either 32 steps per channel (15-bit, as on the PS1) or our palette (`original files/fade-grub.gpl`, 8 colours).
+- `psx_post.gdshader`, on the 3D picture: a light vignette toward the corners, a 4 × 4 ordered dither, then fewer colours. The colours are either 32 steps per channel (15-bit, as on the PS1) or our palette (`original files/fade-grub.gpl`, 8 colours).
 
 Each effect has a slider. A day can turn them up as the shop warps (see "Days and the warp").
 
