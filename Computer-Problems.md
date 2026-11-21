@@ -6,7 +6,6 @@
 >   - 
 >   -
 >   -
-
 > * Repair solution: (Step by step, mark hardware/software if/when applicable)
 > * Hardware
 > 1.
