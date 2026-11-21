@@ -153,7 +153,7 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1
 - The warp drives the PSX look: fewer colours, more wobble.
 - **The Pipedream** (`rooms/shop/pipedream.tscn`) is the first corruption sign ([[In-world ‐ Corruption Signs]]): the Win95 Pipes screensaver grows out of the corner behind the player, by the work computer. It starts at the warp `from_warp` (0.3, day 3) with `first_amount` of the pipes and shows all of them at warp 1 (day 7). The pipes are seeded, so a day always shows the same pipes, and a later day shows more of the same pipes. New pipe grows in at `grow_speed`. The space, the colours, the length and the seed are in its inspector; press Regrow to see a change in the editor.
 - In the room, a `Warp` node shows its children only when the warp is at or above its own `from` value. You put the Win95-ified props under it in the editor, and the shop changes day by day without code.
-- **The time of day:** each day has a morning, a noon and an evening ([[Storyline]]). The `Outside` node (`rooms/shop/outside.tscn`) runs the time of day and the weather: the sun (moonlight at night), the sky, the fog, the lamps (on from dusk) and the rain. Its colours over the day are gradients and a curve in its inspector. Its clock can run (`day_minutes`) or stand still.
+- **The time of day:** each day has a morning, a midday, an afternoon and an evening ([[Storyline]]). The `Outside` node (`rooms/shop/outside.tscn`) runs the time of day and the weather: the sun (moonlight at night), the sky, the fog, the lamps (on from dusk) and the rain. Its colours over the day are gradients and a curve in its inspector. Its clock can run (`day_minutes`) or stand still.
 - After day 7, if the player did nothing, the game ends with the bluescreen.
 
 ## The UI
@@ -180,11 +180,11 @@ Two details for the code: the screen buffer updates always, also when the Screen
 
 Several computers can be in the shop at the same time (decided in #12):
 
-- **3 customers a day**, on a timer: morning, midday and evening, so the player can work between them. A door bell rings when a customer comes in, so the player hears it while focused on a computer.
+- **3 customers a day**, on a timer: the first comes 5 to 8 s after the day starts, and each next one 20 to 40 s after the previous one leaves, so the player can work between them. A door bell rings when a customer comes in, so the player hears it while focused on a computer.
 - **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
 - **A full counter pauses the day.** The next customer waits until the player has cleared a computer from the counter. The arrivals are scripted: this is a narrative-first game.
-- **The customers move the day forward; time doesn't move on its own.** Each arrival sets the time of day (morning, midday, evening), and the sky outside follows. The player is never rushed by a clock.
-- **The player ends the day** by clicking the "Open" sign in the shop window, which closes the shop for the night. The sign works only after all three of the day's customers have come in.
+- **The customers move the day forward; time doesn't move on its own.** The day starts in the morning; the second and third arrivals make it midday and afternoon, and closing the shop makes it evening. The sky outside follows. The player is never rushed by a clock.
+- **The player ends the day** by clicking the "Open" sign in the shop window and confirming. The sign works only after all of the day's customers have come in and left. The evening fades to black, "DAY N" shows, and the next day starts in the morning; after day 7 the week ends (#47).
 - **No cart.** The computers wait on the counter.
 - **The customer leaves** when the conversation is done and the player has the job. The customer comes back only when the player calls.
 - **The phone calls the customer of the oldest finished computer.** A click on the phone plays the sound of a receiver; there is no talk on the phone. The customer comes to the shop at once, and the pickup conversation starts as usual.
@@ -211,7 +211,7 @@ The `Game` state is also what the F9 report saves.
 
 In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu. It has three tabs:
 
-- **World:** the time of day (a slider, and Morning, Noon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
+- **World:** the time of day (a slider, and Morning, Midday, Afternoon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene.
 - **Game:** the `Game` state: the day, the phase, the arrivals, the daypart, the visitor, the jobs on the counter (repair, power, post-it, focus, cable), the flags and the conversations that have played. A change goes through `Game.restore()`.
 - **Presets:** one button per preset, a state that is set all at once, for example "Javve at the counter on day 1, with a flag". The presets are in the code (`ui/debug_presets.gd`). **Copy state** copies the current state in the same format, so a new preset is a paste. The state in an F9 report has the same format too.
 
