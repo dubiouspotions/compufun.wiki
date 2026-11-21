@@ -88,7 +88,7 @@ Software:
 ### Perceived issue: Can't open images
 ### Symptom locations: Software
 ### List of symptoms: 
-- Images won't open: program not found
+- Image program not found
   - How it shows: an error message when opening an image (can't find the .exe)
 - Customer changed something
   - How it shows: if asked, the customer says the problem appeared after something they did
