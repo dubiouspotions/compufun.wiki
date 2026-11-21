@@ -47,3 +47,32 @@ Hardware:
 ### Repair solution: 
 Software:
 1. Unmute
+
+## Shortname: Defrag
+### Perceived issue: Mouse glitches
+### Symptom locations: Software
+### List of symptoms: 
+- Windows boots slower
+- Mouse skips when moved
+- Folder opening is slow (2 sec delay
+
+### Repair solution: 
+Software:
+1. Go to settings
+2. Start defrag
+3. Wait one day
+4. OK defrag result
+
+
+## Shortname: Noimages
+### Perceived issue: Can't open images
+### Symptom locations: Software
+### List of symptoms: 
+- Error message when opening images (can't find .exe)
+- Customer tampering (If asked customer informs problem appeared after their action)
+- Error message when following link to image program in start menu
+
+### Repair solution: 
+Software:
+1. Go to programs
+2. Add ".exe" back to image editor program
