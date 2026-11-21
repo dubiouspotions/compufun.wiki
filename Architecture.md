@@ -224,6 +224,8 @@ In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu. It ha
 - **Game:** the `Game` state: the day, the phase, the arrivals, the daypart, the visitor, the jobs on the counter (repair, power, post-it, focus, cable), the flags and the conversations that have played. A change goes through `Game.restore()`.
 - **Presets:** one button per preset, a state that is set all at once, for example "Javve at the counter on day 1, with a flag". The presets are in the code (`ui/debug_presets.gd`). **Copy state** copies the current state in the same format, so a new preset is a paste. The state in an F9 report has the same format too.
 
+In a debug build, **Cmd+N** (Ctrl+N) skips to the next event: it ends the wait for the next customer, the walk in or out, or the phone call.
+
 ## F9: feedback
 
 For now, F9 is only for us: it works in a debug run from the editor, not in the published game. Press **F9** anywhere in the game. On a Mac laptop, press **fn+F9**.
