@@ -1,1 +1,30 @@
-Hello
+You are a temp hire ("Funployee") at the formerly prolific, but currently slowly dying computer chain Compufun [NAME PENDING]. 
+You've been asked to mind the store for a week while the manager is off on vacation.
+
+Compufun is the home brand chain for computer owners to drop off their failing computers for a quick repair - Both hardware issues and software issues are accepted.
+
+As a Compufun Funployee your job is to welcome the customers and listen to the customers report of the percieved issues with their computer.
+You then attach a post-it with the what is reported wrong and consult the Compufun Database CompufunDB to find out what is wrong.
+The top of the line 1988 CompufunDB helps you collect and compare the issues you find in the computer to get a solution report back that will solve the issue for the customer. 
+
+When the issue is solved, the post-it is marked as solved and you can use the land-line (will disconnect the modem for the CompufunDB) to call the customer for pickup!
+
+It's a cushy gig - With pretty basic computer-knowledge the database does the job for you! The week will fly by!
+
+--------
+
+Behind the scenes (Not directly presented to player - Narrative for internal consistency)
+
+A previously unknown version of Win95 (Build 4.06.6612 "cambion") is showing up more and more on customers computers. 
+This version is not part of any known builds from Microsoft.
+Not one customer can (easily) recall how or when they received and installed this version and require deep prodding to even remember that they have done it.
+On a software level Win95 "Cambion" doesn't seem to differ from other builds (Creative Question - "In what hard to notice ways does it differ when using OS?"
+It is however a living entity that has one prime directives - Change the physical world by being installed and to be used.
+People that has used the cambion build and loose access to it will over time change to be more and mote driven to use the OS again.
+They will also start getting a urge to contact other people and remind them to update their OS.
+When Cambion is installed on a computer it will slowly and incrementally warp reality around the computer to more mimic the perfect esthetic - Win95.
+
+Will the player find out about Win95 Cambion during the Temp-week and find a way to stop it? 
+If they do nothing win95 cambion will spread freely and the time and space will bluescreen after day 7.  
+
+
