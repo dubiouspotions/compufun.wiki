@@ -176,7 +176,7 @@ Godot/
   main.tscn          the game: the world viewport, the UI layer, the F9 layer
   game.gd            the Game autoload
   shaders/           psx_world.gdshader, psx_post.gdshader
-  rooms/shop/        shop.tscn, its meshes and textures
+  rooms/shop/        shop.tscn, storage.tscn (the storage room), outside.tscn, their meshes and textures
   people/<name>/     person.tres, portrait_<pose>.png, face.png
   customers/         one .tres per customer, customer_body.tscn
   problems/          one .tres per problem
