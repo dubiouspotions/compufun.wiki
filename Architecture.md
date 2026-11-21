@@ -73,7 +73,7 @@ A **room** is a 3D scene: `Godot/rooms/<room>/<room>.tscn`. The shop is the firs
 
 A **view** is a fixed point of view in a room: Main View, Left View, Right View, the Up View (straight up at the ceiling), and the close-ups Workview, Screen View, CompuFunDB and Storage View. Each view is a `Marker3D` in the room scene, with the name of the view. To change a view, move its marker in the editor. One camera moves between the markers. The marker also says which view is to its left, to its right, above it and behind it (for "back"), so the turning is edited in the inspector too.
 
-The player turns with the left and right arrow keys or the arrow buttons at the sides of the screen. From the Main View, the up arrow key, W or the arrow button at the top looks straight up at the ceiling. Esc, the down arrow key, S or the Back button leaves a close-up or the Up View.
+The player turns with the left and right arrow keys (or A and D); there are no arrow buttons on the screen. From the Main View, the up arrow key or W looks straight up at the ceiling. Esc, the down arrow key, S or the Back button leaves a close-up or the Up View.
 
 A **hotspot** is a thing that the player clicks: the computer on the counter, the monitor, the phone, the shelf. All hotspots use one scene, `rooms/hotspot.tscn` (an `Area3D` with a shape). Its inspector says what a click does: go to a view, or call the customer. The view marker says which UI screen opens in its view.
 
@@ -168,7 +168,7 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1
 
 A mouse lives in the shop ceiling, just in front of the player's head (`rooms/shop/ceiling_mouse.tscn`). It comes out once in the whole game:
 
-1. The ceiling has no hole at the start. At a random time 30 s to 2 min after the game starts, the mouse chews a hole and squeaks. Bits of ceiling fall past the player's eyes with each bite and each squeak, the up arrow pulses, and it squeaks again every few seconds.
+1. The ceiling has no hole at the start. At a random time 30 s to 2 min after the game starts, the mouse chews a hole and squeaks. Bits of ceiling fall past the player's eyes with each bite and each squeak, and it squeaks again every few seconds.
 2. When the player looks straight up, it peeks out of the hole with a computer mouse, squeaks and drops it into the player's hand. With a full hand, it keeps the computer mouse and peeks out again on the next look up.
 3. The player carries the computer mouse to the storage room and puts it away in the storage bin ([[Hardware Repair]]).
 

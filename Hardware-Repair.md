@@ -40,7 +40,7 @@ A computer with an empty place does not switch on.
 
 - A desk in the storage room holds one box per part. Each box shows its part on top, so it needs no label.
 - From the Left View, a click on the storage door goes to the **Storage View**, a close-up of the parts desk. Back returns to the Left View.
-- The **storage bin** is a bin on the wall above the desk. A click with a part in the hand puts the part away in it. A click with an empty hand takes the last part back out.
+- The **storage bin** is the bottom-right blue bin on the wall above the desk. While the hand holds a part, it is outlined, like the trash can. A click with a part in the hand puts the part away in it. A click with an empty hand takes the last part back out.
 
 ## In the data and the code
 
