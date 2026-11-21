@@ -53,11 +53,11 @@ Each effect has a slider. A day can turn them up as the shop warps (see "Days an
 
 The first build tested the structure and the loop with grey boxes. The placeholder build keeps that structure and starts the look. The team still decides the final art.
 
-- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer. Each prop is its own scene in `Godot/props/`, used again wherever it appears.
+- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer in a T-shirt and jeans, whose shirt and trousers take the colours of the customer. Each prop is its own scene in `Godot/props/`, used again wherever it appears.
 - **Textures:** small basic textures (64 × 64 px or less) in `Godot/materials/textures/`. Each surface has one shared material in `Godot/materials/`. To change a surface, replace its PNG and keep the name.
 - **The PSX look is on:** the world buffer is 480 × 270, every surface uses `psx_world`, and `psx_post` cuts the colours to 32 steps per channel with a dither.
 - **No labels on things.** The mouse cursor turns into a hand over a hotspot.
-- **The back alley:** the shop windows and the open door show a back alley: asphalt with puddles, a dumpster, boxes, a lamp post, a low garden wall with a hedge, trees behind it, and the backs of other buildings. Customers walk in along the alley.
+- **The back alley:** the shop windows and the open door show a back alley: asphalt with puddles, a dumpster, boxes, lantern lamp posts that light up at night, a low garden wall with a hedge, trees behind it, and the backs of other buildings. Customers walk in along the alley.
 - **Day and night, and rain:** see "Days and the warp". The debug menu (F2) changes them.
 - **Loading:** the boot splash shows the red CompuFun sign; then a loading screen with the black logo loads the game.
 - **The perspective:** each view has its own field of view in the inspector of its view marker: 50° for the room views, 40° to 50° for the close-ups.
