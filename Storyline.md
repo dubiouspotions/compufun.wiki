@@ -47,7 +47,7 @@ SKATER BRO
 
 ### Noon
 OLD DUDE
-[[Day 1 Noon]]
+[[Day 1 Noon]] (Sound issue)
 
 ### Evening
 ACTIVIST GUY
