@@ -11,7 +11,7 @@ This page says how the game is put together and how content gets into it. The ga
 
 | Layer | What it is | What is in it |
 | --- | --- | --- |
-| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, CompufunDB, the sharp Win95 screen in the Screen View, F9 screen |
+| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, the sharp screens in the Screen View and CompufunDB, F9 screen |
 | **World** | 3D, low resolution, PSX look | the shop, the customers who walk in, the computer on the bench |
 | **Data** | resources (`.tres`) | people, customers, problems, computers, days |
 
@@ -25,9 +25,9 @@ The game draws three pictures, called buffers, and puts them together in the win
 
 | Buffer | Size | What it shows |
 | --- | --- | --- |
-| **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View the sharp screen buffer on the 3D monitor |
+| **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View and CompufunDB the sharp screen buffer on the 3D monitor |
 | **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
-| **Screen buffer** | 640 × 480 (VGA), fixed | the Win95 desktop of the customer's computer |
+| **Screen buffer** | 640 × 480 (VGA), fixed, one per monitor | the bench screen: the Win95 desktop of the customer's computer; the work computer: CompufunDB in DOS |
 
 ```mermaid
 flowchart LR
@@ -38,7 +38,7 @@ flowchart LR
 
 - **The main buffer** renders at the resolution of the window. The UI is drawn here, so its text is sharp. Godot's stretch mode `canvas_items` scales the UI to other window sizes.
 - **The world buffer** has a fixed size, so the PSX feel is the same in every window. The main buffer scales it up with sharp pixels: 4 × in 1080p, 8 × at 4K. In a window where the scale is not a whole number, the pixels are a little uneven, or we add black bars.
-- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 2 × in 1080p, 4 × at 4K. A window that is too small scales it down.
+- **The screen buffer** has the size of the Win95 desktop. Each monitor that the player zooms into has one, and one `ui/screen_view.tscn` that shows it; its inspector says which monitor and which scene runs in it. In the close-up, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 2 × in 1080p, 4 × at 4K. A window that is too small scales it down.
 - **For now we design for a 1080p window.** Other window sizes and the size of the itch.io frame come later.
 - **Renderer:** GL Compatibility (already set). The web build needs it. It has no decals, no SDFGI and no volumetric fog.
 
@@ -139,7 +139,8 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 
 Rules:
 
-- **CompufunDB is made from the problems.** The CompufunDB screen lists each `Problem`: its symptoms and its repair steps. So the database text is never a second copy that can be out of date.
+- **CompufunDB is made from the problems.** It lists the symptoms of every `Problem`, and the repair steps of each problem whose symptoms are all marked. So the database text is never a second copy that can be out of date.
+- **CompufunDB is a DOS screen.** It runs in the work computer's screen buffer like the Win95 desktop in the bench's: dBase style, 80 × 30 characters in the IBM VGA font, black with CompuFun-red bars. It takes the keyboard and the mouse.
 - **The dialogue** is a list of `Conversation`s in the `Customer` file. Each one has an id that is unique in that customer, for example `arrive`. The customer says the lines, one at a time. The player has no replies yet.
 - **Which conversation plays:** each conversation has a **trigger**, the moment it can play (`ARRIVE`: the customer brings a computer; `PICKUP`: the customer comes back for it, and with no matching conversation just takes it), and a **condition**: the days and the flags. When the trigger happens, `Game` plays the first conversation of the customer, from the top, whose trigger and condition match and which has not played yet if it plays **once**. So put the specific conversations above the general ones, and end with one that has no condition.
 - **Flags** are the facts of the story, a name and a number, for example `pierre_installed_cambion = 1`. A flag that is 0 or missing is not set. `Game` holds them.
@@ -163,7 +164,7 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1
 
 ## The UI
 
-Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post-it, CompufunDB and the F9 screen. You change the layout in the 2D editor. One theme (`ui/theme.tres`) holds the fonts and colours.
+Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post-it and the F9 screen. You change the layout in the 2D editor. One theme (`ui/theme.tres`) holds the fonts and colours.
 
 ### Win95 interface: a placeholder here
 
@@ -177,7 +178,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
 - **Out:** after every change to the copy, `ComputerState` tells `Game` whether the problem's check passes. Undoing a fix, such as muting again, un-fixes the problem and unticks the post-it.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
-The screen buffer runs `win95/win95.tscn`; the Screen View has it as an inspector field.
+The bench's screen buffer runs `ui/bench_screen.tscn`, which shows `win95/win95.tscn` of the connected job; the bench screen has it as an inspector field.
 
 Two details for the code: the screen buffer updates always, also when the Screen View is closed, so the 3D monitor stays live. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
 
@@ -206,7 +207,7 @@ One autoload, `Game`, holds the state that the whole game shares: the day, the w
 | --- | --- |
 | 1. A customer enters | the room moves the customer along the path, carrying their computer; the dialogue overlay opens once the player faces them (a view marker with `faces_customer`), and until then the customer calls out (`ui/customer_calling.tscn`) |
 | 2. The customer leaves the computer on the counter, with the post-it, and goes | the room puts the computer in a free place on the counter; the post-it shows the `Problem` text; the customer turns and walks back out to the alley, and the next customer can come in only after they have left |
-| 3. The player checks CompufunDB | the CompufunDB screen, in the Right View |
+| 3. The player checks CompufunDB | `compufun_db/compufun_db.tscn` in the screen buffer of the work computer, in the Right View |
 | 4. The player fixes a computer: hardware (focus it, Workview) or software (connect the screen and cable to it, Screen View) | the Workview or the Win95 desktop tells `Game`; the player ticks that computer's post-it |
 | 5. The player calls the customer | the phone works only when a computer is finished, and calls the customer of the oldest one; CompufunDB is offline during the call (the land-line cuts the modem); the customer comes back at once, takes the computer and carries it out |
 
