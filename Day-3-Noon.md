@@ -1,23 +1,17 @@
 The support errand on [[Storyline]], day 3, noon. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Noimages
+### Perceived issue: Can't open images
+### Symptom locations: Software
+### List of symptoms: 
+- Image program not found
+  - How it shows: an error message when opening an image (can't find the .exe)
+- Customer changed something
+  - How it shows: if asked, the customer says the problem appeared after something they did
+- Start menu shortcut broken
+  - How it shows: an error message, or a corrupted link, when following the Start menu link to the image program
 
-### Perceived issue: (How customer is affected)
-
-### Symptom locations: (Hardware/software/Both/Corruption)
-
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
-
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
-
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+### Repair solution: 
+Software:
+1. Go to programs
+2. Add ".exe" back to image editor program
