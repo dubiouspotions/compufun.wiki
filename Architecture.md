@@ -23,8 +23,8 @@ This page says how the game is put together and how content gets into it. The ga
 
 | Setting | Suggestion | Why |
 | --- | --- | --- |
-| Game resolution | 640 × 480 (4:3), scaled to the window in whole pixels, with black bars | The Windows 95 resolution. The UI is pixel art at this size. |
-| 3D resolution | 320 × 240 | PS1-like. The world has half the resolution of the UI. |
+| Game resolution | 800 × 600 (4:3), scaled to the window in whole pixels, with black bars | The Win95 desktop is 800 × 600, so it shows 1:1. The UI is pixel art at this size. |
+| 3D resolution | 400 × 300 | PS1-like. The world has half the resolution of the UI. The scale must be a whole number: 320 × 240 would need 2.5 ×, and the pixels would come out uneven. |
 | Renderer | GL Compatibility (already set) | The web build needs it. It has no decals, no SDFGI and no volumetric fog. |
 
 The PSX look is two small shaders in `Godot/shaders/`:
@@ -120,11 +120,17 @@ Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post
 
 Another developer designs and builds the Win95 interface ([[Win95 interface]]). This page only says where it plugs in:
 
-- **Where:** the Screen View. When the player zooms into the monitor, `win95/desktop.tscn` shows on top of the world, at full size.
+- **Where:** `win95/desktop.tscn` (800 × 600) runs in its own `SubViewport`. One desktop shows in two places:
+  - **On the 3D monitor, always.** The screen material of the monitor uses the texture of that viewport, so the desktop is live in the room and gets the PSX look.
+  - **In the Screen View, 1:1.** The camera moves until the monitor fills the screen. Then a `SubViewportContainer` in the UI layer shows the same viewport at full size, sharp. The container passes the mouse and the keys to the desktop.
+- **Why two displays:** the 3D picture is 400 × 300, so the desktop on the 3D monitor has about a quarter of its pixels. You cannot read its text there or click it with precision.
 - **In:** the `Computer` of the current customer. Its Win95 setup (theme, background, icons, emails, files, apps, settings) is a sub-resource that the Win95 developer defines.
 - **Out:** a signal when the player fixes a software problem, with the problem.
+- **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
 Until it exists, `win95/desktop.tscn` is a stub with one "Fix" button that sends that signal.
+
+Two details for the code: the desktop viewport updates always, also when the Screen View is closed, so the 3D monitor stays live. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
 
 ## The game state and the loop
 
@@ -184,10 +190,13 @@ The main scene:
 ```
 Main (Node)
 ├─ World (SubViewportContainer, psx_post material, 2 × scale)
-│  └─ SubViewport (320 × 240)
-│     └─ the room (shop.tscn)
+│  └─ SubViewport (400 × 300)
+│     └─ the room (shop.tscn); its monitor shows the Desktop texture
 ├─ UI (CanvasLayer)
-│  └─ the UI screens
+│  ├─ the UI screens
+│  └─ ScreenView (SubViewportContainer, visible only in the Screen View)
+│     └─ Desktop (SubViewport 800 × 600, updates always, embeds sub-windows)
+│        └─ win95/desktop.tscn
 └─ Feedback (CanvasLayer, on top of everything)
 ```
 
@@ -201,11 +210,11 @@ Main (Node)
 ## Decisions to make
 
 1. **Customers in 3D?** The README says customers are 2D cut-outs only. This page suggests both: a 3D body with the face texture walks in, and the portrait shows when they talk. The fallback is a flat cut-out that walks in.
-2. **Resolution:** 640 × 480 for the UI and 320 × 240 for the 3D?
+2. **Resolution:** 800 × 600 for the game (the size of the Win95 desktop) and 400 × 300 for the 3D?
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
 4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
 5. **Dialogue:** lines in the `Customer` resource first, or a dialogue tool from the start?
 6. **F9:** only Bug and Idea?
-7. **The 3D monitor:** does it show the live Win95 desktop (a viewport texture), or a still picture until you zoom in? (A question for the Win95 developer.)
+7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
 8. **Save game:** do we save between days, or does a play-through take one sitting?
 9. **The home of this page:** the wiki keeps the design and the "how to add content" steps. The repo `docs/architecture.md` keeps the code layout and links here. Then one fact has one home.
