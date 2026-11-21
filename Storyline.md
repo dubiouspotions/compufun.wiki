@@ -96,7 +96,7 @@ ATTRACTIVE GUY (GENPOP)
 [[Day 4 Noon]]
 
 ### Evening
-YOUNG ENTEREPRENEUR (leave computer)
+YOUNG ENTEREPRENEUR (leave computer for defrag FINISHES EVENING DAY 5)
 [[Day 4 Evening]]
 
 
@@ -104,6 +104,7 @@ YOUNG ENTEREPRENEUR (leave computer)
 (Late Corruption signs starts)
 
 ### Morning
+YOUNG ENTREPENOUR POPS IN TO CHECK ON DEFRAG
 HAT GUY
 [[Day 5 Morning]]
 
@@ -114,6 +115,7 @@ OFFICE GIRL
 ### Evening
 GENPOP?
 [[Day 5 Evening]]
+YOUNG ENTREPRENEUR PICKUP DIALOGUE
 
 
 ## Day 6
