@@ -166,9 +166,9 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1
 
 ### The ceiling mouse (an easter egg)
 
-A mouse lives in a small hole in the shop ceiling, right above the player (`rooms/shop/ceiling_mouse.tscn`). It comes out once in the whole game:
+A mouse lives in the shop ceiling, just in front of the player's head (`rooms/shop/ceiling_mouse.tscn`). It comes out once in the whole game:
 
-1. At a random time 30 s to 2 min after the game starts, it squeaks. Dust trickles from the hole, the up arrow pulses, and it squeaks again every few seconds.
+1. The ceiling has no hole at the start. At a random time 30 s to 2 min after the game starts, the mouse chews a hole and squeaks. Bits of ceiling fall past the player's eyes with each bite and each squeak, the up arrow pulses, and it squeaks again every few seconds.
 2. When the player looks straight up, it peeks out of the hole with a computer mouse, squeaks and drops it into the player's hand. With a full hand, it keeps the computer mouse and peeks out again on the next look up.
 3. The player carries the computer mouse to the storage room and puts it away in the storage bin ([[Hardware Repair]]).
 
