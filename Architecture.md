@@ -21,10 +21,10 @@ This page says how the game is put together and how content gets into it. The ga
 
 ## Screen and look
 
-| Setting | Suggestion | Why |
+| Setting | Value | Why |
 | --- | --- | --- |
-| Game resolution | 800 × 600 (4:3), scaled to the window in whole pixels, with black bars | The Win95 desktop is 800 × 600, so it shows 1:1. The UI is pixel art at this size. |
-| 3D resolution | 400 × 300 | PS1-like. The world has half the resolution of the UI. The scale must be a whole number: 320 × 240 would need 2.5 ×, and the pixels would come out uneven. |
+| Game resolution | 1920 × 1080 (16:9), `canvas_items` stretch | The UI is drawn at this size. The Screen View shows the 1280 × 960 screen buffer 1:1 in it. |
+| 3D resolution | 480 × 270, a quarter of the game resolution | PS1-like. The world container shrinks by a whole number (4 ×), so the pixels come out even. |
 | Renderer | GL Compatibility (already set) | The web build needs it. It has no decals, no SDFGI and no volumetric fog. |
 
 The PSX look is two small shaders in `Godot/shaders/`:
@@ -123,7 +123,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
 - **Where:** `win95/desktop.tscn` (1280 × 960) runs in its own `SubViewport`. One desktop shows in two places:
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of that viewport, so the desktop is live in the room and gets the PSX look.
   - **In the Screen View, 1:1.** The camera moves until the monitor fills the screen. Then a `SubViewportContainer` in the UI layer shows the same viewport at full size, sharp. The container passes the mouse and the keys to the desktop.
-- **Why two displays:** the 3D picture is 400 × 300, so the desktop on the 3D monitor has about a quarter of its pixels. You cannot read its text there or click it with precision.
+- **Why two displays:** the 3D picture is 480 × 270, so the desktop on the 3D monitor has a small fraction of its pixels. You cannot read its text there or click it with precision.
 - **In:** the `Computer` of the current customer. Its Win95 setup (theme, background, icons, emails, files, apps, settings) is a sub-resource that the Win95 developer defines.
 - **Out:** a signal when the player fixes a software problem, with the problem.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
@@ -189,8 +189,8 @@ The main scene:
 
 ```
 Main (Node)
-├─ World (SubViewportContainer, psx_post material, 2 × scale)
-│  └─ SubViewport (400 × 300)
+├─ World (SubViewportContainer, psx_post material, 4 × shrink)
+│  └─ SubViewport (480 × 270)
 │     └─ the room (shop.tscn); its monitor shows the Desktop texture
 ├─ UI (CanvasLayer)
 │  ├─ the UI screens
@@ -210,7 +210,7 @@ Main (Node)
 ## Decisions to make
 
 1. **Customers in 3D?** The README says customers are 2D cut-outs only. This page suggests both: a 3D body with the face texture walks in, and the portrait shows when they talk. The fallback is a flat cut-out that walks in.
-2. **Resolution:** 800 × 600 for the game (the size of the Win95 desktop) and 400 × 300 for the 3D?
+2. **Decided:** the game runs at 1920 × 1080, the 3D at a quarter of that (480 × 270), and the screen buffer is 1280 × 960 (see "Screen and look").
 3. **Palette:** Fade Grub (8 colours) on everything, only on the portraits, or 15-bit colour?
 4. **Names:** one name for each thing, in the code and the docs. Suggestions: **counter** (not desk or working desk), **CompufunDB** (not Company Database or BBS), **portrait** (not person card), **Compufun** (the spelling).
 5. **Dialogue:** lines in the `Customer` resource first, or a dialogue tool from the start?
