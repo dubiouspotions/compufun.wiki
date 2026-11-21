@@ -29,7 +29,7 @@ Present computer problems as follows:
 ### Broken part: Fan
 ### List of symptoms: 
 - Hangs and reboots at startup
-  - How it shows: a second into the Windows startup sound, the sound stutters and sags, the computer hangs, and a few seconds later it reboots
+  - How it shows: a second into the Windows startup sound, the computer stops answering and the sound sags, then it freezes in a buzz, and a few seconds later it reboots
 - Fan clogged with dust
   - How it shows: the fan is full of dust in the Workview
 
