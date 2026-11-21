@@ -42,16 +42,17 @@ If they do nothing win95 cambion will spread freely and the time and space will 
 MIDDLE MANAGER
 - Tutorial conversation
 
-SKATER BRO (C - Calculator 666 bug secret)
-[[Day 1 Morning]]
+SKATER BRO (C)
+
+[[Day 1 Morning]] DUSTOVERHEAT + Calc666 bug (SECRET)
 
 ### Noon
 OLD DUDE
-[[Day 1 Noon]] (Sound issue)
+[[Day 1 Noon]] NOSOUND
 
 ### Evening
 ACTIVIST GUY
-[[Day 1 Evening]]
+[[Day 1 Evening]] 
 
 
 ## Day 2
