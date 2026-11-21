@@ -11,7 +11,7 @@ This page says how the game is put together and how content gets into it. The ga
 
 | Layer | What it is | What is in it |
 | --- | --- | --- |
-| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, CompufunDB, the monitor bezel with the Win95 desktop, F9 screen |
+| **UI** | Control scenes, drawn on top, sharp pixels | dialogue overlay, post-it, CompufunDB, the sharp Win95 screen in the Screen View, F9 screen |
 | **World** | 3D, low resolution, PSX look | the shop, the customers who walk in, the computer on the bench |
 | **Data** | resources (`.tres`) | people, customers, problems, computers, days |
 
@@ -25,7 +25,7 @@ The game draws three pictures, called buffers, and puts them together in the win
 
 | Buffer | Size | What it shows |
 | --- | --- | --- |
-| **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View the screen buffer in its bezel |
+| **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View the sharp screen buffer on the 3D monitor |
 | **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
 | **Screen buffer** | 800 × 600, fixed | the Win95 desktop of the customer's computer |
 
@@ -33,12 +33,12 @@ The game draws three pictures, called buffers, and puts them together in the win
 flowchart LR
   screen["screen buffer<br>800 x 600<br>Win95 desktop"] -->|texture on the 3D monitor| world["world buffer<br>480 x 270<br>3D, PSX look"]
   world -->|scaled up, 4 x in 1080p| main["main buffer<br>the window<br>UI on top"]
-  screen -->|Screen View: in the bezel, 1 x in 1080p| main
+  screen -->|Screen View: on the 3D screen, 1 x in 1080p| main
 ```
 
 - **The main buffer** renders at the resolution of the window. The UI is drawn here, so its text is sharp. Godot's stretch mode `canvas_items` scales the UI to other window sizes.
 - **The world buffer** has a fixed size, so the PSX feel is the same in every window. The main buffer scales it up with sharp pixels: 4 × in 1080p, 8 × at 4K. In a window where the scale is not a whole number, the pixels are a little uneven, or we add black bars.
-- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer shows it inside the monitor bezel at a whole-number scale, so it stays sharp: 1 × in 1080p, 2 × at 4K. A window that is too small for the screen and its bezel scales them down.
+- **The screen buffer** has the size of the Win95 desktop. In the Screen View, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 1 × in 1080p, 2 × at 4K. A window that is too small scales it down.
 - **For now we design for a 1080p window.** Other window sizes and the size of the itch.io frame come later.
 - **Renderer:** GL Compatibility (already set). The web build needs it. It has no decals, no SDFGI and no volumetric fog.
 
@@ -154,13 +154,13 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
 
 - **Where:** `win95/desktop.tscn` runs in the screen buffer (800 × 600). One desktop shows in two places:
   - **On the 3D monitor, always.** The screen material of the monitor uses the texture of the screen buffer, so the desktop is live in the room and gets the PSX look.
-  - **In the Screen View, sharp.** The camera moves until the monitor fills the view. Then the main buffer shows the monitor bezel (`ui/monitor_bezel.tscn`) with the screen buffer inside, at 1 × in 1080p. The bezel passes the mouse and the keys to the desktop.
+  - **In the Screen View, sharp.** The camera zooms into the monitor. A sharp copy of the same buffer (`ui/screen_view.tscn`) lies exactly over the 3D screen, follows it every frame and fades in. At the end of the zoom it is 800 × 600 (1 × in 1080p) and passes the mouse and the keys to the desktop. Zooming out does the same in reverse. There is no 2D bezel: the 3D monitor is the bezel, so the player sees one screen that comes closer.
 - **Why two places:** in the world buffer (480 × 270), the 3D monitor is too small to read the desktop or to click it with precision.
 - **In:** the `Computer` of the current customer. Its Win95 setup (theme, background, icons, emails, files, apps, settings) is a sub-resource that the Win95 developer defines.
 - **Out:** a signal when the player fixes a software problem, with the problem.
 - **For the Win95 developer:** the desktop runs inside a viewport, not in the window. Use the size of its own viewport, not the window size, and do not use OS dialogs. The viewport embeds sub-windows, so menus and popups stay inside the desktop.
 
-Until it exists, the main scene uses `win95/desktop_stub.tscn`: a stub with one "Fix" button that sends that signal. The main scene has the desktop scene as an inspector field, so the real desktop replaces the stub without a code change.
+The screen buffer runs `win95/win95.tscn`; the Screen View has it as an inspector field. Until the desktop's root has the signal `problem_fixed(problem)`, a placeholder "Fix the software" button under the screen stands in for it.
 
 Two details for the code: the screen buffer updates always, also when the Screen View is closed, so the 3D monitor stays live. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
 
@@ -212,7 +212,7 @@ Godot/               the Godot project: everything the game loads
   customers/         one .tres per customer, customer_body.tscn
   problems/          one .tres per problem
   days/              day_1.tres to day_7.tres
-  ui/                dialogue overlay, post-it, CompufunDB, monitor bezel, F9 screen, theme.tres
+  ui/                dialogue overlay, post-it, CompufunDB, screen view, F9 screen, theme.tres
   win95/             the Win95 interface (the Win95 developer's folder)
 feedback/            the F9 reports (outside Godot, so Godot does not import them)
 tools/               scripts; sync-wiki.sh clones or pulls this wiki into wiki/
@@ -230,7 +230,7 @@ Main (Node)                              the main buffer: the window
 │     └─ the room (shop.tscn); its monitor shows the screen buffer
 ├─ UI (CanvasLayer)
 │  ├─ the UI screens
-│  └─ ScreenView (monitor_bezel.tscn, visible only in the Screen View)
+│  └─ ScreenView (screen_view.tscn: follows the 3D screen, fades in for the Screen View)
 │     └─ SubViewportContainer
 │        └─ SubViewport (800 × 600)      the screen buffer: updates always, embeds sub-windows
 │           └─ win95/desktop.tscn
