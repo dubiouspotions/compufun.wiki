@@ -23,7 +23,7 @@ Present computer problems as follows:
 
 ***
 
-## Shortname: Dust Overheat
+## Shortname: Dust Overheat USED
 ### Perceived issue: Windows starts and turns off
 ### Symptom locations: Hardware
 ### Broken part: Fan
@@ -41,7 +41,7 @@ Hardware:
 4. install fan
 5. Remount shell
 
-## Shortname: Bad RAM
+## Shortname: Bad RAM USED
 ### Perceived issue: Stops before Windows starts
 ### Symptom locations: Hardware
 ### Broken part: RAM, one of the two modules, in a random slot
@@ -63,7 +63,7 @@ Hardware:
 6. Remount shell
 
 
-## Shortname: NoSound
+## Shortname: NoSound USED
 ### Perceived issue: Can't hear sounds
 ### Symptom locations: Software
 ### List of symptoms: 
@@ -74,7 +74,7 @@ Hardware:
 Software:
 1. Unmute
 
-## Shortname: Defrag
+## Shortname: Defrag USED
 ### Perceived issue: Mouse glitches
 ### Symptom locations: Software
 ### List of symptoms: 
@@ -92,7 +92,7 @@ Software:
 3. Wait one day
 4. OK defrag result
 
-## Shortname: Bootfloppy
+## Shortname: Bootfloppy USED
 ### Perceived issue: Computer doesn't start - just a bunch of text
 ### Symptom locations: Hardware
 ### List of symptoms: 
@@ -105,7 +105,7 @@ Software:
 1. Click eject button for diskette drive
 2. Turn off and on computer without disk in A: drive
 
-## Shortname: Noimages
+## Shortname: Noimages USED
 ### Perceived issue: Can't open images
 ### Symptom locations: Software
 ### List of symptoms: 
@@ -121,7 +121,7 @@ Software:
 1. Go to programs
 2. Add ".exe" back to image editor program
 
-## Shortname: NoClippy
+## Shortname: NoClippy USED
 ### Perceived issue: Clippy has dissapeared
 ### Symptom locations: Corruption
 ### List of symptoms: 
