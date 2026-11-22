@@ -1,4 +1,4 @@
-The people who come to the shop during the week. When each one comes is on [[Storyline]]; who runs Cambion is in its table "Cambion, customer by customer".
+The people who come to the shop during the week. When each one comes is on [[Storyline]]; who runs Cambion is in its table "Cambion, customer by customer". The poses each person has are on [[Portrait framing]].
 
 ## Middle manager
 The shop's manager, leaving for vacation. Day 1 morning: the tutorial.
