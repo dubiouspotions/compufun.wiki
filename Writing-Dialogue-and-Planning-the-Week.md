@@ -26,6 +26,7 @@ Each column is a day.
 
 - **Warp:** how much the shop has changed that day.
 - **Sets flags at start:** flags that switch on when that day begins, whatever the player does. Use it for things the calendar decides, such as a corruption sign: `sign_logo_blue` turns the logo blue from that day. The **+** button lists every flag and sign that the game already knows, so you can pick one instead of typing it.
+- **Sets flags at closing:** flags that switch on when the player closes the shop that day, and stay on. Use it for a sign that lasts the rest of the week, such as `sign_logo_blue` at the closing of day 3.
 - **The list** is the day's errands, in the order the customers come in: the customer, then the problem of their computer.
 - **Drag** an errand up or down to change the order, or onto another day to move it.
 - **Problem of the selected...:** click an errand, then pick its problem here. A customer can come back on another day with a different problem: add them to that day and pick the new problem.
