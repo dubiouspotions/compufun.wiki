@@ -15,7 +15,7 @@ The support errand on [[Storyline]], day 5, morning. Format: [[Computer Problems
 ### Repair solution:
 
 Hardware
-1. Remove computer shell
+1. Remove computer chassi
 2. Re-arrange hardware in their correct spots
 3. Replace missing hardware
-4. Remount shell
+4. Remount chassi
