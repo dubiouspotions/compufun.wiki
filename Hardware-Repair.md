@@ -34,7 +34,7 @@ What the player can use now has a thin pulsing outline that follows its shape (a
 
 ## When the hardware is fixed
 
-The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, and the side panel is on with its two screws in. Then the player tests it: connect the monitor cable and boot it to the Windows desktop. Once the desktop stays up, the post-it shows its check (#91).
+The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, and the side panel is on with its two screws in. Then the player tests it: connect the monitor cable and boot it to the Windows desktop. Once the desktop stays up, the post-it shows its check (#91). Until then, a fixed computer's post-it shows a dark orange exclamation mark and "Needs testing" in orange (Mascolls, #197, #198).
 
 A computer with an empty place does not switch on, except that one RAM module is enough: the BIOS then counts half the memory. The activist guy's computer is the exception: with one module, its BIOS passes, but Windows stops with "Not enough memory to start Windows 95." until it is switched off (Nevyn, #182). A computer's `Hardware.windows_needs_kb` sets the memory that its Windows needs.
 
