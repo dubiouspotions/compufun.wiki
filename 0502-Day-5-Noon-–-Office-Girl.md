@@ -1,23 +1,20 @@
 The support errand on [[Storyline]], day 5, noon. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: SCREENSHOT PRANK
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: Can't click on any icons on desktop
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Software
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### List of symptoms: 
+* Can't click on any icons on the desktop
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
-
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
+### Repair solution: 
 
 Sofware
-1.
-2.
-3.
+1. Move items out of folder
+2. Change background: right-click a blank area on the desktop
+3. Select Properties
+4. Open the Background tab
+5. Choose a pattern or wallpaper
+6. Click OK
