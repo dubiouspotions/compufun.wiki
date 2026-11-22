@@ -12,8 +12,8 @@ The support errand on [[Storyline]], day 1, morning. Format: [[Computer Problems
 
 ### Repair solution: 
 Hardware:
-1. Remove computer shell 
+1. Remove computer chassi 
 2. Remove fan, throw in trash
 3. Get new fan from storage
 4. install fan
-5. Remount shell
+5. Remount chassi

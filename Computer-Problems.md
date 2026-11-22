@@ -35,11 +35,11 @@ Present computer problems as follows:
 
 ### Repair solution: 
 Hardware:
-1. Remove computer shell 
+1. Remove computer chassi 
 2. Remove fan, throw in trash
 3. Get new fan from storage
 4. install fan
-5. Remount shell
+5. Remount chassi
 
 ## Shortname: Bad RAM USED
 ### Perceived issue: Stops before Windows starts
@@ -55,12 +55,12 @@ Nothing on the modules shows which one is bad: the player finds it by swapping o
 
 ### Repair solution: 
 Hardware:
-1. Remove computer shell
+1. Remove computer chassi
 2. Swap one RAM module for a new one from storage
 3. Switch it on, case open: if the memory test passes, the module that came out was bad
 4. If the test still fails, put that module back and swap the other one
 5. Throw the bad module in the trash
-6. Remount shell
+6. Remount chassi
 
 
 ## Shortname: NoSound USED
