@@ -107,7 +107,7 @@ SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
 
 ### Morning
 
-HAT GUY (C - NEWLY INFECTED)
+HAT GUY 
 [[0501 Day 5 Morning – Hat Guy]] HARDWARE PUZZLE
 
 ### Noon
@@ -129,7 +129,7 @@ YOUNG ENTREPENEUR (C) (DELETION EVENT)
 [[0601 Day 6 Morning – Young Entrepreneur]]
 
 ### Noon
-HAT GUY (C)
+HAT GUY (C - NEWLY INFECTED)
 [[0602 Day 6 Noon – Hat Guy]] NO PARTS
 
 ### Evening
