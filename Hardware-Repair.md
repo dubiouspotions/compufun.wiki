@@ -43,7 +43,7 @@ A lying computer can be switched on again with its red button, even open (decide
 
 - A desk in the storage room holds one plastic sorting tray per part, with several of the part in it and a label with the part's name (#97).
 - From the Left View, a click on the storage door goes to the **Storage View**, a close-up of the parts desk. Back returns to the Left View.
-- The **storage bin** is the bottom-right blue bin on the wall above the desk. While the hand holds a part, it is outlined, like the trash can. A click with a part in the hand puts the part away in it. A click with an empty hand takes the last part back out.
+- The bottom-right blue bin on the wall above the desk is decoration: it doesn't take parts (Mascolls, #111).
 
 ## The trash can
 
@@ -57,4 +57,4 @@ Decided 2026-11-22: the trash keeps what the player throws away, so a misclick c
 - **`Part`**: a resource, one file per part in `Godot/parts/`: the name, the part that it sits on, and the 3D model. A place is a `Part` too (`Part.IDS`); a place whose `takes` names another part holds that part's pieces, as `ram_1` and `ram_2` hold `ram`. The computer mouse (`mouse.tres`) is a part too, but no computer has a place for it: the ceiling mouse drops it ([[Architecture]]).
 - **`Problem`**: `broken_part`, the part that is broken. It is empty for a software problem. When several places take that part, as the RAM slots do, one of them, at random, holds the broken piece.
 - **`Piece`**: one real part, which part it is, whether it is broken, and whether it is unused: from storage and never in a computer.
-- **`Game`** keeps the piece in the player's hand and the pieces in the storage bin. Each job keeps the parts in its places, the side panel and its two screws, and the parts on its mat. `Job.hardware_fixed` follows from these, so it is never a second copy.
+- **`Game`** keeps the piece in the player's hand. Each job keeps the parts in its places, the side panel and its two screws, and the parts on its mat. `Job.hardware_fixed` follows from these, so it is never a second copy.

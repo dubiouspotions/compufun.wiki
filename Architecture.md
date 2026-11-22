@@ -192,7 +192,7 @@ A mouse lives in the shop ceiling, just in front of the player's head (`rooms/sh
 
 1. The ceiling has no hole at the start. At a random time 30 s to 2 min after the game starts, the mouse chews a hole and squeaks. Bits of ceiling fall past the player's eyes with each bite and each squeak, and it squeaks again every few seconds.
 2. When the player looks straight up, it peeks out of the hole with a computer mouse, squeaks and drops it into the player's hand. With a full hand, it keeps the computer mouse and peeks out again on the next look up.
-3. The player carries the computer mouse to the storage room and puts it away in the storage bin ([[Hardware Repair]]).
+3. The computer mouse goes into the player's hand; the player puts it in the trash or leaves it on the mat ([[Hardware Repair]], #111).
 
 Which customer needs the computer mouse is not decided yet. The flag `ceiling_mouse` says how far it got (0: in the hole, 1: squeaking, 2: dropped into the hand), so a conversation can check it. The wait, the time between two squeaks and the part that it drops are in the inspector of the `CeilingMouse` node.
 
@@ -236,7 +236,7 @@ Several computers can be in the shop at the same time (decided in #12):
 - **A software fix goes through the keyboard cable.** The cable chooses which computer boots on the screen: the player drags the cable's plug onto a computer to connect it (dragging it off disconnects) and starts it (#16, #35), or clicks the plug and then clicks a computer (#88). Both work in the Main view and the Workview (#87). Hover highlights on the cable and the computers are suggested. The cable is a VGA cable. The screen stands on the left side, and shows "No signal" when no computer is connected.
 - **Computers keep running when the cable moves.** Each computer keeps its own Win95 desktop; reconnecting the cable shows it as it was, without a reboot. Only the first connection boots it.
 
-One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem, its parts and their screws, its side panel and its mat), the records in CompuFunDB and the day it last started up, the part in the player's hand, the parts in the storage bin and in the trash can, the computer in focus, the computer that the cable is connected to, the phone (off the hook, on a call), the current view, the flags, the conversations that have played and the running copy of each computer's Win95 setup. All other state is in the scenes.
+One autoload, `Game`, holds the state that the whole game shares: the day, the warp, the computers on the counter (each with its customer, its problem, its parts and their screws, its side panel and its mat), the records in CompuFunDB and the day it last started up, the part in the player's hand, the parts in the trash can, the computer in focus, the computer that the cable is connected to, the phone (off the hook, on a call), the current view, the flags, the conversations that have played and the running copy of each computer's Win95 setup. All other state is in the scenes.
 
 `Game.snapshot()` gives the state as plain data, and `Game.restore()` sets it from that data. Every scene draws itself from the state, not from the step that led to it, so a restore can jump into the middle of a day.
 
