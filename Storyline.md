@@ -108,7 +108,7 @@ SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
 ### Morning
 
 HAT GUY (C - NEWLY INFECTED)
-[[0501 Day 5 Morning – Hat Guy]]
+[[0501 Day 5 Morning – Hat Guy]] HARDWARE PUZZLE
 
 ### Noon
 OFFICE GIRL
