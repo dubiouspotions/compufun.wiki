@@ -1,23 +1,18 @@
 The support errand on [[Storyline]], day 3, morning. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Inverted colors
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: Computers colors have changed
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Software
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### List of symptoms: Her win 95 UI colors have changed drastically
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
-
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
+### Repair solution: 
 
 Sofware
-1.
-2.
-3.
+1. Right click desktop and select Properties (or open Control Panel > Display)
+2. Open the Appearance tab
+3. Click the Scheme drop-down menu and switch High Contrast Black back to Windows Standard
+4. Click Apply or OK to save the change
+
