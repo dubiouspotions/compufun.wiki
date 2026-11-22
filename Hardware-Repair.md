@@ -51,6 +51,7 @@ Decided 2026-11-22: the trash keeps what the player throws away, so a misclick c
 
 - A part thrown in the trash can lies in it, on top of the parts thrown before. The trash is never emptied, also not overnight.
 - With an empty hand, a click on the trash can goes to the **Trash View**, a close-up that looks down into it. There, a click on the can takes the part on top back into the hand, and a click with a part in the hand throws it in. Back returns to the Right View.
+- While a printout is raised, a click on the can throws the printout away at once; the paper does not stay in the can, and a part in the hand stays there (Nevyn, #183).
 
 ## In the data and the code
 
