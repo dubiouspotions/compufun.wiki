@@ -192,6 +192,7 @@ Space and Time Bluescreens
 
 # The end
 
-- **First, a linear story that always ends in a loss.** After day 7, space and time bluescreen.
+- **First, a linear story that always ends in a loss.** After day 7, space and time bluescreen: the finale, the main ending.
+- **The pipes through the chest** are a second ending, ready but not in the week yet: when they happen is still open. More endings can come; each is a file in `Godot/endings/` ([[Architecture]], "The endings").
 - **After the bluescreen,** the game boots with a dummy boot screen of the player's own OS, one of the most common today. An OS that the game doesn't recognise gets the boot screen of Win95 Cambion.
 - **Later, maybe: the player stops Cambion.** Once they understand that Cambion is the problem, from certain emails and text files, conversations offer choices that make customers uninstall it. Removing Cambion from every computer wins.
