@@ -44,7 +44,7 @@ MIDDLE MANAGER
 
 SKATER BRO (C)
 
-[[Day 1 Morning]] DUSTOVERHEAT + Calc666 bug (SECRET)
+[[0101 Day 1 Morning – Skater Bro]] DUSTOVERHEAT + Calc666 bug (SECRET)
 
 ### Noon
 OLD DUDE
