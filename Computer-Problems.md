@@ -105,6 +105,8 @@ Software:
 1. Click eject button for diskette drive
 2. Turn off and on computer without disk in A: drive
 
+In the game, the drive's eject button sticks out and pulses while a diskette is in A:; a click ejects it (Mascolls, #204).
+
 ## Shortname: Noimages USED
 ### Perceived issue: Can't open images
 ### Symptom locations: Software
