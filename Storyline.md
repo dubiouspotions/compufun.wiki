@@ -44,15 +44,15 @@ MIDDLE MANAGER
 
 SKATER BRO (C)
 
-[[0101 Day 1 Morning – Skater Bro]] DUSTOVERHEAT + Calc666 bug (SECRET)
+[[0101 Day 1 Morning – Skater bro]] DUSTOVERHEAT + Calc666 bug (SECRET)
 
 ### Noon
 OLD DUDE
-[[Day 1 Noon]] NOSOUND
+[[0102 Day 1 Noon – Old Dude]] NOSOUND
 
 ### Evening
 ACTIVIST GUY
-[[Day 1 Evening]] BADRAM
+[[0103 Day 1 Evening – Activist Guy]] BADRAM
 
 
 ## Day 2 RAINY DAY
@@ -60,45 +60,45 @@ ACTIVIST GUY
 
 ### Morning
 OLD DUDE
-[[Day 2 Morning]] EXACT SAME ISSUE AS FIRST VISIT (NOTE: SWITCH WITH NOON)
+[[0201 Day 2 Morning – Old Dude]] EXACT SAME ISSUE AS FIRST VISIT (NOTE: SWITCH WITH NOON)
 
 ### Noon
 NICE LADY (GENPOP)
-[[Day 2 Noon]]
+[[0202 Day 2 Noon – Nice Lady]]
 
 ### Evening
 YOUNG ENTREPRENEUR (C)
-[[Day 2 Evening]] BOOTFLOPPY
+[[0203 Day 2 Evening – Young Entrepreneur]] BOOTFLOPPY
 
 ## Day 3
 (Mid Corruption signs start)
 
 ### Morning
 OFFICE GIRL
-[[Day 3 Morning]]
+[[0301 Day 3 Morning – Office Girl]]
 
 ### Noon
 HAT GUY
-[[Day 3 Noon]] NOIMAGE
+[[0302 Day 3 Noon – Hat Guy]] NOIMAGE
 
 ### Evening
 OLD DUDE - CLIPPY GONE
-[[Day 3 Evening]]
+[[0303 Day 3 Evening – Old Dude]]
 
 
 ## Day 4
 
 ### Morning
 YOUNG ENTREPRENEUR (C)
-[[Day 4 Morning]]
+[[0401 Day 4 Morning – Young Entrepreneur]]
 
 ### Noon
 ATTRACTIVE GUY (GENPOP)
-[[Day 4 Noon]]
+[[0402 Day 4 Noon – Attractive Guy]]
 
 ### Evening
 SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
-[[Day 4 Evening]] DEFRAG
+[[0403 Day 4 Evening – Skater bro]] DEFRAG
 
 
 ## Day 5 RAINY DAY
@@ -107,17 +107,17 @@ SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
 ### Morning
 
 HAT GUY (C - NEWLY INFECTED)
-[[Day 5 Morning]]
+[[0501 Day 5 Morning – Hat Guy]]
 
 ### Noon
 OFFICE GIRL
-[[Day 5 Noon]]
+[[0502 Day 5 Noon – Office Girl]]
 
 SPECIAL EVENT: SKATER BRO JUMPSCARE - POPS IN TO CHECK ON DEFRAG
 
 ### Evening
 GENPOP?
-[[Day 5 Evening]]
+[[0503 Day 5 Evening – Genpop]]
 REMINDER: SKATER BRO PICKUP DIALOGUE
 
 
@@ -125,28 +125,28 @@ REMINDER: SKATER BRO PICKUP DIALOGUE
 
 ### Morning
 YOUNG ENTREPENEUR (C) (DELETION EVENT)
-[[Day 6 Morning]]
+[[0601 Day 6 Morning – Young Entrepreneur]]
 
 ### Noon
 HAT GUY (C)
-[[Day 6 Noon]]
+[[0602 Day 6 Noon – Hat Guy]]
 
 ### Evening
 ACTIVIST GUY (NEW OS(?) - LEAVING TOWN)
-[[Day 6 Evening]]
+[[0603 Day 6 Evening – Activist Guy]]
 
 
 ## Day 7
 
 ### Morning
 SKATER BRO (C) NOTICABLY CORRUPTED)
-[[Day 7 Morning]]
+[[0701 Day 7 Morning – Skater bro]]
 
 ### Noon
 OLD DUDE (C - NEWLY CORRUPTED)
-[[Day 7 Noon]]
+[[0702 Day 7 Noon – Old Dude]]
 
 ### Evening
 OFFICE GIRL (REPLACE WITH YOUNG ENTREPRENOUR IF NOT DELETED IN DELETION EVENT)
-[[Day 7 Evening]]
+[[0703 Day 7 Evening – Office Girl]]
 Space and Time Bluescreens
