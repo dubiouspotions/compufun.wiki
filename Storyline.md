@@ -1,4 +1,4 @@
-You are a temp hire ("Funployee") at the formerly prolific, but currently slowly dying computer chain CompuFun [NAME PENDING]. 
+You are a temp hire ("Funployee") at the formerly prolific, but currently slowly dying computer chain CompuFun. 
 You've been asked to mind the store for a week while the manager is off on vacation.
 
 CompuFun is the home brand chain for computer owners to drop off their failing computers for a quick repair - Both hardware issues and software issues are accepted.
