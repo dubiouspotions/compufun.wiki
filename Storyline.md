@@ -142,7 +142,7 @@ ACTIVIST GUY (NEW OS(?) - LEAVING TOWN)
 
 ### Morning
 SKATER BRO (C) NOTICABLY CORRUPTED)
-[[0701 Day 7 Morning – Skater bro]] 
+[[0701 Day 7 Morning – Skater bro]] ORGAN FAILURE
 
 ### Noon
 OLD DUDE (C - NEWLY CORRUPTED)
