@@ -34,7 +34,7 @@ Late (Clearly affected, no questions), Day 5-7:
 
 ## In the game
 
-Every idea above is a corruption sign in the game: one scene, `Godot/corruption/<id>.tscn` ([[Architecture]], "Corruption signs"). Nothing starts a sign by itself yet: the trigger layer sets its flag `sign_<id>`, and for now the F2 Signs tab does. Each sign has an `enabled` box in its inspector, and the F2 Signs tab switches it on and off while the game runs.
+Every idea above is a corruption sign in the game: one scene, `Godot/corruption/<id>.tscn` ([[Architecture]], "Corruption signs"). The trigger layer sets its flag `sign_<id>`. For now only a day's `close_signs` start a sign by themselves (day 5 starts `posters_bounce`); the F2 Signs tab starts the rest. Each sign has an `enabled` box in its inspector, and the F2 Signs tab switches it on and off while the game runs.
 
 | Idea | Sign | Stages | In the game |
 | --- | --- | --- | --- |
@@ -53,6 +53,7 @@ Every idea above is a corruption sign in the game: one scene, `Godot/corruption/
 | The pointer leaves the screen | `pointer_escape` | 1 | On the bench screen, the Windows pointer now and then slides off an edge and comes back. |
 | [x] over a regular customer | `customer_x` | 1 | A customer with `Customer.regular` gets a Win95 [x]; a click sends them and their computer away for good. No customer is regular yet. |
 | A poster falls with the Solitaire win | `poster_falls` | 2 | The poster falls and bounces with a trail of copies, then leans on the floor (2). It waits until the player sees it. |
+| The logo and a poster leave the walls with the Solitaire win | `posters_bounce` | 2 | When the player closes the shop on day 5, the logo on the left wall and the poster on the right wall drop onto the screen, bounce along its bottom edge and out at the side, and leave a trail that nothing clears. The night waits for them. Then gone (2); the next day they hang on the walls again. |
 | Computer mouse becomes the mouse icon | `mouse_icon` | 1 | The mouse on the bench becomes the Win95 Mouse icon, standing like a cut-out. |
 | Shop windows become Windows-logo windows | `shop_windows` | 1 | Four coloured panes, with the alley still visible behind them. |
 | Logo reads "CambIon" | `logo_cambion` | 1 | Both logo signs read CambIon in the logo's style; with `logo_blue` on too, in blue. |

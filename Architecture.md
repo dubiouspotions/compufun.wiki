@@ -140,7 +140,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | `Hardware` | computer | what its BIOS finds as it boots: the BIOS and its date, the CPU, the memory and cache, the drives and the PCI devices, true to 1994-96. The boot builds its screens from it, so a 486 boots unlike a Pentium | in the `Customer` file |
 | `Applet` | icon in the Control Panel | the name, the description, the icon and the property sheet (a scene; none opens the Stub). A `.CPL` file holds its applets | `win95/applets/` |
 | `Errand` | visit | a customer and the problem their computer has this time. A customer who comes back brings the same computer, with a new problem | in the `Day` file |
-| `Day` | day of the week (1 to 7) | the errands in order (the timeline on [[Storyline]]), the warp of the day | `Godot/days/` |
+| `Day` | day of the week (1 to 7) | the errands in order (the timeline on [[Storyline]]), the warp of the day, the corruption signs that start at closing | `Godot/days/` |
 
 Rules:
 
@@ -173,10 +173,11 @@ The game is one week, day 1 to day 7 ([[Storyline]]). Day 1 is Friday, May 31, 1
 
 The corruption signs ([[In-world ‐ Corruption Signs]]) are Cambion's changes to the shop: the logo turns blue, the bell plays a Windows sound, a poster falls. Each sign is one scene, `Godot/corruption/<id>.tscn`, and the `CorruptionSigns` node in the shop loads every file in that folder. To add a sign, add a file.
 
-- **The trigger layer starts a sign.** A sign never decides when it shows. It shows while its flag `sign_<id>` is set: 1, or a later stage for a sign that goes further (the Pipedream spreads) or a one-time event that records that it is done (the bell rang). The flag keeps the sign through a snapshot, a restore and an F9 report. The trigger layer is not built yet; until then, the F2 Signs tab sets the flags.
+- **The trigger layer starts a sign.** A sign never decides when it shows. It shows while its flag `sign_<id>` is set: 1, or a later stage for a sign that goes further (the Pipedream spreads) or a one-time event that records that it is done (the bell rang). The flag keeps the sign through a snapshot, a restore and an F9 report. The first piece of the trigger layer is a day's `close_signs`: closing the shop that day sets their flags to 1, and the next day sets them back to 0 (day 5 starts `posters_bounce`). The F2 Signs tab sets the other flags.
+- **The night waits for a busy sign.** A sign that plays a one-time event at closing says so with `busy()`, and the end of the day does not fade out the evening until no sign is busy.
 - **Each sign has a feature switch,** `enabled`, in the inspector of its scene. Off, the sign never shows, whatever its flag says.
 - **The F2 Signs tab** lists every sign under Early, Mid and Late (its `timing`, as the wiki page groups it), with a line on what the player must do to see it (its `hint`). Its ON button allows the sign and starts it at stage 1; the numbers set a later stage; OFF sets 0. The changes last until the game quits.
-- **A sign finds what it changes by group,** so it does not live inside that scene: `logo_signs`, `door_bell`, `shop_glass`, `shop_poster`, `trash_can`, `storage_room`, `book_spot`, `desk_mouse`, `alley_buildings`, `world_post`, `ui_layer`, `dialogue_overlay`, `shop_text` (the post-its and the calendar), `pipedream`, `win95_wordpads`. A sign keeps its own pictures and sounds in `Godot/corruption/<id>/`.
+- **A sign finds what it changes by group,** so it does not live inside that scene: `logo_signs`, `door_bell`, `shop_glass`, `shop_poster`, `trash_can`, `storage_room`, `book_spot`, `desk_mouse`, `alley_buildings`, `world_post`, `ui_layer`, `dialogue_overlay`, `shop_text` (the post-its and the calendar), `pipedream`, `win95_wordpads`, `solitaire_posters` (the sheets of `posters_bounce`). A sign keeps its own pictures and sounds in `Godot/corruption/<id>/`.
 - **A sign converges.** Every change of the game state shows the sign's current stage again, and stage 0 puts the shop back as it was.
 - `Computer.cambion` marks a computer that runs Win95 Cambion; `Customer.regular` marks a customer that the story does not need (only they get the [x]).
 
