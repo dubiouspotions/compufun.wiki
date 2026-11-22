@@ -11,7 +11,7 @@ The support errand on [[Storyline]], day 7, morning. Format: [[Computer Problems
 ### List of symptoms: 
 * Blood comes out of the chassi (discreet)
 * Sound of heartbeat from computer
-* Hardware replaced with customers organs (kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU)). Note: Don't handle in CompuFun db
+* Hardware replaced with customers organs (kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU)). Note: Don't show the corrupted symptoms in CompuFun db. Treat likemissing/broken hardware with the symptoms.
 
 ### Repair solution: (Step by step, mark hardware/software if/when applicable)
 
