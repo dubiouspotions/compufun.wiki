@@ -130,7 +130,7 @@ YOUNG ENTREPENEUR (C) (DELETION EVENT)
 
 ### Noon
 HAT GUY (C)
-[[0602 Day 6 Noon – Hat Guy]]
+[[0602 Day 6 Noon – Hat Guy]] NO PARTS
 
 ### Evening
 ACTIVIST GUY (NEW OS(?) - LEAVING TOWN)
