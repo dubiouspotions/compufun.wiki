@@ -95,7 +95,7 @@ YOUNG ENTREPRENEUR (C)
 
 ### Noon
 ATTRACTIVE GUY (GENPOP)
-[[0402 Day 4 Noon – Attractive Guy]]
+[[0402 Day 4 Noon – Attractive Guy]] SCREENSAVER
 
 ### Evening
 SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
