@@ -172,7 +172,7 @@ HAT GUY (C - NEWLY INFECTED)
 
 ### Evening
 OFFICE GIRL, if the Young Entrepreneur was deleted on day 6: she comes without a computer, desperate.
-YOUNG ENTREPRENEUR, if not: he comes in her place, without a computer, as a special dialogue event. What happens is open.
+YOUNG ENTREPRENEUR, if not: he comes in her place, without a computer, as a special dialogue event now with glitched voice. What happens is open.
 [[0703 Day 7 Evening – Office Girl]]
 
 Space and Time Bluescreens
