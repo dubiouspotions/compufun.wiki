@@ -59,16 +59,17 @@ ACTIVIST GUY
 (Early corruption signs start)
 
 ### Morning
-OLD DUDE
-[[0201 Day 2 Morning – Old Dude]] EXACT SAME ISSUE AS FIRST VISIT (NOTE: SWITCH WITH NOON)
+NICE LADY (GENPOP)
+[[0202 Day 2 Noon – Nice Lady]] HAMSTER
 
 ### Noon
-NICE LADY (GENPOP)
-[[0202 Day 2 Noon – Nice Lady]]
-
-### Evening
 YOUNG ENTREPRENEUR (C)
 [[0203 Day 2 Evening – Young Entrepreneur]] BOOTFLOPPY
+
+### Evening
+OLD DUDE
+[[0201 Day 2 Morning – Old Dude]] EXACT SAME ISSUE AS FIRST VISIT 
+
 
 ## Day 3
 (Mid Corruption signs start)
