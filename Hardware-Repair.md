@@ -1,5 +1,7 @@
 This page says how the player repairs hardware: open the computer, take parts out, put parts in. The loop is on [[Game Concept & Loop]], the problems are on [[Computer Problems]], and the code is on [[Architecture]].
 
+There is no mat: a part is in a computer, in the hand, in the trash or back in its storage tray (Mascolls, #195; an old save's mat parts go on top of the trash).
+
 Decided with Pierre on 2026-11-21: five parts, the real order, old parts go in the trash, one part in the hand, and two screws on the side panel; the parts inside come out freely.
 
 ## The parts
@@ -21,15 +23,14 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 
 1. Click the computer on the counter to focus it. The Workview looks at it.
 2. In the Workview the computer stands, with a screwdriver on the counter beside it. Click the screwdriver: the computer switches off and tips onto its side, the side panel up, and a dashed outline of the screwdriver stays where it lay. The computer stays lying in every view until you click that outline, which works once the side panel is on with both screws in (#69, #76). Its post-it stays on the front (#68). Click the panel's two screws: the screwdriver turns each one out. Then click the panel to lift it off; it leans against the back of the case (#79). A computer that is on does not open.
-3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67). A broken part shows how it is broken on its model: the dusty fan carries dust, in the computer, on the mat and in the hand (#90). Every broken part also looks darker and dirty, wherever it shows (Mascolls, #194).
+3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67). A broken part shows how it is broken on its model: the dusty fan carries dust, in the computer and in the hand (#90). Every broken part also looks darker and dirty, wherever it shows (Mascolls, #194).
 4. With a part in your hand, you can click a place, or drag the part from your hand onto it (#74):
    - click its empty place: the part goes in;
-   - click the mat beside the computer: the part lies there until you take it again (a faint preview shows where, while the mouse is over the mat);
    - click the trash can beside the work desk: the part goes in the trash (see "The trash can").
 5. Get a new part from the storage room: turn left, click the storage door, and click the tray of that part on the parts desk. The trays never run out. With an unused part in your hand (one from storage that has not been in a computer), click its tray, or drag the part onto it, to put it back (#95). A part that was in a computer can't go back; it goes in the trash.
 6. Put the new part in. Click the side panel behind the case to put it back on, screw its two screws in, click the screwdriver's outline to stand the computer up, and switch it on.
 
-What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it (its empty place, the mat). The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. A screw that can turn beats a yellow ring; an empty screw hole shows dark, beats the same ring and shows a ghost screw (Mascolls, #196). Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
+What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it in its empty place. The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. A screw that can turn beats a yellow ring; an empty screw hole shows dark, beats the same ring and shows a ghost screw (Mascolls, #196). Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
 
 ## When the hardware is fixed
 
@@ -58,4 +59,4 @@ Decided 2026-11-22: the trash keeps what the player throws away, so a misclick c
 - **`Part`**: a resource, one file per part in `Godot/parts/`: the name, the part that it sits on, and the 3D model. A place is a `Part` too (`Part.IDS`); a place whose `takes` names another part holds that part's pieces, as `ram_1` and `ram_2` hold `ram`. The computer mouse (`mouse.tres`) is a part too, but no computer has a place for it: the ceiling mouse drops it ([[Architecture]]).
 - **`Problem`**: `broken_part`, the part that is broken. It is empty for a software problem. When several places take that part, as the RAM slots do, one of them, at random, holds the broken piece.
 - **`Piece`**: one real part, which part it is, whether it is broken, and whether it is unused: from storage and never in a computer.
-- **`Game`** keeps the piece in the player's hand. Each job keeps the parts in its places, the side panel and its two screws, and the parts on its mat. `Job.hardware_fixed` follows from these, so it is never a second copy.
+- **`Game`** keeps the piece in the player's hand. Each job keeps the parts in its places, the side panel and its two screws. `Job.hardware_fixed` follows from these, so it is never a second copy.
