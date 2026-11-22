@@ -130,14 +130,13 @@ Software:
 - Wallpaper is a picture of the desktop
   - How it shows: Display Properties lists no name for the current wallpaper
 - Icons are in a folder in a corner
-  - How it shows: a "New Folder" in the bottom right corner of the desktop holds every icon of the customer's
+  - How it shows: a "New Folder" holds every icon of the customer's; it is hidden mostly off the screen in the bottom right corner, its name behind the taskbar
 
 ### Repair solution: 
 Software:
 1. Open the folder in the corner
-2. Cut every icon in it
-3. Paste them on the desktop
-4. Change the wallpaper in Display Properties
+2. Drag every icon in it onto the desktop (or Cut and Paste them)
+3. Change the wallpaper in Display Properties
 
 ## Shortname: NoClippy USED
 ### Perceived issue: Clippy has dissapeared
