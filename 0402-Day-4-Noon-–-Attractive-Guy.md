@@ -1,23 +1,20 @@
 The support errand on [[Storyline]], day 4, noon. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Screensaver
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: "A good looking guy like me needs a good looking screensaver"
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Software
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### Broken part: None
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
+### List of symptoms: 
+No screensaver enabled
 
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
-
-Hardware
-1.
-2.
-3.
+### Repair solution:
 
 Sofware
-1.
-2.
-3.
+1. Right-click desktop
+2. Select Properties
+3. Click the Screen Saver
+4. Choose 3D pipes
