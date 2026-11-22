@@ -135,7 +135,7 @@ HAT GUY (C - NEWLY INFECTED)
 
 ### Evening
 ACTIVIST GUY (NEW OS(?) - LEAVING TOWN)
-[[0603 Day 6 Evening – Activist Guy]]
+[[0603 Day 6 Evening – Activist Guy]] Just leaves his computer and leaves
 
 
 ## Day 7
