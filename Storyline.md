@@ -127,7 +127,7 @@ REMINDER: SKATER BRO PICKUP DIALOGUE
 
 ### Morning
 YOUNG ENTREPENEUR (C) (DELETION EVENT)
-[[0601 Day 6 Morning – Young Entrepreneur]]
+[[0601 Day 6 Morning – Young Entrepreneur]] GPU OVERHEATING
 
 ### Noon
 HAT GUY (C - NEWLY INFECTED)
