@@ -35,7 +35,7 @@ What the player can use now has a thin pulsing outline that follows its shape (a
 
 The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, and the side panel is on with its two screws in. Then the player tests it: connect the monitor cable and boot it to the Windows desktop. Once the desktop stays up, the post-it shows its check (#91).
 
-A computer with an empty place does not switch on, except that one RAM module is enough: the BIOS then counts half the memory.
+A computer with an empty place does not switch on, except that one RAM module is enough: the BIOS then counts half the memory. The activist guy's computer is the exception: with one module, its BIOS passes, but Windows stops with "Not enough memory to start Windows 95." until it is switched off (Nevyn, #182). A computer's `Hardware.windows_needs_kb` sets the memory that its Windows needs.
 
 A lying computer can be switched on again with its red button, even open (decided 2026-11-21), so the player can test a part, such as a RAM module, without screwing the panel on or standing it up. Nothing comes out or goes in while it runs.
 
