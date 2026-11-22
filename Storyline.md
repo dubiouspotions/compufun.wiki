@@ -55,7 +55,7 @@ ACTIVIST GUY
 [[Day 1 Evening]] BADRAM
 
 
-## Day 2
+## Day 2 RAINY DAY
 (Early corruption signs start)
 
 ### Morning
@@ -101,7 +101,7 @@ SKATER BRO (leave computer for defrag FINISHES EVENING DAY 5)
 [[Day 4 Evening]] DEFRAG
 
 
-## Day 5
+## Day 5 RAINY DAY
 (Late Corruption signs starts)
 
 ### Morning
