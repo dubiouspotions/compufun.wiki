@@ -55,7 +55,7 @@ The shop's monitors, the bench screen and the work computer (CompuFunDB), have t
 
 The first build tested the structure and the loop with grey boxes. The placeholder build keeps that structure and starts the look. The team still decides the final art.
 
-- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer who walks in. The customer wears the person's photos: the face photo on the face, its average colour on the skin, and the shirt of the neutral portrait. The trousers take the colour of the customer. A customer whose portrait wears a hat wears it on the body too: a hat prop on the `Customer` (#56). Each prop is its own scene in `Godot/props/`, used again wherever it appears.
+- **3D:** placeholder models made from simple shapes: the counter, CRT monitors, PC towers, keyboards, the phone, the shelf, the desks, the door and a low-poly customer who walks in. The customer's upper body is a **photo relief** of the neutral portrait (`customers/photo_relief.gd`): the photo on the front, bulging towards the middle of its outline, and the person seen from behind (`back.png`) on the back, so the customer looks like the photo from every side. The arms are the photo's, so they hang stiff, and a customer carries a computer in front of them. A portrait cut at the chest stands on the modelled torso. The trousers are one straight low-poly mesh that bends at the hips, in the customer's colour. With `photo_relief` off on the `CustomerBody`, or for a person with no portrait, the modelled body shows instead: the face photo on the face, the shirt of the neutral portrait, and a hat prop on the `Customer` (#56). Each prop is its own scene in `Godot/props/`, used again wherever it appears.
 - **Textures:** small basic textures (64 × 64 px or less) in `Godot/materials/textures/`. Each surface has one shared material in `Godot/materials/`. To change a surface, replace its PNG and keep the name.
 - **The PSX look is on:** the world buffer is 480 × 270, every surface uses `psx_world`, and `psx_post` cuts the colours to 32 steps per channel with a dither.
 - **No labels on things.** The mouse cursor turns into a hand over a hotspot.
@@ -115,6 +115,7 @@ The steps:
 4. Crop the face, from the eyebrows to the chin, to 64 × 64 px: `Godot/people/<name>/face.png`.
 5. In Godot, make `person.tres` in the same folder (a `Person` resource) and drag the pictures into it.
 6. If the 3D customer's shirt shows too much or too little of the neutral portrait, set `shirt_rect` in `person.tres`: the shirt area, from sleeve to sleeve and from the collar down.
+7. Make the back of the photo relief: `python3 tools/make_portrait_backs.py --raw <a scratch folder> --only <name>`. An image model (codex on a ChatGPT plan, or Gemini) draws the person from behind from the neutral portrait; the script cuts it to the portrait's outline, mirrored, as `back.png`. Check the drawing, then drag `back.png` into `back` in `person.tres`. This sends the portrait to OpenAI or Google.
 
 Do not colour the photos by hand. The `psx_post` shader puts the palette and the dither on the portraits too, so all photos match the game. A palette change then changes every portrait.
 
@@ -129,7 +130,7 @@ The data is Godot resources. Each type is a script with `class_name` and `@expor
 | Resource | One file per | What it holds | Folder |
 | --- | --- | --- | --- |
 | `Part` | part (motherboard, CPU, fan, RAM, GPU, hard drive, computer mouse) and place (`ram_1`, `ram_2`) | the kind, the name, the 3D model, and for a place, the part that it takes. Every computer has one of each, two of RAM, and no computer mouse ([[Hardware Repair]]) | `Godot/parts/` |
-| `Person` | photographed person | the name, the portraits (one per pose), the face texture, the shirt area of the neutral portrait, the voice (`VoicePerson`) | `Godot/people/<name>/` |
+| `Person` | photographed person | the name, the portraits (one per pose), the back (the person seen from behind, for the photo relief), the face texture, the shirt area of the neutral portrait, the voice (`VoicePerson`) | `Godot/people/<name>/` |
 | `Customer` | customer | the person, the name in the game, the conversations, the computer, the colour of the trousers. It speaks with its person's voice | `Godot/customers/` |
 | `VoicePerson` | person (`voices/persons/<name>.tres`, named like `people/<name>/`) | who speaks: a Chimera body (male, female or child) and the settings of its build and timbre | `Godot/voices/persons/` |
 | `VoiceMood` | pose | how a line in that pose is said: the speed, the pitch, the pitch swing and more settings, such as strain | `Godot/voices/moods/` |
