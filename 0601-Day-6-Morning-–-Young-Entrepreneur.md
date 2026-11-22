@@ -1,23 +1,22 @@
 The support errand on [[Storyline]], day 6, morning. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: GPU OVERHEATING
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: Visual artifacting
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Hardware/Software
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### Broken part: GPU
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
+### List of symptoms: 
+* Visual artifacting on screen
+* GPU overheating
 
 ### Repair solution: (Step by step, mark hardware/software if/when applicable)
 
 Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+1. Remove computer chassi
+2. Remove GPU, throw in trash
+3. Get new GPU from storage
+4. Install GPU
+5. Remount chassi
