@@ -1,23 +1,22 @@
 The support errand on [[Storyline]], day 2, noon. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Hamster
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: Computer smells weird and does not start
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Hardware
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### Broken part: Special: Hamster in chassi, do not replace, remove to fix
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
+### List of symptoms: 
+* Hangs and reboots at startup
+** How it shows: a second into the Windows startup sound, the computer stops answering and the sound sags, then it freezes in a buzz, and a few seconds later it reboots
+* Computer overheating
+** How it shows: the fan is covered by a dead hamster
 
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
+### Repair solution: 
 
 Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+1. Remove computer shell
+2. Remove obstruction, throw in trash
+3. Remount shell
