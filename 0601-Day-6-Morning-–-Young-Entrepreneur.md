@@ -10,7 +10,9 @@ The support errand on [[Storyline]], day 6, morning. Format: [[Computer Problems
 
 ### List of symptoms: 
 * Visual artifacting on screen
+  * How it shows: from the moment the computer starts, coloured blocks and torn lines flicker over the picture
 * GPU overheating
+  * How it shows: the GPU's heatsink is scorched in the Workview
 
 ### Repair solution: (Step by step, mark hardware/software if/when applicable)
 

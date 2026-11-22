@@ -23,7 +23,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 
 1. Click the computer on the counter to focus it. The Workview looks at it.
 2. In the Workview the computer stands, with a screwdriver on the counter beside it. Click the screwdriver: the computer switches off and tips onto its side, the side panel up, and a dashed outline of the screwdriver stays where it lay. The computer stays lying in every view until you click that outline, which works once the side panel is on with both screws in (#69, #76). Its post-it stays on the front (#68). Click the panel's two screws: the screwdriver turns each one out. Then click the panel to lift it off; it leans against the back of the case (#79). A computer that is on does not open.
-3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67). A broken part shows how it is broken on its model: the dusty fan carries dust, in the computer and in the hand (#90). Every broken part also looks darker and dirty, wherever it shows (Mascolls, #194).
+3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67). A broken part shows how it is broken on its model: the dusty fan carries dust, and the overheating GPU a scorched heatsink, in the computer and in the hand (#90). Every broken part also looks darker and dirty, wherever it shows (Mascolls, #194).
 4. With a part in your hand, you can click a place, or drag the part from your hand onto it (#74):
    - click its empty place: the part goes in;
    - click the trash can beside the work desk: the part goes in the trash (see "The trash can").
@@ -34,7 +34,7 @@ What the player can use now has a thin pulsing outline that follows its shape (a
 
 ## When the hardware is fixed
 
-The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, and the side panel is on with its two screws in. Then the player tests it: connect the monitor cable and boot it to the Windows desktop. Once the desktop stays up, the post-it shows its check (#91). Until then, a fixed computer's post-it shows a dark orange exclamation mark and "Needs testing" in orange (Mascolls, #197, #198).
+The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, nothing is in the way, and the side panel is on with its two screws in. Then the player tests it: connect the monitor cable and boot it to the Windows desktop. Once the desktop stays up, the post-it shows its check (#91). Until then, a fixed computer's post-it shows a dark orange exclamation mark and "Needs testing" in orange (Mascolls, #197, #198).
 
 A computer with an empty place does not switch on, except that one RAM module is enough: the BIOS then counts half the memory. The activist guy's computer is the exception: with one module, its BIOS passes, but Windows stops with "Not enough memory to start Windows 95." until it is switched off (Nevyn, #182). A computer's `Hardware.windows_needs_kb` sets the memory that its Windows needs.
 
@@ -42,7 +42,7 @@ A lying computer can be switched on again with its red button, even open (decide
 
 ## Something in the way
 
-A problem can leave something in the computer that doesn't belong there (`Problem.blocker`): the Nice lady's child's hamster lies on the fan. It lies on the part that it sits on, and that part doesn't come out until it is out. Click it: it comes into the hand, and goes in the trash or on the mat, like a part; it never goes back in. The hardware is fixed only once nothing is in the way; the part under it is fine, so swapping it changes nothing.
+A problem can leave something in the computer that doesn't belong there (`Problem.blocker`): the Nice lady's child's hamster lies on the fan. It lies on the part that it sits on, and that part doesn't come out until it is out. Click it: it comes into the hand, and goes in the trash; it never goes back in. The hardware is fixed only once nothing is in the way; the part under it is fine, so swapping it changes nothing.
 
 ## The storage room
 
