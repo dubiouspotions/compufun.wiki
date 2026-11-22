@@ -128,7 +128,7 @@ Software:
 - Desktop icons don't respond
   - How it shows: someone took a screenshot of the desktop and set it as the wallpaper, so every icon on it, My Computer and the Recycle Bin too, is only a picture
 - Wallpaper is a picture of the desktop
-  - How it shows: Display Properties lists no name for the current wallpaper
+  - How it shows: the picture has fewer colours than the screen, and Display Properties lists the wallpaper as "prank"
 - Icons are in a folder in a corner
   - How it shows: a "New Folder" holds every icon; it is hidden mostly off the screen in the bottom right corner, its name behind the taskbar
 
