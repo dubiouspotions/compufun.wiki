@@ -29,7 +29,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 5. Get a new part from the storage room: turn left, click the storage door, and click the tray of that part on the parts desk. The trays never run out. With an unused part in your hand (one from storage that has not been in a computer), click its tray, or drag the part onto it, to put it back (#95). A part that was in a computer can't go back; it goes in the trash.
 6. Put the new part in. Click the side panel behind the case to put it back on, screw its two screws in, click the screwdriver's outline to stand the computer up, and switch it on.
 
-What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it (its empty place, the mat). The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
+What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it (its empty place, the mat). The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. A screw that can turn beats a yellow ring; an empty screw hole shows dark, beats the same ring and shows a ghost screw (Mascolls, #196). Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
 
 ## When the hardware is fixed
 
