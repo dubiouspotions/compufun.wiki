@@ -76,15 +76,15 @@ OLD DUDE
 
 ### Morning
 OFFICE GIRL
-[[0301 Day 3 Morning – Office Girl]]
+[[0301 Day 3 Morning – Office Girl]] INVERTED COLORS (prank by Young Entreprenour)
 
 ### Noon
 HAT GUY
 [[0302 Day 3 Noon – Hat Guy]] NOIMAGE
 
 ### Evening
-OLD DUDE - CLIPPY GONE
-[[0303 Day 3 Evening – Old Dude]]
+OLD DUDE
+[[0303 Day 3 Evening – Old Dude]] CLIPPY GONE + NOSOUND
 
 
 ## Day 4
