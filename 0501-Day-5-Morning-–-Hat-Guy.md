@@ -1,23 +1,21 @@
 The support errand on [[Storyline]], day 5, morning. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: Hardware Puzzle
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: Computer doesn't start 
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Hardware
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### Broken part: All hardware are in the wrong places
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
+### List of symptoms: 
+* Computer doesn't start at all when clicking start button
+* User has tampered with the hardware
 
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
+### Repair solution:
 
 Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+1. Remove computer shell
+2. Re-arrange hardware in their correct spots
+3. Replace missing hardware
+4. Remount shell
