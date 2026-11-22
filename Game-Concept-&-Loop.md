@@ -49,4 +49,4 @@ The database lookup is the core decision. It tells the player which fix to do, a
    - **Hardware** (Workview): open the chassi and exchange a part.
    - **Software** (Screen View): connect the computer to the screen, boot it and fix it in Windows.
    - When it is fixed, the player tests it: connect the monitor cable and boot it to the Windows desktop. Then the post-it shows a green check by itself (#91).
-5. **Call the customer on the phone.** The phone calls the customer of the oldest done (fixed and tested) computer, and the player tells them to come. The customer comes back and picks up the computer, and the next customer can come in.
+5. **Call the customer on the phone.** The phone calls the customer of the oldest done (fixed and tested) computer, and the player tells them to come. The customer comes back and picks up the computer, and the next customer can come in. While the counter is empty and nobody is in the shop, the next customer comes within 4 s (Mascolls, #202).
