@@ -19,3 +19,6 @@ Hardware
 2. Re-arrange hardware in their correct spots
 3. Replace missing hardware
 4. Remount chassi
+
+## Story
+He took one part out and put the others in the wrong places. "I'm fixing it, it'll be super good."

@@ -1,5 +1,8 @@
 The support errand on [[Storyline]], day 6, evening. Format: [[Computer Problems]].
 
+## Story
+He has seen what happens and leaves town. He leaves his computer: "I would recommend you stay away from tech as well." Digging deep in it finds his research. With a lot of time: he has downgraded his OS. His narrative ends here.
+
 ## Shortname: (Internal reference)
 
 ### Perceived issue: (How customer is affected)

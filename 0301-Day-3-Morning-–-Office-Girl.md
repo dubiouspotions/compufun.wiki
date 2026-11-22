@@ -16,3 +16,5 @@ Sofware
 3. Click the Scheme drop-down menu and switch High Contrast Black back to Windows Standard
 4. Click Apply or OK to save the change
 
+## Story
+The Young entrepreneur pranked her: High Contrast Black. Their emails go back and forth about it; nothing leads the player there.

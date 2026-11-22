@@ -1,4 +1,4 @@
-The support errand on [[Storyline]], day 2, noon. Format: [[Computer Problems]].
+The support errand on [[Storyline]], day 2, morning. Format: [[Computer Problems]].
 
 ## Shortname: Hamster
 
@@ -6,7 +6,7 @@ The support errand on [[Storyline]], day 2, noon. Format: [[Computer Problems]].
 
 ### Symptom locations: Hardware
 
-### Broken part: Special: Hamster in chassi, do not replace, remove to fix
+### Broken part: None. A hamster lies on the fan; the fan itself is fine. Take the hamster out to fix it.
 
 ### List of symptoms: 
 * Hangs and reboots at startup
@@ -18,5 +18,8 @@ The support errand on [[Storyline]], day 2, noon. Format: [[Computer Problems]].
 
 Hardware
 1. Remove computer chassi
-2. Remove obstruction, throw in trash
+2. Take out the hamster, throw it in the trash
 3. Remount chassi
+
+## Story
+Her child's hamster crept into the computer and lies on the fan. The symptoms are the Skater's (Dust Overheat) on purpose: the player finds the difference by opening it. The fan is fine; swapping it changes nothing.

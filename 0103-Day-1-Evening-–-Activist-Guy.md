@@ -20,3 +20,6 @@ Hardware:
 4. If the test still fails, put that module back and swap the other one
 5. Throw the bad module in the trash
 6. Remount chassi
+
+## Story
+Really a hacker; the player's character calls him the activist. He knows what is wrong, asks for new RAM and says little. His files hint that he researches Cambion.

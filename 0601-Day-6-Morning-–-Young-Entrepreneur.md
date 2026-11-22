@@ -20,3 +20,6 @@ Hardware
 3. Get new GPU from storage
 4. Install GPU
 5. Remount chassi
+
+## Story
+A Win95 [x] floats over him all of day 6, also when he picks up, and only that day. A click deletes him: he and his computer vanish (also from the counter) and are never mentioned again, except at the end. His voice glitches with Cambion.

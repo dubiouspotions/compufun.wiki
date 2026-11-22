@@ -1,4 +1,4 @@
-The support errand on [[Storyline]], day 2, morning. Format: [[Computer Problems]].
+The support errand on [[Storyline]], day 2, evening. Format: [[Computer Problems]].
 
 ## Shortname: NoSound (NOTE - ONLY DUPLICATE ISSUE)
 ### Perceived issue: Can't hear sounds

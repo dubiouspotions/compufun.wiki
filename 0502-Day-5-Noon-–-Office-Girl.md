@@ -18,3 +18,6 @@ Sofware
 4. Open the Background tab
 5. Choose a pattern or wallpaper
 6. Click OK
+
+## Story
+A colleague's prank (DesktopPrank on [[Computer Problems]]). While the player works on the Hat guy's hardware, the Skater jumpscare happens: he pops up from behind the counter, as if he had hidden there, "Is my computer done?" When the player zooms out he stands as usual, a short talk, "OK, I'll wait", and he leaves.

@@ -19,3 +19,6 @@ Hardware
 3. Get new hard drive from storage
 4. Install hard drive
 5. Remount chassi
+
+## Story
+A calm errand. The Skater picks up his defragged computer this evening, with a special dialogue: he is hooked and needs it back.

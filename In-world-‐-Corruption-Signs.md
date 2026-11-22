@@ -32,6 +32,20 @@ Late (Clearly affected, no questions), Day 5-7:
 <img width="101" height="82" alt="image" src="https://github.com/user-attachments/assets/192c33ba-f153-4d20-a8cf-613f056866d8" />
 
 
+## The week
+
+When the signs come, as [[Storyline]] times them:
+
+- **Day 2:** the early signs start: small and flashy, never obvious.
+- **Day 3:** the mid signs start.
+- **Day 3 evening:** Clippy disappears (`no_clippy`) after the Old dude's errand: from then on every computer's assistant frame is empty; before, Clippy was there.
+- **Closing day 3:** the logo turns Windows blue (`logo_blue`). The change is timed to the blink of the ceiling lights as they switch on for the evening. If that doesn't hide it well enough, find a better cover.
+- **Day 5 noon:** the late signs start.
+- **Closing day 5:** the posters jump off the walls like the Solitaire win (`posters_bounce`); the next morning all is normal again.
+- **Day 6:** the [x] (`customer_x`) floats over the Young entrepreneur all day, also at pickup, and only that day. This is the one exception to "regular customers only": a click deletes him and his computer, and he is never mentioned again except at the end.
+- **Closing day 6:** the logo reads CambIon (`logo_cambion`), hidden by the ceiling lights' blink the same way; it stays blue.
+- **Day 7:** blood on the counter after the Skater's computer, for the rest of the game.
+
 ## In the game
 
 Every idea above is a corruption sign in the game: one scene, `Godot/corruption/<id>.tscn` ([[Architecture]], "Corruption signs"). The trigger layer sets its flag `sign_<id>`. For now only a day's `close_signs` start a sign by themselves (day 5 starts `posters_bounce`); the F2 Signs tab starts the rest. Each sign has an `enabled` box in its inspector, and the F2 Signs tab switches it on and off while the game runs.

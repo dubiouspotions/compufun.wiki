@@ -17,3 +17,6 @@ Hardware:
 3. Get new fan from storage
 4. install fan
 5. Remount chassi
+
+## Story
+His computer runs Cambion: the calculator answers 666 to every sum. Nothing points the player there; they find it by chance.

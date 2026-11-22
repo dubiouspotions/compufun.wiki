@@ -19,3 +19,6 @@ Software:
 4. OK defrag result
 
 WILL TAKE UNTIL EVENING NEXT DAY
+
+## Story
+His computer runs Cambion. The defrag finishes on the evening of day 5.

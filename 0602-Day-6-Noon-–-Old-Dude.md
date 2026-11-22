@@ -1,4 +1,7 @@
-The support errand on [[Storyline]], day 7, noon. Format: [[Computer Problems]].
+The support errand on [[Storyline]], day 6, noon. Format: [[Computer Problems]].
+
+## Story
+The Old dude is newly corrupted. His issue is still to be workshopped.
 
 ## Shortname: (Internal reference)
 

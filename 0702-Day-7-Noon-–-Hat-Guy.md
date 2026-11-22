@@ -1,5 +1,5 @@
 SPECIAL EVENT
-The support errand on [[Storyline]], day 6, noon. Format: [[Computer Problems]].
+The support errand on [[Storyline]], day 7, noon. Format: [[Computer Problems]].
 
 ## Shortname: NO PARTS
 
@@ -16,3 +16,6 @@ The support errand on [[Storyline]], day 6, noon. Format: [[Computer Problems]].
 Hardware
 1. Remove computer chassi
 2. Remount chassi
+
+## Story
+Newly infected. He only wants to show off: he insists that the player connects it, "I removed some unnecessary parts." Opened, it has no parts and runs anyway, on Cambion. Then he takes it with him and leaves.

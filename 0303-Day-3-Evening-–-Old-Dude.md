@@ -22,3 +22,6 @@ ERROR - No solution. Can call customer when tested and report no success. After 
 ### Repair solution: 
 Software:
 1. Unmute
+
+## Story
+Fixing the sound closes the errand. Clippy is only noticed: WordPad shows his frame empty. From now on Clippy is gone from every computer; before, he was there. Corruption is not handled by CompuFunDB.

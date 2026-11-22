@@ -7,7 +7,7 @@ Present computer problems as follows:
 
 > ###Broken part: (Hardware only: Motherboard, CPU, Fan, RAM, GPU or Hard drive. See [[Hardware Repair]].)
 
-> ###List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
+> ###List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game. One exception on purpose: Hamster has the symptoms of Dust Overheat, and the player tells them apart by opening the computer.)
 
 > ###Repair solution: (Step by step, mark hardware/software if/when applicable)
 
@@ -111,6 +111,8 @@ Software:
 ### List of symptoms: 
 - Image program not found
   - How it shows: an error message when opening an image (can't find the .exe)
+- Programs won't start
+  - How it shows: every program in Program Files gives the same error
 - Customer changed something
   - How it shows: if asked, the customer says the problem appeared after something they did
 - Start menu shortcut broken
@@ -118,8 +120,8 @@ Software:
 
 ### Repair solution: 
 Software:
-1. Go to programs
-2. Add ".exe" back to image editor program
+1. Open the Program Files folder
+2. Add ".exe" back to every program
 
 ## Shortname: DesktopPrank
 ### Perceived issue: Icons don't open

@@ -21,3 +21,6 @@ Hardware
 3. Get new parts from storage
 4. Install parts
 5. Remount chassi
+
+## Story
+His voice is strange, and he walks in very slowly with the computer. As he sets it down, a little blood seeps out under it. "I upgraded the computer, I just want to check the function." Inside, his organs have replaced the parts, and it works: plain Cambion, nothing odd in Windows. He leaves it. Throwing the organs away and putting in new parts works too, but when the player calls, nobody answers. Blood stays on the counter for the rest of the game.
