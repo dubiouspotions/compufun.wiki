@@ -1,23 +1,23 @@
 The support errand on [[Storyline]], day 7, morning. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: ORGAN FAILURE
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: None
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Hardware/software
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### Broken part: Motherboard, CPU, Fan, GPU and Hard drive
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
+### List of symptoms: 
+* Blood comes out of the chassi (discreet)
+* Sound of heartbeat from computer
+* Hardware replaced with customers organs (kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU)). Note: Don't handle in CompuFun db
 
 ### Repair solution: (Step by step, mark hardware/software if/when applicable)
 
 Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+1. Remove computer chassi
+2. Remove faulty parts, throw in trash
+3. Get new parts from storage
+4. Install parts
+5. Remount chassi
