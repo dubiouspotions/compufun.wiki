@@ -40,6 +40,10 @@ A computer with an empty place does not switch on, except that one RAM module is
 
 A lying computer can be switched on again with its red button, even open (decided 2026-11-21), so the player can test a part, such as a RAM module, without screwing the panel on or standing it up. Nothing comes out or goes in while it runs.
 
+## Something in the way
+
+A problem can leave something in the computer that doesn't belong there (`Problem.blocker`): the Nice lady's child's hamster lies on the fan. It lies on the part that it sits on, and that part doesn't come out until it is out. Click it: it comes into the hand, and goes in the trash or on the mat, like a part; it never goes back in. The hardware is fixed only once nothing is in the way; the part under it is fine, so swapping it changes nothing.
+
 ## The storage room
 
 - A desk in the storage room holds one plastic sorting tray per part, with several of the part in it and a label with the part's name (#97).
