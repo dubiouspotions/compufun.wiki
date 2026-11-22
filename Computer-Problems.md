@@ -112,7 +112,7 @@ Software:
 - Image program not found
   - How it shows: an error message when opening an image (can't find the .exe)
 - Programs won't start
-  - How it shows: every program in Program Files gives the same error
+  - How it shows: every program in the Windows folder lost its ".exe" and won't run
 - Customer changed something
   - How it shows: if asked, the customer says the problem appeared after something they did
 - Start menu shortcut broken
@@ -120,7 +120,7 @@ Software:
 
 ### Repair solution: 
 Software:
-1. Open the Program Files folder
+1. Open the Windows folder
 2. Add ".exe" back to every program
 
 ## Shortname: DesktopPrank
