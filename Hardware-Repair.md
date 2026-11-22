@@ -21,7 +21,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 
 ## A repair, step by step
 
-1. Click the computer on the counter to focus it. The Workview looks at it.
+1. Click the computer on the counter to focus it. The Workview looks at it. There, Left and Right move to the computer beside it on the counter; an arrow shows only when there is one on that side (Mascolls, #205).
 2. In the Workview the computer stands, with a screwdriver on the counter beside it. Click the screwdriver: the computer switches off and tips onto its side, the side panel up, and a dashed outline of the screwdriver stays where it lay. The computer stays lying in every view until you click that outline, which works once the side panel is on with both screws in (#69, #76); then a click on empty space beside the computer stands it up too (Mascolls, #203). Its post-it stays on the front (#68). Click the panel's two screws: the screwdriver turns each one out. Then click the panel to lift it off; it leans against the back of the case (#79). A computer that is on does not open.
 3. Click a part: it comes out, into your hand. You hold one part at a time; you see it held low on the right of the view, with its name, and BROKEN when it is broken (#67). A broken part shows how it is broken on its model: the dusty fan carries dust, and the overheating GPU a scorched heatsink, in the computer and in the hand (#90). Every broken part also looks darker and dirty, wherever it shows (Mascolls, #194).
 4. With a part in your hand, you can click a place, or drag the part from your hand onto it (#74):
