@@ -1,23 +1,21 @@
 The support errand on [[Storyline]], day 5, evening. Format: [[Computer Problems]].
 
-## Shortname: (Internal reference)
+## Shortname: BROKEN HARD DRIVE
 
-### Perceived issue: (How customer is affected)
+### Perceived issue: Blue screen of death
 
-### Symptom locations: (Hardware/software/Both/Corruption)
+### Symptom locations: Hardware
 
-### Broken part: (Hardware only: Motherboard, CPU, Fan, GPU or Hard drive. See [[Hardware Repair]].)
+### Broken part: Hard drive
 
-### List of symptoms: (Combined list needs to be unique for specific repair solution. Each is a short line as CompuFunDB shows it, something the player can find on the computer or hear from the customer; under it, how it shows in the game.)
+### List of symptoms: 
+* Blue screen of death
 
-### Repair solution: (Step by step, mark hardware/software if/when applicable)
+### Repair solution: 
 
 Hardware
-1.
-2.
-3.
-
-Sofware
-1.
-2.
-3.
+1. Remove computer chassi
+2. Remove hard drive, throw in trash
+3. Get new hard drive from storage
+4. Install hard drive
+5. Remount chassi
