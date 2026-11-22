@@ -15,4 +15,4 @@ Software:
 
 
 ## Story
-The floppy is how Cambion got onto his computer. It carries only a Windows 95 logo: naming Cambion is too early here, and nothing points at it.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0202_young_entrepreneur.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

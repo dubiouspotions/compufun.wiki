@@ -17,4 +17,4 @@ Sofware
 4. Click Apply or OK to save the change
 
 ## Story
-The Young entrepreneur pranked her: High Contrast Black. Their emails go back and forth about it; nothing leads the player there.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0301_office_girl.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

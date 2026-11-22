@@ -21,4 +21,4 @@ Software:
 WILL TAKE UNTIL EVENING NEXT DAY
 
 ## Story
-His computer runs Cambion. The defrag finishes on the evening of day 5.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0403_skater_bro.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

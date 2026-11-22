@@ -17,4 +17,4 @@ Sofware
 1. Run antivirus
 
 ## Story
-As he sets the computer down, its CD tray goes out and in. He says the mouse moves by itself when he dials up with the modem; the player can't test that, he only tells it. Asked more, he admits an email with a "business opportunity" that he answered. The game doesn't push the emails, but this is the first hint to read them.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0401_young_entrepreneur.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

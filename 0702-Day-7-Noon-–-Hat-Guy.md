@@ -18,4 +18,4 @@ Hardware
 2. Remount chassi
 
 ## Story
-Newly infected. He only wants to show off: he insists that the player connects it, "I removed some unnecessary parts." Opened, it has no parts and runs anyway, on Cambion. Then he takes it with him and leaves.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0702_hat_guy.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

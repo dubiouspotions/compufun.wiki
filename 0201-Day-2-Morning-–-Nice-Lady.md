@@ -22,4 +22,4 @@ Hardware
 3. Remount chassi
 
 ## Story
-Her child's hamster crept into the computer and lies on the fan. The symptoms are the Skater's (Dust Overheat) on purpose: the player finds the difference by opening it. The fan is fine; swapping it changes nothing.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0201_nice_lady.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

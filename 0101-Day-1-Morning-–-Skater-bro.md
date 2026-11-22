@@ -19,4 +19,4 @@ Hardware:
 5. Remount chassi
 
 ## Story
-His computer runs Cambion: the calculator answers 666 to every sum. Nothing points the player there; they find it by chance.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0102_skater_bro.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

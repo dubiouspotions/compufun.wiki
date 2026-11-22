@@ -193,7 +193,7 @@ The corruption signs ([[In-world ‐ Corruption Signs]]) are Cambion's changes t
 - **A sign finds what it changes by group,** so it does not live inside that scene: `logo_signs`, `door_bell`, `shop_glass`, `shop_poster`, `trash_can`, `storage_room`, `book_spot`, `desk_mouse`, `alley_buildings`, `world_post`, `ui_layer`, `dialogue_overlay`, `shop_text` (the post-its and the calendar), `pipedream`, `win95_wordpads`, `solitaire_posters` (the sheets of `posters_bounce`). A sign keeps its own pictures and sounds in `Godot/corruption/<id>/`.
 - **A sign converges.** Every change of the game state shows the sign's current stage again, and stage 0 puts the shop back as it was.
 - **The logo changes in the dark.** When `logo_blue` or `logo_cambion` starts during play, the lit ceiling lights black out for a moment and stutter back on, and the logo changes while they are dark; after a jump (a new day, a restore) it shows at once. The dark time is `cover_seconds` on the ceiling light.
-- `Computer.cambion` marks a computer that runs Win95 Cambion; `Customer.regular` marks a customer that the story does not need (only they get the [x]).
+- A computer runs Win95 Cambion while its customer's flag `<customer>_runs_cambion` is set (`Game.runs_cambion`). The [x] (`customer_x`) is a one-off: it shows only over the customer that its scene names (`target`, the young entrepreneur) while its flag is set, and a click sets `gone_<customer>`.
 
 ### The ceiling mouse (an easter egg)
 
@@ -232,7 +232,8 @@ Two details for the code: the screen buffer updates always, also when the Screen
 
 Several computers can be in the shop at the same time (decided in #12):
 
-- **3 customers a day**, on a timer: the first comes 5 to 8 s after the player opens the shop, and each next one 20 to 40 s after the previous one leaves, so the player can work between them. A door chime (an electronic two-tone bing bong, #115) sounds when a customer comes in or leaves, so the player hears it while focused on a computer.
+- **Up to 4 errands a day**, from the story files, on a timer: the first comes 5 to 8 s after the player opens the shop, and each next one 20 to 40 s after the previous one leaves, so the player can work between them. A door chime (an electronic two-tone bing bong, #115) sounds when a customer comes in or leaves, so the player hears it while focused on a computer.
+- **What a visitor brings:** most leave their computer on the counter. One who brings none (`computer: none`, such as the manager's tutorial) walks out when the talk ends; an errand like that at the start of a day doesn't move the daypart. One who only shows theirs (`computer: shows`) puts it on the counter and waits there; a click on them plays the pick-up, and they leave with it.
 - **At most 4 computers on the counter.** A computer can stay overnight, so the counter can hold more computers than today's customers.
 - **A full counter pauses the day.** The next customer waits until the player has cleared a computer from the counter. The arrivals are scripted: this is a narrative-first game.
 - **The customers move the day forward; time doesn't move on its own.** The day starts in the morning with the shop closed; the second and third arrivals make it midday and afternoon, and closing the shop makes it evening. The sky outside follows. The player is never rushed by a clock.

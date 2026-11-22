@@ -22,4 +22,4 @@ Hardware:
 6. Remount chassi
 
 ## Story
-Really a hacker; the player's character calls him the activist. He knows what is wrong, asks for new RAM and says little. His files hint that he researches Cambion.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0104_activist_guy.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

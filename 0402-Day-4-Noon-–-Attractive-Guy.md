@@ -20,4 +20,4 @@ Sofware
 4. Choose 3D pipes
 
 ## Story
-A jock who doesn't care about computers, but his colleague at work has a cool screensaver, and he wants it too. The fix is the Pipes. No Cambion.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0402_attractive_guy.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

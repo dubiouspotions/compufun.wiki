@@ -20,4 +20,4 @@ Sofware
 6. Click OK
 
 ## Story
-A colleague's prank (DesktopPrank on [[Computer Problems]]). While the player works on the Hat guy's hardware, the Skater jumpscare happens: he pops up from behind the counter, as if he had hidden there, "Is my computer done?" When the player zooms out he stands as usual, a short talk, "OK, I'll wait", and he leaves.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0502_office_girl.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

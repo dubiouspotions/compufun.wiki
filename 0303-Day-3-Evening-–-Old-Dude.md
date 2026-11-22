@@ -24,4 +24,4 @@ Software:
 1. Unmute
 
 ## Story
-Fixing the sound closes the errand. Clippy is only noticed: WordPad shows his frame empty. From now on Clippy is gone from every computer; before, he was there. Corruption is not handled by CompuFunDB.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0303_retired_accountant.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

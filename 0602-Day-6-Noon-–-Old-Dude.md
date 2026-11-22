@@ -1,7 +1,7 @@
 The support errand on [[Storyline]], day 6, noon. Format: [[Computer Problems]].
 
 ## Story
-The Old dude is newly corrupted. His issue is still to be workshopped.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0602_retired_accountant.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).
 
 ## Shortname: (Internal reference)
 

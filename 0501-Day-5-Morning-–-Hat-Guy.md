@@ -21,4 +21,4 @@ Hardware
 4. Remount chassi
 
 ## Story
-He took one part out and put the others in the wrong places. "I'm fixing it, it'll be super good."
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0501_hat_guy.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

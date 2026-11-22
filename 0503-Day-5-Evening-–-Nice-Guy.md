@@ -21,4 +21,4 @@ Hardware
 5. Remount chassi
 
 ## Story
-A calm errand. The Skater picks up his defragged computer this evening, with a special dialogue: he is hooked and needs it back.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0503_nice_guy.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

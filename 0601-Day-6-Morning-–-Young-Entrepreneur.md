@@ -24,4 +24,4 @@ Hardware
 5. Remount chassi
 
 ## Story
-A Win95 [x] floats over him all of day 6, also when he picks up, and only that day. A click deletes him: he and his computer vanish (also from the counter) and are never mentioned again, except at the end. His voice glitches with Cambion.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0601_young_entrepreneur.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).

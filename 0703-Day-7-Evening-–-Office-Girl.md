@@ -1,8 +1,7 @@
 The support errand on [[Storyline]], day 7, evening. Format: [[Computer Problems]].
 
 ## Story
-If the Young entrepreneur was deleted on day 6: the Office girl comes without a computer, desperate.
-If not: the Young entrepreneur comes in her place, without a computer, as a special dialogue event. What happens is open. An idea, not decided: he stands in front of the player, and when they turn to fetch parts he is there too, and when they look right...
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0703_office_girl.errand`, `Godot/story/errands/0703_young_entrepreneur.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).
 
 ## Shortname: (Internal reference)
 

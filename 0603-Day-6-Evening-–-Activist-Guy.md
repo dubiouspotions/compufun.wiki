@@ -1,7 +1,7 @@
 The support errand on [[Storyline]], day 6, evening. Format: [[Computer Problems]].
 
 ## Story
-He has seen what happens and leaves town. He leaves his computer: "I would recommend you stay away from tech as well." Digging deep in it finds his research. With a lot of time: he has downgraded his OS. His narrative ends here.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0603_activist_guy.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).
 
 ## Shortname: (Internal reference)
 

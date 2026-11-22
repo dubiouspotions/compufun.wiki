@@ -19,4 +19,4 @@ Software:
 2. Add ".exe" back to every program
 
 ## Story
-He thinks he is an expert, won't listen, and breaks his own computer: he removed ".exe" from every program in the Windows folder, where Win95 keeps them, so nothing starts. He is grumpy at pickup. A choice there: "Someone removed all the .exe." "Well, I did that." The player can tell him what they think of that.
+The visit itself (who comes, the brief, and what is said) is in the story file `Godot/story/errands/0302_hat_guy.errand`. Writers edit it in the Story Lab (Dev menu, F4, in the running game).
