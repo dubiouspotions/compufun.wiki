@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 53f9276c. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 8bed3a34. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-24 things are still missing in the week; each visit lists its own.
+25 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -651,9 +651,12 @@ Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same 
 - has no drop-off conversation.
 
 ### 0602 Hat guy (leaves the computer)
-**What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!" No problem file: NO PARTS (no issues, all parts missing, works anyway; the repair is to open the computer and close it again) is corruption, which CompuFunDB doesn't handle.
+**What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!"
 
-**Problem:** none
+**Problem:** No Parts (not built yet). Post-it: "Take a closer look at the super computer"
+
+**Still missing:**
+- names the problem res://problems/no_parts.tres, which has no repair mechanics: no broken_part, software_check, blocker, missing_part, misplaced or stand_ins.
 
 <details><summary>Drop-off: 5 lines</summary>
 
