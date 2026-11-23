@@ -59,3 +59,9 @@ happy, neutral, problem
 happy, neutral, problem
 
 [[images/portraits/nice-guy.png|alt=Nice guy, every pose, hem on the bottom and the head halfway over the top]]
+
+## Top hat man
+
+angry, happy, neutral, thinking
+
+[[images/portraits/top-hat-man.png|alt=Top hat man, every pose, hem on the bottom and the head halfway over the top]]
