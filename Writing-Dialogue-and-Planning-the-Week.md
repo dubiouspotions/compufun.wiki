@@ -55,7 +55,7 @@ The customer's lines are white boxes, the player's choices teal boxes, as in Fig
 
 ## Problems
 
-**Problems** at the top lists every computer problem. "Not built yet" means a developer still has to make the repair work in the game. Open one to edit its **post-it** (what the customer says is wrong), its **symptoms** (every complaint this cause can bring, worded as other problems word it, which the player searches CompuFunDB for), its **cause** (what CompuFunDB calls it, such as "Clogged CPU fan", on its list of causes and on the fix it prints), its **checks** (what a working computer does, such as "Boots from C:", and how each fails in the game; the player ticks those that pass, which rules out the causes that need them to fail), the **hardware** and **software steps**, and **notes**. **+ Problem** starts a new one; a developer builds it from what you write.
+**Problems** at the top lists every computer problem. "Not built yet" means a developer still has to make the repair work in the game. Open one to edit its **post-it** (what the customer says is wrong), its **symptoms** (every complaint this cause can bring, worded as other problems word it, which the player searches CompuFunDB for), its **cause** (what CompuFunDB calls it, such as "Clogged CPU fan", on its list of causes and on the fix it prints), its **checks** (what the player can check, each yes or no: true or false when this is the cause; the player ticks what is true), the **hardware** and **software steps**, and **notes**. **+ Problem** starts a new one; a developer builds it from what you write.
 
 In an errand, pick its problem from the list, and **Edit problem** opens it here.
 
