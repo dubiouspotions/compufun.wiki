@@ -68,7 +68,7 @@ Every idea above is a corruption sign in the game: one scene, `Godot/corruption/
 | [x] over a regular customer | `customer_x` | 1 | A customer with `Customer.regular` gets a Win95 [x]; a click sends them and their computer away for good. No customer is regular yet. |
 | A poster falls with the Solitaire win | `poster_falls` | 2 | The poster falls and bounces with a trail of copies, then leans on the floor (2). It waits until the player sees it. |
 | The logos and a poster leave the walls with the Solitaire win | `posters_bounce` | 2 | When the player closes the shop on day 5, the logo on the left wall, the poster on the right wall and last the logo over the door, 2.5 s apart, each shake on the wall, turn to face the counter and bounce across the shop between the counter and the door, leaving a trail of copies lit like the room. The night waits for them. Then they stay on the floor (2); the next day they hang on the walls again. |
-| Computer mouse becomes the mouse icon | `mouse_icon` | 1 | The mouse on the bench becomes the Win95 Mouse icon, standing like a cut-out. |
+| Computer mouse becomes the mouse icon | `mouse_icon` | 1 | The mouse on the bench becomes the Win95 Mouse icon, standing like a cut-out. LOOKS BAD - DON'T USE |
 | Shop windows become Windows-logo windows | `shop_windows` | 1 | Four coloured panes, with the alley still visible behind them. |
 | Logo reads "CambIon" | `logo_cambion` | 1 | Both logo signs read CambIon in the logo's style; with `logo_blue` on too, in blue. |
 | The cursor becomes a Windows cursor | `win_cursor` | 1 | The arrow and the hotspot hand over the shop become the Win95 arrow and a Windows hand. |
