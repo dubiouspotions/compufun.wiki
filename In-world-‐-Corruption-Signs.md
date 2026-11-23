@@ -56,7 +56,7 @@ Every idea above is a corruption sign in the game: one scene, `Godot/corruption/
 | Book becomes the Win95 manual | `win95_manual` | 1 | The PC manual on the work desk gets a Windows 95 manual cover. Easy to miss. |
 | Clippy disappears | `no_clippy` | 1 | Every computer's WordPad shows the assistant's frame empty. |
 | Things make Windows noises | `windows_noises` | 1 | A hotspot click, a part taken or put, and the cable sometimes also play ding, chord or tada. Very seldomly and randomly. |
-| 666 in the calculator | `calc_666` | 1 | In a computer that runs Cambion (`Computer.cambion`, for now only the skater bro's), every result is 666. |
+| 666 in the calculator | `calc_666` | 1 | In one of the computers that runs Cambion (`Computer.cambion`, for now only the skater bro's), every result is 666. |
 | The bell plays a Windows sound once | `bell_sound` | 2 | The next ring plays the Win95 tada; then the sign is done (2) and the bell is a bell again. |
 | Trash can blinks into the Recycle Bin | `win_trash` | 1 | Now and then the trash can blinks into the Recycle Bin for a moment and back into the trash; it still works; only exactly when player are turning away from right view timed so it's visible while turning. |
 | Logo turns Windows blue | `logo_blue` | 1 | Both CompuFun logo signs turn from red to Windows blue. |
