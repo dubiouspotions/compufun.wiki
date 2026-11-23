@@ -92,7 +92,7 @@ A script can make the first version of a room, for example a greybox. Three rule
 
 We photograph ourselves. Each person gives two pictures:
 
-1. **The portrait**: the cut-out picture of the customer in the dialogue overlay, visual-novel style, one per **mood**. The main characters have `neutral`, `happy`, `thinking`, `angry`, `problem` and `irritated01` to `irritated03`; the office girl also `despair`; the middle manager `neutral`, `explanation`, `trust`, `angry` and `bye`; the other customers `neutral`, `problem` and `happy`. Each line of dialogue picks a mood of its person, which picks the portrait and the voice mood. `Person.MOODS` lists every mood name.
+1. **The portrait**: the cut-out picture of the customer in the dialogue overlay, visual-novel style, one per **mood**. The main characters have `neutral`, `happy`, `thinking`, `angry`, `problem` and `irritated01` to `irritated03`; the office girl also `despair`; the middle manager `neutral`, `explanation`, `trust`, `angry` and `bye`; the other customers `neutral`, `problem` and `happy`. Each line of dialogue picks a mood of its person, which picks the portrait and the voice mood. A line can speak in another voice mood than its portrait's (`[voice <mood>]`; in the Story Lab, its "Voice:" menu), because a portrait can suit several moods. `Person.MOODS` lists every mood name.
 2. **The face texture**: a square picture on the face of the 3D customer who walks from the door to the counter.
 
 ```mermaid
