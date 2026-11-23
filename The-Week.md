@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 0668245a. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit fd6f6c00. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-25 things are still missing in the week; each visit lists its own.
+24 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -510,7 +510,7 @@ Closing: the posters jump off the walls like the Solitaire win, then it gets dar
 ### 0501 Hat guy (leaves the computer)
 **What this visit is for:** He took one part out and put the others in the wrong places. "I'm fixing it, it'll be super good."
 
-**Problem:** Hardware Puzzle (not built yet). Post-it: "Computer doesn't start"
+**Problem:** Hardware Puzzle. Post-it: "Computer doesn't start"
 
 <details><summary>Drop-off: 5 lines</summary>
 
@@ -653,10 +653,7 @@ Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same 
 ### 0602 Hat guy (leaves the computer)
 **What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!"
 
-**Problem:** No Parts (not built yet). Post-it: "Take a closer look at the super computer"
-
-**Still missing:**
-- names the problem res://problems/no_parts.tres, which has no repair mechanics: no broken_part, software_check, blocker, missing_part, misplaced or stand_ins.
+**Problem:** No Parts. Post-it: "Take a closer look at the super computer"
 
 <details><summary>Drop-off: 5 lines</summary>
 
@@ -718,7 +715,7 @@ After the evening, space and time bluescreen.
 ### 0701 Skater bro (leaves the computer)
 **What this visit is for:** Noticeably corrupted. His voice is strange, and he walks in very slowly with the computer. As he sets it down, a little blood seeps out under it. "I upgraded the computer, I just want to check the function." Inside, his organs have replaced the parts: kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU); CompuFunDB doesn't list that symptom. It works: plain Cambion, nothing odd in Windows. He leaves it. Throwing the organs away and putting in new parts works too, but when the player calls, nobody answers. Blood stays on the counter for the rest of the game.
 
-**Problem:** Organ Failure (not built yet). Post-it: "None"
+**Problem:** Organ Failure. Post-it: "None"
 
 **Still missing:**
 - has no drop-off conversation.
