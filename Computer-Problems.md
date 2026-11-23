@@ -12,6 +12,7 @@ Every computer problem is a problem file, `Godot/story/problems/<id>.problem`: t
 - `Godot/story/problems/hardware_puzzle.problem`
 - `Godot/story/problems/inverted_colors.problem`
 - `Godot/story/problems/no_sound.problem`
+- `Godot/story/problems/no_parts.problem`
 - `Godot/story/problems/noimages.problem`
 - `Godot/story/problems/organ_failure.problem`
 - `Godot/story/problems/screensaver.problem`

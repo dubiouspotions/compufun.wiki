@@ -35,7 +35,7 @@ What the player can use now has a thin pulsing outline that follows its shape (a
 
 ## When the hardware is fixed
 
-The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, nothing is in the way or misplaced, and the side panel is on with its two screws in. Then the player tests it: connect the monitor cable and boot it to the Windows desktop. Once the desktop stays up, the post-it shows its check (#91). Until then, a fixed computer's post-it shows a dark orange exclamation mark and "Needs testing" in orange (Mascolls, #197, #198).
+The problem names the broken part (Dust Overheat: the fan). The hardware is fixed when every place holds a part, none of them is broken, nothing is in the way or misplaced, and the side panel is on with its two screws in. The exception is an empty case (NO PARTS, the hat guy on day 6, #238): it runs with no parts at all, and opening it and closing it again, with the panel back on and its screws in, fixes it while it stays empty. Then the player tests it: connect the monitor cable and boot it to the Windows desktop. Once the desktop stays up, the post-it shows its check (#91). Until then, a fixed computer's post-it shows a dark orange exclamation mark and "Needs testing" in orange (Mascolls, #197, #198).
 
 A computer switches on once its motherboard is in, and a missing part shows as it would on a real PC (Nevyn, 2026-11-23):
 
