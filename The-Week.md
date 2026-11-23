@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 9ec6fa5d. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit f745d393. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-25 things are still missing in the week; each visit lists its own.
+26 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -162,14 +162,13 @@ _clear, warp 0.0_
 	(happy) Saving the old park from the parking lot people. Sign our petition sometime!
 
 - So, what's your problem?
-	(problem) My computer counts up its memory, and then it just stops. It never gets to Windows.
-	- Did anything change lately?
-	- That's unfortunate. Can you remember doing anything special before it started to act up?
-	(neutral) My nephew put more memory in it last month.
-	(angry) It was meant to be faster!
-	- OK, leave it with me. Have a Funtastic day!
-		(neutral) I need it for the newsletter, so please be quick.
-		- I'll do my best. Have a Funtastic day!
+	(problem) My computer counts up its memory, and then it just stops.
+	(thinking) I think it's something with the RAM.
+	(neutral) I would do it myself but...
+	- I get it, there's so much to do out there.
+	- I'll take care of it for you.
+	(neutral) I need it for the newsletter, so please be quick.
+	- I'll do my best. Have a Funtastic day!
 ```
 
 </details>
@@ -365,17 +364,20 @@ Closing: the CompuFun logo turns Windows blue. The lit ceiling lights black out 
 <details><summary>Drop-off: 6 lines</summary>
 
 ```
-(neutral) Howdy.
-+ Nice hat.
+(neutral) Howdy!
+- Nice hat.
 	(happy) Why, thank you. It was my granddad's. Never leave home without it.
-+ So, what's your problem?
-	(neutral) I click on my pictures, and nothing opens. Not a single one.
-	+ Did you change anything?
-		(thinking) Well... I did tidy up a bit. Shortened some of those long program names.
-	+ Do you get an error?
-		(irritated01) Some box pops up saying it can't find something. I just click it away.
-	- OK, leave it with me. [end]
-		(happy) Much obliged.
+	- So, how can I help you?
+- Welcome to CompuFun, how can I help you?
+(problem) I try to open my programs, and nothing opens. Not a single one.
+- Did you change anything?
+	(thinking) Well... I did tidy up a bit. Shortened some of those long program names.
+	- ...you did WHAT? Nevermind, I'll take care of it.
+- Do you get an error?
+	(irritated01) Some box pops up saying it can't find something. I just click it away.
+	- Well that's a clue. You know what, just leave it to me.
+(happy) Much obliged.
+- See you soon.
 ```
 
 </details>
@@ -510,8 +512,38 @@ Closing: the posters jump off the walls like the Solitaire win, then it gets dar
 
 **Problem:** Hardware Puzzle (not built yet). Post-it: "Computer doesn't start"
 
-**Still missing:**
-- has no drop-off conversation.
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Howdy, partner!
+- Hat guy! I mean, hello, sir!
+- Welcome back! Partner...
+(happy) You will not believe your eyes, fellow hacker, but I'm fixing my computer. It'll be super good!
+- Really now...
+- So what brings you here then?
+(problem) Well... Currently it doesn't start. But it makes no sense whatsoever.
+- Did you change anything?
+- How so?
+(irritated01) I only took out some unnecessary parts and rearranged the rest to my new optimized super flow!
+- ...you did WHAT? Nevermind, I'll take care of it.
+- ...
+(happy) Nice to collab!
+- Yeah. That's the word.
+```
+
+</details>
+
+<details><summary>Pick-up: 2 lines</summary>
+
+```
+(neutral) Howdy Hacker! How's our project coming along?
+- "Our project"...?
+- I found the issue and fixed it. Remember that certain hardware parts need to be in their correct place for them to work at all.
+(happy) You're a star!
+- Just [sigh] doing my job.
+```
+
+</details>
 
 ### 0502 Office girl (leaves the computer)
 **What this visit is for:** A colleague's prank (desktop_prank). Special event, the Skater jumpscare: while the player works on the Hat guy's hardware, the Skater pops up from behind the counter, as if he had hidden there: "Is my computer done?" When the player zooms out, he stands as usual; a short talk, "OK, I'll wait", and he leaves.
@@ -564,26 +596,41 @@ Closing: the posters jump off the walls like the Solitaire win, then it gets dar
 
 **Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
 
-<details><summary>Drop-off: 5 lines</summary>
+**Still missing:**
+- (0503/drop-off/1): "My computer starts, and then the whole s" is in the mood thinking, which res://people/nice_guy/person.tres has no portrait for.
+- (0503/pick-up/1): "So, did you get to the bottom of that bl" is in the mood thinking, which res://people/nice_guy/person.tres has no portrait for.
+
+<details><summary>Drop-off: 6 lines</summary>
 
 ```
-(happy) Hi there! No rush at all, I know you're busy.
-+ Wet out there?
-	(happy) Pouring. But the plants are happy, so I'm happy.
-+ So, what's your problem?
-	(problem) My computer starts, and then the whole screen goes blue with white text. Then it restarts.
-	+ Any strange noises?
-		(neutral) Now that you say it, it clicks. Like a little woodpecker inside.
-	- OK, leave it with me. [end]
-		(happy) Thank you so much. Take your time.
+(neutral) Hi there! No rush at all, I know you're busy.
+- Welcome to CompuFun! Wet out there?
+- You seem a bit... moist?
+(happy) It's pouring. But the plants are happy, so I'm happy.
+- So, how can I help you?
+- Anyway, what seems to be the problem?
+(thinking) My computer starts, and then the whole screen goes blue with white text.
+- Ah, the Blue screen of death...
+	(neutral) Wh-what did you say?
+	- Um... nothing! Nothing... I'll take a look at it as soon as possible!
+- Ouch, that's not very good.
+	(problem) That's what I thought too!
+	- Good news is that I'll probably be able to fix it.
+- A very nice clue. I'm sure I can fix it in a jiffy.
+(happy) I'm so relieved! See you soon!
+- Take care out there!
 ```
 
 </details>
 
-<details><summary>Pick-up: 1 lines</summary>
+<details><summary>Pick-up: 2 lines</summary>
 
 ```
-(happy) No more blue! You're a star.
+(thinking) So, did you get to the bottom of that blue screen?
+- Yep! All fixed now!
+- No more blue!
+(happy) You're a star!
+- Just doing my job. Have a Funtastic day!
 ```
 
 </details>
