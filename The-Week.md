@@ -1,0 +1,667 @@
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit b3aa3ff7. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+
+11 things are still missing in the week; each visit lists its own.
+
+## Day 1: Friday, May 31, 1996
+_clear, warp 0.0_
+
+**Remembers:** as the day starts: skater bro runs cambion
+
+### 0101 Middle manager (no computer)
+**What this visit is for:** Tutorial conversation.
+
+**Problem:** none
+
+### 0102 Skater bro (leaves the computer)
+**What this visit is for:** His computer runs Cambion: the calculator answers 666 to every sum (the Calc666 bug, secret). Nothing points the player there; they find it by chance.
+
+**Problem:** Dust Overheat. Post-it: "Windows starts and turns off"
+
+<details><summary>Drop-off: 10 lines</summary>
+
+```
+(neutral) Yo! What's up! Is this the computer repair shop?
+- Welcome to Compufun! You're in the right place! How can I help you?
+	(happy) Sweet! Maybe you can help a buddy out!
+	(neutral) My computer isn't working!
+- What gave it away?
+	(angry) Whatever dude.. You don't have to be a douche about it, I have some real issues here: My computer is all fugged...
+
+- What seems to be the issue?
+	(problem) Dude! Check it: When I try to start it, everything first seems to work primo.. But as soon as it opens Windows it just turns off and then turns on again!
+	(angry) Now I can't access any of my dope MIDI songs!
+
++ Can you think of anything else that might help me diagnose the issue?
+	(thinking) I guess it was a little hot when I unplugged it to bring it over.. I figured it was my cat Loka.
+	(happy) She tends to sleep on the box while I'm on the computer.
+- I'll take a look. Just leave it here and I'll call you when it's ready for pickup!
+	(happy) Dope! I appreciate it! Catch you on the flipside!
+	- Have a FUNtastic day!
+	- ...later.
+	(neutral) Later, skater! [leaving]
+```
+
+</details>
+
+<details><summary>Pick-up: 3 lines</summary>
+
+```
+(neutral) Yo yo yo! You rang! Did you fix it?
+- Hello, sir! Yes! It was overheating because of a dusty fan. I cleaned and replaced it!
+- Yup - Here you go!
+(happy) DOPE! Muchos gracias dude!
+- You're welcome! Have a funtastic day!
+- No biggie. Stay safe!
+(neutral) Peace out! [leaving]
+```
+
+</details>
+
+### 0103 Old dude (leaves the computer)
+**What this visit is for:** The only customer who brings the same problem more than once. He is overjoyed when the sound comes back.
+
+**Problem:** No Sound. Post-it: "Can't hear sounds"
+
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Good day.
+- Welcome to CompuFun! Lovely weather today.
+	(neutral) Is it? I hadn't noticed. I've been inside with the tax returns all week.
+	- So, what's your problem?
+- So, what's your problem?
+(problem) My computer has gone quiet. Not a sound, not even the little tune when it starts.
+- Has anyone looked at it?
+	(neutral) My nephew says it is something in the settings, but I don't dare touch them.
+	- OK, leave it with me.
+		(neutral) I need it for the tax returns, so fingers crossed it's an easy fix.
+		- I'll call you as soon as I've fixed it. Have a Funtastic day!
+```
+
+</details>
+
+<details><summary>Pick-up: 3 lines</summary>
+
+```
+(happy) Good day. Did you find out what was wrong?
+- Yep, and I fixed it too!
+- The sound was turned off...
+(happy) It plays its little tune again? Wonderful.
+- ...
+- Yeah, isn't it?
+(neutral) Thanks a lot.
+- Good luck with those tax returns!
+```
+
+</details>
+
+### 0104 Activist guy (leaves the computer)
+**What this visit is for:** Really a hacker; the player's character calls him the activist. He knows what is wrong, asks for new RAM and says little. His computer holds hints that he researches Cambion.
+
+**Problem:** Bad Ram. Post-it: "Stops before Windows starts"
+
+<details><summary>Drop-off: 7 lines</summary>
+
+```
+(neutral) Hello! Have you got a minute?
+- Busy day?
+	(neutral) Always. The newsletter doesn't write itself.
+- Nice button. What's it for?
+	(happy) Saving the old park from the parking lot people. Sign our petition sometime!
+
+- So, what's your problem?
+	(problem) My computer counts up its memory, and then it just stops. It never gets to Windows.
+	- Did anything change lately?
+	- That's unfortunate. Can you remember doing anything special before it started to act up?
+	(neutral) My nephew put more memory in it last month.
+	(angry) It was meant to be faster!
+	- OK, leave it with me. Have a Funtastic day!
+		(neutral) I need it for the newsletter, so please be quick.
+		- I'll do my best. Have a Funtastic day!
+```
+
+</details>
+
+<details><summary>Pick-up: 4 lines</summary>
+
+```
+(neutral) It starts again? Wonderful.
+- Happy I could help.
+	(neutral) Was it the new memory?
+	- Yeah.
+- That upgrade...
+(irritated02) Yeah, I figured. I'll have a word with my nephew.
+- Maybe come back here next time you need an upgrade and I'll throw in a discount for you.
+	(happy) Thanks dude. I'll keep that in mind.
+	- Take care now.
+```
+
+</details>
+
+## Day 2: Saturday, June 1, 1996
+_rain, warp 0.15_
+
+RAINY DAY
+Early corruption signs start: small and flashy, never obvious.
+
+**Remembers:** as the day starts: young entrepreneur runs cambion
+
+### 0201 Nice lady (leaves the computer)
+**What this visit is for:** Her child's hamster crept into the computer and lies on the fan. The symptoms are the Skater's (Dust Overheat) on purpose: the player finds the difference by opening it. The fan is fine; swapping it changes nothing.
+
+**Problem:** Hamster. Post-it: "Computer smells weird and won't start"
+
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Hello, sir.
+- Welcome to Compufun! How can I help you?
+	(problem) I'm not sure you can help me, but I have an odd problem with my computer. As you can probably tell, it has started to smell terribly.
+- Woha! What is that smell?
+	(problem) I was hoping you could tell me!
+
+- I'll [cough] take a [cough] look.
+	(happy) Lovely! I'll check back later, I have some family issues to take care of for now.
+	- [Cough] I'll call you when it's ready for pickup!
+		(neutral) Thank you, sir. Goodbye!
+		- Have a Funtastic day!
+```
+
+</details>
+
+<details><summary>Pick-up: 8 lines</summary>
+
+```
+(neutral) Hello, sir! That was quick!
+- I have indeed found the issue and fixed it.
+	(happy) That's just lovely!
+	- Just one little detail... There seems to have been a dead hamster in your chassi.
+	- Well... About that smell...
+		(problem) Don't tell me something crawled up and died inside my computer because that's what it smelled like!
+		- ...
+- I have both good and bad news for you.
+	(problem) Oh, no. That doesn't sound good. I'm still struggling with our family issues and now this.
+	- I'm sorry to hear that...
+	- I'll start with the good news then.
+	- I'll start with the bad news then.
+	(problem) Oh, god. Just tell me already.
+	- Well... About that smell...
+		(problem) Don't tell me something crawled up and died inside my computer because that's what it smelled like!
+		- ...
+(problem) Oh, no! Poor Mr Nibbles! So THAT'S where he went.
+(neutral) Well, I guess I have two problems less to worry about. Thank you for your help. Goodbye sir.
+- Have a Funtastic day!
+```
+
+</details>
+
+### 0202 Young entrepreneur (leaves the computer)
+**What this visit is for:** The boot floppy is how Cambion got onto his computer. It carries only a Windows 95 logo: naming Cambion is too early here, and nothing points at it.
+
+**Problem:** Bootfloppy. Post-it: "Computer doesn't start - just a bunch of text"
+
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Hello. Do you do business computers?
++ What's your business?
+	(happy) Import and export. Mostly import. Okay, mostly ideas, so far.
++ So, what's your problem?
+	(problem) My computer won't start. It just shows a bunch of text, something about a disk.
+	+ Did you put a floppy in?
+		(thinking) Just some software a guy gave me. Business stuff. Very cutting edge.
+	- OK, leave it with me. [end]
+		(neutral) Great. Time is money, you know.
+```
+
+</details>
+
+### 0203 Old dude (leaves the computer)
+**What this visit is for:** Exactly the same issue as his first visit: the only duplicate problem of the week.
+
+**Problem:** No Sound. Post-it: "Can't hear sounds"
+
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Hello again.
+- Back so soon?
+	(problem) Believe me, I'd rather not be.
+	- So, what's your problem?
+- Oh, it's you again! Anything happened?
+(problem) It's silent again! Since last night. I didn't touch a thing, I promise.
+- Really? Nothing? Not even the volume?
+	(neutral) Well... maybe I clicked the little speaker. Once. Or twice.
+	- OK, leave it with me.
+		(neutral) Please hurry. The tax office won't wait.
+		- I'll call you.
+```
+
+</details>
+
+<details><summary>Pick-up: 2 lines</summary>
+
+```
+(happy) Thanks for getting back to me so quickly!
+- Well.. It wasn't really a complicated issue...
+- I didn't want to make the tax office wait
+- We are known for our swiftness here at CompuFun .
+(happy) So it plays its little tune again? Wonderful.
+- Pling plong! Good luck with those tax returns and stay off the speaker button!
+```
+
+</details>
+
+## Day 3: Sunday, June 2, 1996
+_clear, warp 0.3_
+
+Mid corruption signs start.
+Closing: the CompuFun logo turns Windows blue. The lit ceiling lights black out for a moment and stutter back on, and the logo changes while they are dark. If that doesn't hide it well enough, find a better cover.
+
+**Remembers:** at closing, for the rest of the week: sign logo blue
+
+### 0301 Office girl (leaves the computer)
+**What this visit is for:** The Young entrepreneur pranked her: High Contrast Black. Their emails go back and forth about it; nothing leads the player there.
+
+**Problem:** Inverted Colors. Post-it: "Computer's colours have changed"
+
+<details><summary>Drop-off: 8 lines</summary>
+
+```
+(neutral) Hey mr IT-guy! Nick from work recommended this place. I have NO IDEA what happened but I need URGENT help!
+- Welcome to Compufun! I'll do my best to help. Tell me more.
+	(problem) The colors are all messed up! Open it and see for yourself!
+- ... that's pretty evident.
+	(angry) Hey! I don't need your sarcasm! I swear! I just opened my computer and it was like this!!
+
+- What do you mean?
+	(irritated02) It's my work computer! All the colours have changed! Everything is all black and tacky looking. I can't work like this!
+	- This machine is from your workplace? Are you the only one using this computer?
+		(neutral) It's only me! I worry about people accessing my files, so Nick helped me set up the computer all safe-like!
+		- I think I know what might be up... Just leave it with me.
+	- I feel you girl!
+	- I'll take a look. I'm sure this is nothing critical.
+	(happy) I'm so relieved.
+	(problem) Nick said he thought it was something about my OS version maybe?
+	(happy) Of course: he isn't a computer WIZ like you, so what does he know! At least coming here was good advice!
+	- You're in safe hands miss. I'll call you when you can come and pick it up! Have a Funtastic day!
+```
+
+</details>
+
+<details><summary>Pick-up: 4 lines</summary>
+
+```
+(neutral) Hey mr IT-guy! You already figured out why my computer suddenly became so awful looking?
+- It was an easy fix. All is back to normal. Nothing to worry about.
+	(happy) I'm so happy! Thanks mr IT-guy! You're the best!
+	- Thanks... I guess... Have a Funtastic day!
+- Looks like someone set you up for a little prank. Did you perhaps leave your computer unlocked and unattended?
+	(thinking) Hmm. Not that I can think of. I mean, it was just me and Nick in the office this week.
+	- ...
+		(happy) Well then! I'll be on my way! Buh-bye mr IT-guy!
+		- Have a... Funtastic day...
+```
+
+</details>
+
+### 0302 Hat guy (leaves the computer)
+**What this visit is for:** He thinks he is an expert, won't listen, and breaks his own computer: he removed ".exe" from every program in the Windows folder, where Win95 keeps them, so nothing starts. He is grumpy at pickup. A choice there: "Someone removed all the .exe." "Well, I did that." The player can tell him what they think of that.
+
+**Problem:** Noimages. Post-it: "Can't open images"
+
+<details><summary>Drop-off: 6 lines</summary>
+
+```
+(neutral) Howdy.
++ Nice hat.
+	(happy) Why, thank you. It was my granddad's. Never leave home without it.
++ So, what's your problem?
+	(neutral) I click on my pictures, and nothing opens. Not a single one.
+	+ Did you change anything?
+		(thinking) Well... I did tidy up a bit. Shortened some of those long program names.
+	+ Do you get an error?
+		(irritated01) Some box pops up saying it can't find something. I just click it away.
+	- OK, leave it with me. [end]
+		(happy) Much obliged.
+```
+
+</details>
+
+### 0303 Old dude (leaves the computer)
+**What this visit is for:** Fixing the sound closes the errand. He also misses Clippy (NoClippy, a corruption that has no problem file, because CompuFunDB doesn't handle corruption): when he opens an office program, WordPad shows Clippy's frame empty. Clippy is only noticed; there is no solution, and the player can call him once the computer is tested and report no success. From now on Clippy is gone from every computer; before, he was there.
+
+**Problem:** No Sound. Post-it: "Can't hear sounds"
+
+<details><summary>Drop-off: 8 lines</summary>
+
+```
+set sign_no_clippy
+(neutral) It's me. Again.
+(problem) I'm so sorry.
+- The sound is gone?
+- Don't be sorry. I'm here for you!
+(problem) The sound is gone again. And now the little paperclip in my letters is gone too.
+(neutral) He always helped me with the tax letters.
+- Did you touch the volume?
+	(neutral) No!
+	(problem) Well. I might have clicked the little speaker.
+	- And what about the paperclip?
+- The paperclip?
+(problem) Yes, he sat in the corner and helped. Now there's only an empty note.
+- You mean Clippy? That's weird... I'll take a look.
+	(neutral) Thank you. I kind of miss him...
+	- ... I'll call you with my findings.
+```
+
+</details>
+
+<details><summary>Pick-up: 4 lines</summary>
+
+```
+(happy) Wow you are fast!
+- Well... Clicking a checkbox once...
+- I sure am!
+(happy) It plays its little tune again!
+(problem) And the paperclip?
+- Honestly - that's super weird. I couldn't bring him back. It shouldn't affect anything though.
+	(neutral) Oh. Well. He had a good run, the little fellow.
+	- Yeah, I've never seen that happen before...
+```
+
+</details>
+
+## Day 4: Monday, June 3, 1996
+_clear, warp 0.45_
+
+### 0401 Young entrepreneur (leaves the computer)
+**What this visit is for:** As he sets the computer down, its CD tray goes out and in. He says the mouse moves by itself when he dials up with the modem; the player can't test that, he only tells it. Asked more, he admits an email with a "business opportunity" that he answered. The game doesn't push the emails, but this is the first hint to read them.
+
+**Problem:** Email Virus. Post-it: "CD-tray keeps on opening and closing"
+
+**Still missing:**
+- has no drop-off conversation.
+
+### 0402 Handsome dude (leaves the computer)
+**What this visit is for:** A jock who doesn't care about computers, but his colleague at work has a cool screensaver, and he wants it too. The fix is the Pipes. No Cambion.
+
+**Problem:** Screensaver. Post-it: "Wants a good-looking screensaver"
+
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Well hello there! I was hoping you could help me with kind of an urgent matter.
+- Welcome to Compufun! I'll do my best to help. Tell me more.
+- Urgent, huh? Haven't heard that in awhile.
+(problem) You see, an attractive guy like me needs a matching screensaver.
+- You want me to... change your screensaver..?
+	(happy) Exactly! To something suiting my formidable person. I heard there's one with pipes or cables or whatever?
+	- Sure! I know just the perfect one.
+	- It's one of my most expensive services and I'm actually fully booked but for an extra fee I'll make an exception for you and let you skip the line.
+	- What the actual...
+	(happy) Excellent!
+	(neutral) I'll be back to pick it up soon!
+	- Have a Funtastic day!
+```
+
+</details>
+
+<details><summary>Pick-up: 4 lines</summary>
+
+```
+(neutral) Thanks for taking care of my problem so swiftly! I'm very excited to see my new screensaver!
+- It was a tedious process but after thorough analysis I have managed to find the perfect fit.
+- I truly hope it will meet your expectations.
+- It was a tight game between the aquarium, the 3D pipes, the maze and the other "attractive" options...
+(happy) Let me see it this instant!
+- Behold! The most attractive screensaver there is!
+- Here we go...
+(happy) WOW! It's even better than I could've imagined! So cool! So futuristic! Formidable! And most important of all: Attractive! Just like me!
+(neutral) I will definitely recommend your services to the other gentlemen at the club.
+- Uhm.. Thank you? Have a great day!
+```
+
+</details>
+
+### 0403 Skater bro (leaves the computer)
+**What this visit is for:** His computer runs Cambion. He leaves it for a defrag, which finishes on the evening of day 5.
+
+**Problem:** Defrag. Post-it: "Mouse glitches"
+
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(happy) Yo, me again.
++ How's the board?
+	(happy) Rad. Learned a new trick yesterday.
++ So, what's your problem?
+	(problem) The mouse is all jumpy now, it sticks and then skips across the screen.
+	+ Is the whole computer slow?
+		(thinking) Kinda, yeah. Everything takes forever to open.
+	- OK, leave it with me. [end]
+		(happy) Cool. Call me, dude.
+```
+
+</details>
+
+## Day 5: Tuesday, June 4, 1996
+_rain, warp 0.6_
+
+RAINY DAY
+Late corruption signs start at noon.
+Closing: the posters jump off the walls like the Solitaire win, then it gets dark. The next morning all is normal again.
+
+**Remembers:** at closing, until the next morning: posters bounce
+
+### 0501 Hat guy (leaves the computer)
+**What this visit is for:** He took one part out and put the others in the wrong places. "I'm fixing it, it'll be super good."
+
+**Problem:** Hardware Puzzle (not built yet). Post-it: "Computer doesn't start"
+
+**Still missing:**
+- has no drop-off conversation.
+
+### 0502 Office girl (leaves the computer)
+**What this visit is for:** A colleague's prank (desktop_prank). Special event, the Skater jumpscare: while the player works on the Hat guy's hardware, the Skater pops up from behind the counter, as if he had hidden there: "Is my computer done?" When the player zooms out, he stands as usual; a short talk, "OK, I'll wait", and he leaves.
+
+**Problem:** Desktop Prank. Post-it: "Icons don't open"
+
+<details><summary>Drop-off: 6 lines</summary>
+
+```
+(angry) Mr IT-guy! I have NO IDEA what happened but my computer is acting up AGAIN!
+- Welcome back and tell me more!
+	(problem) My programs won't open! See for yourself!
+- No idea you say...
+	(problem) I swear! I just opened my computer and it was like this!!
+
+- What do you mean?
+	(angry) I can't click on any of the icons on my desktop! It's like they are all frozen in place.
+	(irritated01) I absolutely cannot work like this!
+	- That sounds odd!
+	- I feel you girl!
+	- I'll take a look. It's probably nothing major, like last time.
+	(neutral) Well, Nick says the trusts you and you fixed my issues earlier this week so I hope you'll figure this one out as well mr IT-guy.
+	- I will do my absolute best. Have a Funtastic day!
+```
+
+</details>
+
+<details><summary>Pick-up: 8 lines</summary>
+
+```
+(neutral) This is starting to feel like my second home. Did you figure it out mr IT-guy?
+- It was an easy fix. All is back to normal. Nothing to worry about.
+	(happy) You're truly the best!
+	- Thanks. See you around. Oh, and hey - Don't leave your computer unattended!
+- You didn't by any chance leave your computer unattended again..?
+	(neutral) What do you mean "again"!?
+	- ...I think someone is playing pranks you!
+		(thinking) Playing pranks...?
+		(irritated03) Oh.. my..god!
+		(irritated02) It's NICK isn't it!?
+		(thinking) I THOUGHT he has been acting weird around me. I thought he didn't like hanging out with me anymore!
+		(happy) But It's OBVIOUSLY just because he's sneaking about orchestrating these HILARIOUS Hijinks to brighten my day! Thank you for fixing my computer! I'm off to the office to prank him RIGHT BACK!
+		- Have a... Funtastic day...
+```
+
+</details>
+
+### 0503 Nice guy (leaves the computer)
+**What this visit is for:** A calm errand. The Skater picks up his defragged computer this evening, with a special dialogue: he is hooked and needs it back.
+
+**Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
+
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(happy) Hi there! No rush at all, I know you're busy.
++ Wet out there?
+	(happy) Pouring. But the plants are happy, so I'm happy.
++ So, what's your problem?
+	(problem) My computer starts, and then the whole screen goes blue with white text. Then it restarts.
+	+ Any strange noises?
+		(neutral) Now that you say it, it clicks. Like a little woodpecker inside.
+	- OK, leave it with me. [end]
+		(happy) Thank you so much. Take your time.
+```
+
+</details>
+
+<details><summary>Pick-up: 1 lines</summary>
+
+```
+(happy) No more blue! You're a star.
+```
+
+</details>
+
+## Day 6: Wednesday, June 5, 1996
+_clear, warp 0.8_
+
+Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same way; it stays blue.
+
+**Remembers:** as the day starts: retired accountant runs cambion, sign customer x; at closing, for the rest of the week: sign logo cambion
+
+### 0601 Young entrepreneur (leaves the computer)
+**What this visit is for:** The deletion event. A Win95 [x] floats over him all of day 6, also when he picks up, and only that day. A click deletes him: he and his computer vanish (also from the counter) and are never mentioned again, except at the end. His voice glitches with Cambion.
+
+**Problem:** Gpu Overheating. Post-it: "Visual artifacting"
+
+**Still missing:**
+- has no drop-off conversation.
+
+### 0602 Old dude (leaves the computer)
+**What this visit is for:** The Old dude is newly corrupted: his computer runs Cambion from today. His issue is still to be workshopped, so the errand has no problem yet.
+
+**Problem:** none
+
+**Still missing:**
+- has no drop-off conversation.
+
+### 0603 Activist guy (leaves the computer)
+**What this visit is for:** He has seen what happens and leaves town. He just leaves his computer and leaves, without a problem: "I would recommend you stay away from tech as well." Digging deep in it finds his research. With a lot of time: he has downgraded his OS. His narrative ends here.
+
+**Problem:** none
+
+<details><summary>Drop-off: 9 lines</summary>
+
+```
+(neutral) Dude.
+- What?
+- Are you ok? You look a little...
+(irritated03) Listen. Somethings not adding up here. I suggest you do as I, pack up and leave.
+- Uuh...
+	(irritated02) I don't have time to stand here and try to explain this to you. I should already be far away from here but I wanted to give you heads up. If you don't want to follow my advice, up to you. But I strongly recommend you get outta here asap.
+- I can't really leave. I promised to take care of the store this week.
+	(irritated02) I don't have time to stand here and try to explain this to you. I should already be far away from here but I wanted to give you heads up. If you don't want to follow my advice, up to you. But I strongly recommend you get outta here asap.
+- What do you mean "not adding up"?
+	(irritated02) Something really fishy is going on and it involves our computers somehow! The signs are everywhere!
+	- Like what?
+		(irritated02) I don't have time to stand here and try to explain this to you. I should already be far away from here but I wanted to give you heads up. If you don't want to follow my advice, up to you. But I strongly recommend you get outta here asap.
+	- Yeah, I've been noticing some strange things myself.
+		(irritated02) We're running out of time. I should already be far away from here but I wanted to give you a heads up. If you don't want to follow my advice, up to you. But I strongly recommend you get outta here asap.
+
+- Ok, thanks for the heads up. What about your computer?
+	(neutral) No worries, dude.
+	(angry) You can keep it - I'm planning on staying away from any tech for the foreseeable future.
+	- Ok..? Stay safe, I guess!
+```
+
+</details>
+
+## Day 7: Thursday, June 6, 1996
+_clear, warp 1.0_
+
+The ending times. The week ends after it, so anything goes.
+After the evening, space and time bluescreen.
+
+**Remembers:** as the day starts: hat guy runs cambion, sign customer x is false
+
+### 0701 Skater bro (leaves the computer)
+**What this visit is for:** Noticeably corrupted. His voice is strange, and he walks in very slowly with the computer. As he sets it down, a little blood seeps out under it. "I upgraded the computer, I just want to check the function." Inside, his organs have replaced the parts: kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU); CompuFunDB doesn't list that symptom. It works: plain Cambion, nothing odd in Windows. He leaves it. Throwing the organs away and putting in new parts works too, but when the player calls, nobody answers. Blood stays on the counter for the rest of the game.
+
+**Problem:** Organ Failure (not built yet). Post-it: "None"
+
+**Still missing:**
+- has no drop-off conversation.
+
+<details><summary>Phone: 0 lines</summary>
+
+```
+
+```
+
+</details>
+
+### 0702 Hat guy (shows the computer, takes it back)
+**What this visit is for:** Special event. Newly infected. He only wants to show off: he insists that the player connects it, "I removed some unnecessary parts." Opened, it has no parts and runs anyway, on Cambion. Then he takes it with him and leaves. No problem file: NO PARTS (no issues, all parts missing, works anyway; the repair is to open the computer and close it again) is corruption, which CompuFunDB doesn't handle.
+
+**Problem:** none
+
+**Still missing:**
+- has no drop-off conversation.
+
+### 0703 Office girl (no computer)
+**Comes when:** gone young entrepreneur
+
+**What this visit is for:** The Young entrepreneur was deleted on day 6: the Office girl comes without a computer, desperate.
+
+**Problem:** none
+
+**Still missing:**
+- (0703/drop-off/1): "HE IS GONE!" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
+- (0703/drop-off/1): "But he was here earlier this week! RIGHT" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
+- (0703/drop-off/1): "I feel like I'm going insane here. I NEE" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
+- (0703/drop-off/1): "Don't you dare not remember him!" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
+- (0703/drop-off/1): "I'M NOT!" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
+
+<details><summary>Drop-off: 12 lines</summary>
+
+```
+(despair) HE IS GONE!
+- Woha! Calm down! Who is gone?
+- Your computer? Or...?
+(irritated03) NICK! GODDAMNIT!
+(irritated02) He didn't show up to work and when I went by his apartment it.. wasn't THERE anymore. The building had just VANISHED! And everyone at work pretends he doesn't exist!
+(despair) But he was here earlier this week! RIGHT!? Brown hair in a bun, always wears white shirts. You remember?
+- I mean, yeah. He was just here the other day. Why do you think he's gone? I'm sure he's...fine!
+	(happy) Oh, thank god! I'm not insane: You remember him!
+	(thinking) He didn't show up last night when we were supposed to... nevermind.
+	(irritated01) He just doesn't usually disappear like this. And the weirdest thing is that noone in the office remembers him.
+	(despair) I feel like I'm going insane here. I NEED TO FIND HIM
+- Nick, who?
+	(despair) Don't you dare not remember him!
+	(irritated02) I KNOW you do!!
+	(irritated03) I'M NOT CRAZY
+	(despair) I'M NOT!
+```
+
+</details>
+
+### 0703 Young entrepreneur (no computer)
+**Comes when:** not gone young entrepreneur
+
+**What this visit is for:** The Young entrepreneur was not deleted: he comes in the Office girl's place, without a computer, as a special dialogue event now with glitched voice. What happens is open. An idea, not decided: he stands in front of the player, and when they turn to fetch parts he is there too, and when they look right...
+
+**Problem:** none
