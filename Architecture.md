@@ -76,6 +76,8 @@ A **view** is a fixed point of view in a room: Main View, Left View, Right View,
 
 The player turns with the left and right arrow keys (or A and D), or with the arrow buttons at the sides of the screen. From the Main View, the up arrow key or W opens the Workview on the computer nearest the middle of the view, as a click on it does, and looks straight up at the ceiling only while the counter is empty (Mascolls, #252); in the Workview, left on the leftmost computer turns to the bench screen (Screen View), and right from the Screen View turns back onto the leftmost computer (Mascolls, #253); in the Right View, up or W opens CompuFunDB, as a click on the work computer does (Mascolls, #258); from the Left View, they enter the storage room (Storage View), as a click on the doorway does (#109). There is no up button. The buttons look like the plastic of a PS1 D-pad: pixel art in `Godot/ui/nav_buttons/`, drawn by `tools/make_nav_buttons.py`. A turn, with a button or a key, shows its button pressed down for a moment. Esc, the down arrow key, S or the Back button leaves a close-up or the Up View. So does a click on empty space in the bottom strip of the screen (the **back strip**, #86) in the Workview, the Storage View, the Trash View, the Note View and the Up View.
 
+On a touch screen, a **swipe** turns too, like dragging a panorama: a finger that moves left turns right, and a swipe down leaves a close-up. A mouse never swipes. A finger clicks a hotspot when it lifts, so a swipe that starts on one clicks nothing.
+
 A **hotspot** is a thing that the player clicks: the computer on the counter, the monitor, the phone, the shelf. All hotspots use one scene, `rooms/hotspot.tscn` (an `Area3D` with a shape). Its inspector says what a click does: go to a view, or call the customer. A hotspot that goes to a view is off while that view shows. The view marker says which UI screen opens in its view.
 
 The **customer path** is a `Path3D` in the room, from the right end of the alley through the door to the counter. Draw it in the editor; the room mirrors it for the left end. Customers come in from either end of the alley at random and walk out toward the end they came from three times in four (Mascolls, #264).
@@ -214,6 +216,8 @@ Which customer needs the computer mouse is not decided yet. The flag `ceiling_mo
 
 Each UI screen is a Control scene in `Godot/ui/`: the dialogue overlay, the post-it and the F9 screen. You change the layout in the 2D editor. One theme (`ui/theme.tres`) holds the fonts and colours.
 
+**Touch controls** (`Godot/ui/touch/`) show while the player's last pointer input was a finger, and hide at the first real mouse event. In an open Screen View or CompuFunDB, a **trackpad** moves the desktop's cursor instead of fingers on the glass: a tap clicks, two taps double-click, a long press drags, two fingers tap a right click or drag to scroll. Its KEYS button shows a **touch keyboard**, a PC keyboard with sticky Ctrl, Alt and Shift. Both panels move by their grip bars and keep their places. In debug builds, the **debug strip** in a corner presses the debug tools' keys: F2, F3, F4, F9 and Skip.
+
 ### Win95 interface: a placeholder here
 
 Another developer designs and builds the Win95 interface ([[Win95 interface]]). This page only says where it plugs in:
@@ -270,17 +274,20 @@ The `Game` state is also what the F9 report saves.
 
 ## F2: debug menu
 
-In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu. It has three tabs:
+In a debug build, **F2** (**fn+F2** on a Mac laptop) opens the debug menu. It has these tabs:
 
 - **World:** the time of day (a slider, and Morning, Noon, Afternoon, Evening, Night), the day cycle and its speed, the rain, and the frame rate. It works on the `Outside` node of the scene. The Finale buttons play the finale (see "Days and the warp").
 - **Game:** the `Game` state: the day, the phase, the arrivals, the daypart, the visitor, the jobs on the counter (repair, power, post-it, focus, cable), the flags and the conversations that have played. A change goes through `Game.restore()`.
 - **Presets:** buttons that set a state all at once. **Days** has two buttons per day, made from the data: the closed morning, and the open shop with every errand of the day come and gone, ready to close. Each carries the flags that the week has set by then: the days' own flags and those of the drop-off conversations, but not those of the player's choices. **Computer problems** has one button per problem in `Godot/problems/`, made from the data, so a new problem gets its button by itself: it puts the computer of the customer who brings it (the first day's errand with that problem, or a stand-in while no day has it) on the counter, ready to repair, in the Workview for a hardware problem, booted on the bench in the Screen View for a software one. **Moments** are hand-written states, for example "Skater bro at the counter". All three are in `ui/debug_presets.gd`. **Copy state** copies the current state in the same format, so a new preset is a paste. The state in an F9 report has the same format too.
 
+- **Signs:** the corruption signs (see "Corruption signs").
+- **GitHub:** the issues token and the reporter's name on a device without the checkout (an iPhone). The token stays on that device; no build carries it.
+
 In a debug build, **Cmd+N** (Ctrl+N) skips to the next event: it ends the wait for the next customer, the walk in or out, or the phone call.
 
 ## F9: feedback
 
-For now, F9 is only for us: it works in a debug run from the editor, not in the published game. Press **F9** anywhere in the game. On a Mac laptop, press **fn+F9**.
+For now, F9 is only for us: it works in debug builds (a run from the editor, or a team build on a phone), not in the published game. Press **F9** anywhere in the game. On a Mac laptop, press **fn+F9**.
 
 1. The game stops and shows a screenshot.
 2. Draw on the picture: circle or underline the thing that you mean. You can draw more than one mark. Ctrl+Z (Cmd+Z) removes the last mark, and Clear removes all of them.
