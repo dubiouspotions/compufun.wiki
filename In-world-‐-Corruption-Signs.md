@@ -55,16 +55,16 @@ Every idea above is a corruption sign in the game: one scene, `Godot/corruption/
 | Fonts change to the Windows font | `win_font` | 1 | The post-its, the week calendar and the STORAGE sign switch to the bold W95FA pixel font. |
 | Book becomes the Win95 manual | `win95_manual` | 1 | The PC manual on the work desk gets a Windows 95 manual cover. Easy to miss. |
 | Clippy disappears | `no_clippy` | 1 | Every computer's WordPad shows the assistant's frame empty. |
-| Things make Windows noises | `windows_noises` | 1 | A hotspot click, a part taken or put, and the cable sometimes also play ding, chord or tada. |
-| 666 in the calculator | `calc_666` | 1 | In a computer that runs Cambion (`Computer.cambion`, for now the young entrepreneur's), every result is 666. |
+| Things make Windows noises | `windows_noises` | 1 | A hotspot click, a part taken or put, and the cable sometimes also play ding, chord or tada. Very seldomly and randomly. |
+| 666 in the calculator | `calc_666` | 1 | In a computer that runs Cambion (`Computer.cambion`, for now only the skater bro's), every result is 666. |
 | The bell plays a Windows sound once | `bell_sound` | 2 | The next ring plays the Win95 tada; then the sign is done (2) and the bell is a bell again. |
-| Trash can blinks into the Recycle Bin | `win_trash` | 1 | Now and then the trash can blinks into the Recycle Bin for a moment; it still works. |
+| Trash can blinks into the Recycle Bin | `win_trash` | 1 | Now and then the trash can blinks into the Recycle Bin for a moment and back into the trash; it still works; only exactly when player are turning away from right view timed so it's visible while turning. |
 | Logo turns Windows blue | `logo_blue` | 1 | Both CompuFun logo signs turn from red to Windows blue. |
 | A folder window pops up | `folder_popup` | 2 | A Win95 folder window floats in the Main View; its [X], or a while, closes it for good (2). |
-| Pipedream, and its spread | `pipedream` | 2 | 1: the Pipes grow in the corner with the warp. 2: they spread to all of them. |
-| Clippy in the dark storage | `clippy_jumpscare` | 2 | On the next visit to the Storage View the lights go out and a life-size Clippy flashes up; then done (2). |
+| Pipedream, and its spread | `pipedream` | 2 | 1: the Pipes grow in the corner with the warp. 2: they spread to all of them. They only grow when player aren't looking |
+| Clippy in the dark storage | `clippy_jumpscare` | 2 | On the next visit to the Storage View the lights go out, blinks on with a life-size silhouette of Clippy and off and then turns back on; then done (2). |
 | Palette drifts to Windows shades | `win_palette` | 3 | The world's colours move towards the 16 Windows 95 colours, further at each stage. |
-| The pointer leaves the screen | `pointer_escape` | 1 | On the bench screen, the Windows pointer now and then slides off an edge and comes back. |
+| The pointer leaves the screen | `pointer_escape` | 1 | When working in windows on the screen on thebench, the Windows pointer takes a while to return to the in game pointer when player drags pointer outside of the screen. If left off screen turns back into normal pointer after a small while |
 | [x] over a regular customer | `customer_x` | 1 | A customer with `Customer.regular` gets a Win95 [x]; a click sends them and their computer away for good. No customer is regular yet. |
 | A poster falls with the Solitaire win | `poster_falls` | 2 | The poster falls and bounces with a trail of copies, then leans on the floor (2). It waits until the player sees it. |
 | The logos and a poster leave the walls with the Solitaire win | `posters_bounce` | 2 | When the player closes the shop on day 5, the logo on the left wall, the poster on the right wall and last the logo over the door, 2.5 s apart, each shake on the wall, turn to face the counter and bounce across the shop between the counter and the door, leaving a trail of copies lit like the room. The night waits for them. Then they stay on the floor (2); the next day they hang on the walls again. |
