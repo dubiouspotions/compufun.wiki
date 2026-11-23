@@ -51,6 +51,12 @@ The customer's lines are white boxes, the player's choices teal boxes, as in Fig
 
 **Play** jumps the game to this errand and plays the conversation in the real dialogue box, with the voices. Esc or F4 brings you back to the Lab.
 
+## Problems
+
+**Problems** at the top lists every computer problem. "Not built yet" means a developer still has to make the repair work in the game. Open one to edit its **post-it** (what the customer says is wrong), its **symptoms** (each as CompuFunDB shows it, and how it shows in the game), the **hardware** and **software steps**, and **notes**. **+ Problem** starts a new one; a developer builds it from what you write. If you reword a symptom that the game already checks for, the Lab warns you: tell a developer.
+
+In an errand, pick its problem from the list, and **Edit problem** opens it here.
+
 ## Send your work
 
 Your changes are drafts on your computer; **Drafts** lists them, and you can throw one away there. When you're happy, press **Send**, write a line about what you changed, and send. It becomes a GitHub issue, like F9, and someone on the team puts it into the game. Your drafts disappear by themselves once the game has them.
