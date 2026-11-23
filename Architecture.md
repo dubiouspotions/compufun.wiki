@@ -113,7 +113,7 @@ The steps:
 2. Keep the original photos and the PSDs outside the repo. Godot cannot import HEIC.
 3. Cut out each mood in an image editor (PSD next to the photo). Export a PNG with a transparent background, about 300 px high: `Godot/people/<name>/portrait_<mood>.png`.
 4. Crop the face, from the eyebrows to the chin, to 64 × 64 px: `Godot/people/<name>/face.png`.
-5. In Godot, make `person.tres` in the same folder (a `Person` resource) and drag the pictures into it.
+5. In Godot, make `person.tres` in the same folder (a `Person` resource) and drag the pictures into it. Set `actor` to the real name of whoever posed: the credits star them under it. Without an actor, the person is "also starring" by their nickname.
 6. If the 3D customer's shirt shows too much or too little of the neutral portrait, set `shirt_rect` in `person.tres`: the shirt area, from sleeve to sleeve and from the collar down.
 7. Make the back of the photo relief: `python3 tools/make_portrait_backs.py --raw <a scratch folder> --only <name>`. An image model (codex on a ChatGPT plan, or Gemini) draws the person from behind from the portrait of the relief pose (`relief_pose` in `person.tres`, neutral by default); the script cuts it to that portrait's outline, mirrored, as `back.png`. Check the drawing, then drag `back.png` into `back` in `person.tres`. This sends the portrait to OpenAI or Google. When you change `relief_pose`, make the back again with `--force`: the back must come from the same portrait as the front.
 
