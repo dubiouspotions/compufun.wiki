@@ -317,7 +317,7 @@ The folders, the main scene tree and the load-bearing settings are in the repo, 
 5. **Decided:** the week is plain-text story files (`Godot/story/`), one per day and one per errand, with conversations in a text format modelled on Dialogic's timelines, and edited in the in-game Story Lab; no addon (see "Content data"). Writers send drafts as issues, so they never use git.
 6. **F9:** only Bug and Idea?
 7. **Decided:** the 3D monitor shows the live Win95 desktop as a viewport texture (see "Win95 interface: a placeholder here").
-8. **Save game:** do we save between days, or does a play-through take one sitting?
+8. **Decided:** no save game. A play-through of the whole week takes one sitting (Nevyn, 2026-11-23).
 9. **Decided:** this page keeps the design and the "how to add content" steps. The repo's `docs/architecture.md` keeps the code layout (the folders, the main scene tree, the load-bearing settings) and links here, so a code change carries its layout. Agents load both at the start of each session (`AGENTS.md`).
 10. **Later:** the limits of the browser: sound plays only after the first click, the web build has no threads, and the download size matters.
 11. **Several computers (#12, #16, #27):** the loop above is decided. Still open: what a computer left overnight means (does its customer come back the next day?).
