@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit eda14eb9. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 1fea1697. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-10 things are still missing in the week; each visit lists its own.
+3 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -580,10 +580,6 @@ Closing: the posters jump off the walls like the Solitaire win, then it gets dar
 
 **Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
 
-**Still missing:**
-- (0503/drop-off/1): "My computer starts, and then the whole s" is in the mood thinking, which res://people/nice_guy/person.tres has no portrait for.
-- (0503/pick-up/1): "So, did you get to the bottom of that bl" is in the mood thinking, which res://people/nice_guy/person.tres has no portrait for.
-
 <details><summary>Drop-off: 6 lines</summary>
 
 ```
@@ -593,7 +589,7 @@ Closing: the posters jump off the walls like the Solitaire win, then it gets dar
 (happy) It's pouring. But the plants are happy, so I'm happy.
 - So, how can I help you?
 - Anyway, what seems to be the problem?
-(thinking) My computer starts, and then the whole screen goes blue with white text.
+(problem) My computer starts, and then the whole screen goes blue with white text.
 - Ah, the Blue screen of death...
 	(neutral) Wh-what did you say?
 	- Um... nothing! Nothing... I'll take a look at it as soon as possible!
@@ -610,7 +606,7 @@ Closing: the posters jump off the walls like the Solitaire win, then it gets dar
 <details><summary>Pick-up: 2 lines</summary>
 
 ```
-(thinking) So, did you get to the bottom of that blue screen?
+(problem) So, did you get to the bottom of that blue screen?
 - Yep! All fixed now!
 - No more blue!
 (happy) You're a star!
@@ -744,32 +740,25 @@ After the evening, space and time bluescreen.
 
 **Problem:** none
 
-**Still missing:**
-- (0703/drop-off/1): "HE IS GONE!" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
-- (0703/drop-off/1): "But he was here earlier this week! RIGHT" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
-- (0703/drop-off/1): "I feel like I'm going insane here. I NEE" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
-- (0703/drop-off/1): "Don't you dare not remember him!" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
-- (0703/drop-off/1): "I'M NOT!" is in the mood despair, which has no voice (res://voices/moods/despair.tres).
-
 <details><summary>Drop-off: 12 lines</summary>
 
 ```
-(despair) HE IS GONE!
+(despair) HE IS GONE! [voice angry]
 - Woha! Calm down! Who is gone?
 - Your computer? Or...?
 (irritated03) NICK! GODDAMNIT!
 (irritated02) He didn't show up to work and when I went by his apartment it.. wasn't THERE anymore. The building had just VANISHED! And everyone at work pretends he doesn't exist!
-(despair) But he was here earlier this week! RIGHT!? Brown hair in a bun, always wears white shirts. You remember?
+(despair) But he was here earlier this week! RIGHT!? Brown hair in a bun, always wears white shirts. You remember? [voice problem]
 - I mean, yeah. He was just here the other day. Why do you think he's gone? I'm sure he's...fine!
 	(happy) Oh, thank god! I'm not insane: You remember him!
 	(thinking) He didn't show up last night when we were supposed to... nevermind.
 	(irritated01) He just doesn't usually disappear like this. And the weirdest thing is that noone in the office remembers him.
-	(despair) I feel like I'm going insane here. I NEED TO FIND HIM
+	(despair) I feel like I'm going insane here. I NEED TO FIND HIM [voice irritated03]
 - Nick, who?
-	(despair) Don't you dare not remember him!
+	(despair) Don't you dare not remember him! [voice angry]
 	(irritated02) I KNOW you do!!
 	(irritated03) I'M NOT CRAZY
-	(despair) I'M NOT!
+	(despair) I'M NOT! [voice angry]
 ```
 
 </details>
@@ -780,3 +769,11 @@ After the evening, space and time bluescreen.
 **What this visit is for:** The Young entrepreneur was not deleted: he comes in the Office girl's place, without a computer, as a special dialogue event now with glitched voice. What happens is open. An idea, not decided: he stands in front of the player, and when they turn to fetch parts he is there too, and when they look right...
 
 **Problem:** none
+
+<details><summary>Drop-off: 0 lines</summary>
+
+```
+
+```
+
+</details>
