@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 23fd464e. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 56d99c18. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-24 things are still missing in the week; each visit lists its own.
+10 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -12,54 +12,38 @@ _clear, warp 0.0_
 
 **Problem:** none
 
-**Still missing:**
-- (0101/drop-off/1): "And you'd better not rat to the suits up" is in the mood trust, which has no voice (res://voices/moods/trust.tres).
-- (0101/drop-off/1): "Customers come in. They tell you what's " is in the mood explanation, which has no voice (res://voices/moods/explanation.tres).
-- (0101/drop-off/1): "Even a invertebrate like you can do it." is in the mood trust, which has no voice (res://voices/moods/trust.tres).
-- (0101/drop-off/1): "You don't even need to know anything abo" is in the mood explanation, which has no voice (res://voices/moods/explanation.tres).
-- (0101/drop-off/1): "Just input the symptoms of the customers" is in the mood explanation, which has no voice (res://voices/moods/explanation.tres).
-- (0101/drop-off/1): "You find it over there on your right, in" is in the mood explanation, which has no voice (res://voices/moods/explanation.tres).
-- (0101/drop-off/1): "If the problem is hardware. Open up the " is in the mood explanation, which has no voice (res://voices/moods/explanation.tres).
-- (0101/drop-off/1): "The storage is that closet to the left:" is in the mood explanation, which has no voice (res://voices/moods/explanation.tres).
-- (0101/drop-off/1): "You got all that!?" is in the mood trust, which has no voice (res://voices/moods/trust.tres).
-- (0101/drop-off/1): "Enough chit-chat:  I'm off!" is in the mood bye, which has no voice (res://voices/moods/bye.tres).
-- (0101/drop-off/1): "After I've left: Feel free to take a sec" is in the mood explanation, which has no voice (res://voices/moods/explanation.tres).
-- (0101/drop-off/1): "BUT DON'T TAKE MORE THAN THAT" is in the mood trust, which has no voice (res://voices/moods/trust.tres).
-- (0101/drop-off/1): "I'll be on the playa, specifically not t" is in the mood bye, which has no voice (res://voices/moods/bye.tres).
-- (0101/drop-off/1): "See ya sucker! Adios!" is in the mood bye, which has no voice (res://voices/moods/bye.tres).
-
 <details><summary>Drop-off: 27 lines</summary>
 
 ```
 (neutral) ...so as mentioned I'm off for vacation. I'll need you to mind the store for me until I'm back.
-(trust) And you'd better not rat to the suits up at corporate that I'm away.
-(angry) I'm trusting you here!
+(trust) And you'd better not rat to the suits up at corporate that I'm away. [voice irritated03]
+(angry) I'm trusting you here! [voice thinking]
 (neutral) The job is a piece of cake:
-(explanation) Customers come in. They tell you what's wrong with their computer. They leave. You fix it. They come back to pick it up:
+(explanation) Customers come in. They tell you what's wrong with their computer. They leave. You fix it. They come back to pick it up: [voice problem]
 (neutral) Bish-bash-bosh. Job's done.
-(trust) Even a invertebrate like you can do it.
-(explanation) You don't even need to know anything about computers!
-(explanation) Just input the symptoms of the customers computer in the CompuFun Database and it'll give you step by step instructions.
-(explanation) You find it over there on your right, in the office area.
+(trust) Even a invertebrate like you can do it. [voice angry]
+(explanation) You don't even need to know anything about computers! [voice happy]
+(explanation) Just input the symptoms of the customers computer in the CompuFun Database and it'll give you step by step instructions. [voice thinking]
+(explanation) You find it over there on your right, in the office area. [voice problem]
 (neutral) It's that old machine: Just boot it up every morning. [look right]
 (neutral) Oh, and for a smoothbrain like you - I'd recommend printing the checklist!
 (neutral) Connect the customers computer to the testing screen here on the counter and press power to solve software issues. [look ahead]
-(explanation) If the problem is hardware. Open up the chassi with the screwdriver on the counter.
+(explanation) If the problem is hardware. Open up the chassi with the screwdriver on the counter. [voice irritated01]
 (angry) Just chuck any broken parts in the office trashcan and then head into the storage to get replacement parts.
-(explanation) The storage is that closet to the left:
+(explanation) The storage is that closet to the left: [voice problem]
 (neutral) Just pop in there and grab what you need [look left]
-(trust) You got all that!? [look ahead]
+(trust) You got all that!? [look ahead] [voice angry]
 - Uhm..
 - Well..
-(neutral) GREAT!
-(bye) Enough chit-chat:  I'm off!
-(explanation) After I've left: Feel free to take a second to collect yourself.
-(trust) BUT DON'T TAKE MORE THAN THAT
-(neutral) Then - when you' feel "mentally prepared" or, whatever  - just flip the open sign in the window to start the day.
-(angry) If you have any issues or problems..
-(neutral) Don't bother ME about them!
-(bye) I'll be on the playa, specifically not thinking of you or FUGGING CompuFun!
-(bye) See ya sucker! Adios!
+(neutral) GREAT! [voice happy]
+(bye) Enough chit-chat:  I'm off! [voice happy]
+(explanation) After I've left: Feel free to take a second to collect yourself. [voice neutral]
+(trust) BUT DON'T TAKE MORE THAN THAT [voice angry]
+(neutral) Then - when you' feel "mentally prepared" or, whatever - Turn on the CompuFun Database and flip the open sign in the window to start the day. [voice irritated01]
+(angry) If you have any issues or problems.. [voice irritated01]
+(trust) DON'T BOTHER ME ABOUT THEM! [voice angry]
+(bye) I'll be on the playa, specifically not thinking of you or FUGGING CompuFun! [voice irritated02]
+(bye) See ya sucker! Adios! [voice happy]
 ```
 
 </details>
