@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit d5776a79. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 742e4519. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 25 things are still missing in the week; each visit lists its own.
 
@@ -7,7 +7,7 @@ _clear, warp 0.0_
 
 **Remembers:** as the day starts: skater bro runs cambion
 
-### 0101 Middle manager (no computer)
+### 0101 Middle manager (no computer, in the shop before it opens)
 **What this visit is for:** Tutorial conversation.
 
 **Problem:** none
