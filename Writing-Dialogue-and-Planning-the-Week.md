@@ -19,6 +19,8 @@ How to plan who comes on which day, and write what they say, in the **Story Lab*
 
 ## The week
 
+To read the week without the game, open [[The Week]]: the same week as one page, rebuilt from the game on every change.
+
 Each column is a day: its weather, how far Cambion has warped the shop, and its errands in order. Each card shows the customer, the problem and two dots: the brief, and the drop-off conversation. A red number lists what is still missing; hover it to read it.
 
 - **Click a card** to open the errand below.
