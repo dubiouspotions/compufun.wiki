@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit f745d393. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 53f9276c. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-26 things are still missing in the week; each visit lists its own.
+24 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -640,7 +640,7 @@ _clear, warp 0.8_
 
 Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same way; it stays blue.
 
-**Remembers:** as the day starts: retired accountant runs cambion, sign customer x; at closing, for the rest of the week: sign logo cambion
+**Remembers:** as the day starts: hat guy runs cambion, sign customer x; at closing, for the rest of the week: sign logo cambion
 
 ### 0601 Young entrepreneur (leaves the computer)
 **What this visit is for:** The deletion event. A Win95 [x] floats over him all of day 6, also when he picks up, and only that day. A click deletes him: he and his computer vanish (also from the counter) and are never mentioned again, except at the end. His voice glitches with Cambion.
@@ -650,13 +650,28 @@ Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same 
 **Still missing:**
 - has no drop-off conversation.
 
-### 0602 Old dude (leaves the computer)
-**What this visit is for:** The Old dude is newly corrupted: his computer runs Cambion from today. His issue is still to be workshopped, so the errand has no problem yet.
+### 0602 Hat guy (leaves the computer)
+**What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!" No problem file: NO PARTS (no issues, all parts missing, works anyway; the repair is to open the computer and close it again) is corruption, which CompuFunDB doesn't handle.
 
 **Problem:** none
 
-**Still missing:**
-- has no drop-off conversation.
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) It is DONE!
+- What?
+- You again...
+(irritated03) I have finally created it! THE SUPER COMPUTER!
+- Woha! How did you do that?
+- Really now...
+(problem) I just removed all the unnecessary parts and this time I succeeded!
+(irritated02) Take a look immediately!
+- O-oh, okay.
+	(irritated03) You know what! Keep it until you have time to take a closer look! I'll be back for it later!
+	- ...thanks...
+```
+
+</details>
 
 ### 0603 Activist guy (leaves the computer)
 **What this visit is for:** He has seen what happens and leaves town. He just leaves his computer and leaves, without a problem: "I would recommend you stay away from tech as well." Digging deep in it finds his research. With a lot of time: he has downgraded his OS. His narrative ends here.
@@ -695,7 +710,7 @@ _clear, warp 1.0_
 The ending times. The week ends after it, so anything goes.
 After the evening, space and time bluescreen.
 
-**Remembers:** as the day starts: hat guy runs cambion, sign customer x is false
+**Remembers:** as the day starts: sign customer x is false
 
 ### 0701 Skater bro (leaves the computer)
 **What this visit is for:** Noticeably corrupted. His voice is strange, and he walks in very slowly with the computer. As he sets it down, a little blood seeps out under it. "I upgraded the computer, I just want to check the function." Inside, his organs have replaced the parts: kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU); CompuFunDB doesn't list that symptom. It works: plain Cambion, nothing odd in Windows. He leaves it. Throwing the organs away and putting in new parts works too, but when the player calls, nobody answers. Blood stays on the counter for the rest of the game.
@@ -713,13 +728,30 @@ After the evening, space and time bluescreen.
 
 </details>
 
-### 0702 Hat guy (shows the computer, takes it back)
-**What this visit is for:** Special event. Newly infected. He only wants to show off: he insists that the player connects it, "I removed some unnecessary parts." Opened, it has no parts and runs anyway, on Cambion. Then he takes it with him and leaves. No problem file: NO PARTS (no issues, all parts missing, works anyway; the repair is to open the computer and close it again) is corruption, which CompuFunDB doesn't handle.
+### 0702 Top hat man (leaves the computer)
+**What this visit is for:** A rich mogul (Cole Vanderbilt on his computer). He wants his hard drive replaced, won't say what's wrong with it, and insists that the old one is thrown away.
 
-**Problem:** none
+**Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
 
-**Still missing:**
-- has no drop-off conversation.
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Good day, dear sir. I come in a matter of great importance.
+- Welcome to CompuFun!
+- Tell me more and I'll see if I can help you.
+(happy) I must say I really appreciate your store! So small and out of the way. Just perfect.
+- Thanks, I guess...
+- So, how can I help you?
+(thinking) I really need to get my hard drive replaced.
+- What's wrong with it?
+	(angry) That's really none of your business! Prying like that will not get you far in life.
+	- Oh, I'm sorry. I didn't mean to pry. Just trying to do my job.
+	- Woha man, calm down.
+	(neutral) Just change the hard drive. And don't forget to throw away the old one.
+	- Don't worry we always throw away the parts we don't use.
+```
+
+</details>
 
 ### 0703 Office girl (no computer)
 **Comes when:** gone young entrepreneur
