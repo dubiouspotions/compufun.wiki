@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit befa6317. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 342cf78f. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 3 things are still missing in the week; each visit lists its own.
 
@@ -435,6 +435,8 @@ set sign_no_clippy
 ## Day 4: Monday, June 3, 1996
 _clear, warp 0.45_
 
+**Remembers:** as the day starts: sign windows noises
+
 ### 0401 Young entrepreneur (leaves the computer)
 **What this visit is for:** As he sets the computer down, its CD tray goes out and in. He says the mouse moves by itself when he dials up with the modem; the player can't test that, he only tells it. Asked more, he admits an email with a "business opportunity" that he answered. The game doesn't push the emails, but this is the first hint to read them.
 
@@ -563,6 +565,7 @@ Closing: the posters jump off the walls like the Solitaire win, then the signs o
 <details><summary>Drop-off: 5 lines</summary>
 
 ```
+set sign_bell_sound
 (neutral) Howdy, partner!
 - Hat guy! I mean, hello, sir!
 - Welcome back! Partner...
@@ -647,6 +650,7 @@ Closing: the posters jump off the walls like the Solitaire win, then the signs o
 <details><summary>Drop-off: 6 lines</summary>
 
 ```
+set sign_win_trash
 (neutral) Hi there! No rush at all, I know you're busy.
 - Welcome to CompuFun! Wet out there?
 - You seem a bit... moist?
@@ -684,7 +688,7 @@ _clear, warp 0.8_
 
 Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same way; it stays blue.
 
-**Remembers:** as the day starts: hat guy runs cambion, sign customer x; at closing, for the rest of the week: sign logo cambion
+**Remembers:** as the day starts: hat guy runs cambion, sign customer x, sign win95 boxes; at closing, for the rest of the week: sign logo cambion; at closing, until the next morning: shop windows
 
 ### 0601 Young entrepreneur (leaves the computer)
 **What this visit is for:** The deletion event. A Win95 [x] floats over him all of day 6, also when he picks up, and only that day. A click deletes him: he and his computer vanish (also from the counter) and are never mentioned again, except at the end. His voice glitches with Cambion.
@@ -728,6 +732,7 @@ Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same 
 <details><summary>Drop-off: 5 lines</summary>
 
 ```
+set sign_clippy_jumpscare
 (neutral) Good day, dear sir. I come in a matter of great importance.
 - Welcome to CompuFun!
 - Tell me more and I'll see if I can help you.
