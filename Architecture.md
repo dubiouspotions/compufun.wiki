@@ -78,7 +78,7 @@ The player turns with the left and right arrow keys (or A and D), or with the ar
 
 A **hotspot** is a thing that the player clicks: the computer on the counter, the monitor, the phone, the shelf. All hotspots use one scene, `rooms/hotspot.tscn` (an `Area3D` with a shape). Its inspector says what a click does: go to a view, or call the customer. A hotspot that goes to a view is off while that view shows. The view marker says which UI screen opens in its view.
 
-The **customer path** is a `Path3D` in the room, from the door to the counter. Draw it in the editor.
+The **customer path** is a `Path3D` in the room, from the right end of the alley through the door to the counter. Draw it in the editor; the room mirrors it for the left end. Customers come in from either end of the alley at random and walk out toward the end they came from three times in four (Mascolls, #264).
 
 ### Scripts that make rooms
 
