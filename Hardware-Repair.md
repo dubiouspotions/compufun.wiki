@@ -76,7 +76,7 @@ A computer with misplaced pieces rattles as it tips over or stands up, so the pl
 Decided 2026-11-22: the trash keeps what the player throws away, so a misclick can be undone, and a broken part can be fished out again by mistake.
 
 - A part thrown in the trash can lies in it, on top of the parts thrown before. The trash is never emptied, also not overnight.
-- With an empty hand, a click on the trash can goes to the **Trash View**, a close-up that looks down into it. There, a click on the can takes the part on top back into the hand, and a click with a part in the hand throws it in. Back returns to the Right View. While a click would throw something away (a part in the hand or a carried printout), the can's outline pulses like the Open sign (Mascolls, #296).
+- With an empty hand, a click on the trash can goes to the **Trash View**, a close-up that looks down into it. There, a click with a part or a printout in the hand throws it in. Nothing comes back out of the trash, and the can shows no highlight in this close-up (Mascolls, #301). Back returns to the Right View. While a click would throw something away (a part in the hand or a carried printout), the can's outline pulses like the Open sign (Mascolls, #296).
 - While a printout is raised, a click on the can throws the printout away at once; the paper does not stay in the can, and a part in the hand stays there (Nevyn, #183).
 
 ## In the data and the code
