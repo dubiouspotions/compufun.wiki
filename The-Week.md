@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 3c8a45c6. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit ae930aa7. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -144,7 +144,7 @@ _clear, warp 0.0_
 - Busy day?
 	(neutral) Always. The newsletter doesn't write itself.
 - Nice button. What's it for?
-	(happy) Saving the old park from the asphalt overlords. You should sign our petition!
+	(happy) Oh, this? It's just a group a couple of my friends online and me are part of. You probably haven't heard of it. We fight for online freedom.
 - Right. So, computer problems?
 	(problem) Yes. On boot, BIOS fails POST. Somewhere in the 8M range.
 	(thinking) Most likely RAM, but it could be the mobo I suppose, a weak trace or a blown cap...
@@ -153,7 +153,7 @@ _clear, warp 0.0_
 	- Uh... POST...? It's fine, I'll fix it.
 	- Research...?
 		(irritated02) Something about a distro. It's... I'm investigating.
-	(neutral) I need my box for the newsletter, so please be quick.
+	(neutral) I don't like not having access to the forums - It's insane what the other users get up to when the mod isn't around. So please hurry if you can!
 	- I'll do my best. Have a FUNtastic day!
 ```
 
