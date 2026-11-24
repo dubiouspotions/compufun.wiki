@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 024155b8. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 0cf6e92e. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-1 things are still missing in the week; each visit lists its own.
+2 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -684,7 +684,7 @@ _clear, warp 0.8_
 
 Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same way; it stays blue.
 
-**Remembers:** as the day starts: hat guy runs cambion, sign customer x, sign pointer escape is false; at closing, for the rest of the week: sign logo cambion
+**Remembers:** as the day starts: hat guy runs cambion, sign customer x; at closing, for the rest of the week: sign logo cambion
 
 ### 0601 Young entrepreneur (leaves the computer)
 **What this visit is for:** The deletion event. A Win95 [x] floats over him all of day 6, also when he picks up, and only that day. A click deletes him: he and his computer vanish (also from the counter) and are never mentioned again, except at the end. His voice glitches with Cambion.
@@ -720,25 +720,27 @@ Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same 
 
 </details>
 
-### 0602 Hat guy (leaves the computer)
-**What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!"
+### 0602 Top hat man (leaves the computer)
+**What this visit is for:** A rich mogul (Cole Vanderbilt on his computer). He wants his hard drive replaced, won't say what's wrong with it, and insists that the old one is thrown away.
 
-**Problem:** No Parts. Post-it: "Take a closer look at the super computer"
+**Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
 
 <details><summary>Drop-off: 5 lines</summary>
 
 ```
-(neutral) It is DONE!
-- What?
-- You again...
-(irritated03) I have finally created it! THE SUPER COMPUTER!
-- Woha! How did you do that?
-- Really now...
-(problem) I just removed all the unnecessary parts and this time I succeeded!
-(irritated02) Take a look immediately!
-- O-oh, okay.
-	(irritated03) You know what! Keep it until you have time to take a closer look! I'll be back for it later!
-	- ...thanks...
+(neutral) Good day, dear sir. I come in a matter of great importance.
+- Welcome to CompuFun!
+- Tell me more and I'll see if I can help you.
+(happy) I must say I really appreciate your store! So small and out of the way. Just perfect.
+- Thanks, I guess...
+- So, how can I help you?
+(thinking) I really need to get my hard drive replaced.
+- What's wrong with it?
+	(angry) That's really none of your business! Prying like that will not get you far in life.
+	- Oh, I'm sorry. I didn't mean to pry. Just trying to do my job.
+	- Woha man, calm down.
+	(neutral) Just change the hard drive. And don't forget to throw away the old one.
+	- Don't worry we always throw away the parts we don't use.
 ```
 
 </details>
@@ -778,50 +780,32 @@ _clear, warp 1.0_
 The ending times. The week ends after it, so anything goes.
 After the evening, space and time bluescreen.
 
-**Remembers:** as the day starts: sign customer x is false, sign win phone
+**Remembers:** as the day starts: sign customer x is false, sign win phone; at closing, for the rest of the week: sign pointer escape is false
 
-### 0701 Skater bro (leaves the computer)
-**What this visit is for:** Noticeably corrupted. His voice is strange, and he walks in very slowly with the computer. As he sets it down, a little blood seeps out under it. "I upgraded the computer, I just want to check the function." Inside, his organs have replaced the parts: kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU); CompuFunDB doesn't list that symptom. It works: plain Cambion, nothing odd in Windows. He leaves it. Throwing the organs away and putting in new parts works too, but when the player calls, nobody answers. Blood stays on the counter for the rest of the game.
+### 0701 Hat guy (leaves the computer)
+**What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!"
 
-**Problem:** Organ Failure. Post-it: "None"
-
-**Still missing:**
-- has no drop-off conversation.
-
-<details><summary>Phone: 0 lines</summary>
-
-```
-
-```
-
-</details>
-
-### 0702 Top hat man (leaves the computer)
-**What this visit is for:** A rich mogul (Cole Vanderbilt on his computer). He wants his hard drive replaced, won't say what's wrong with it, and insists that the old one is thrown away.
-
-**Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
+**Problem:** No Parts. Post-it: "Take a closer look at the super computer"
 
 <details><summary>Drop-off: 5 lines</summary>
 
 ```
-(neutral) Good day, dear sir. I come in a matter of great importance.
-- Welcome to CompuFun!
-- Tell me more and I'll see if I can help you.
-(happy) I must say I really appreciate your store! So small and out of the way. Just perfect.
-- Thanks, I guess...
-- So, how can I help you?
-(thinking) I really need to get my hard drive replaced.
-- What's wrong with it?
-	(angry) That's really none of your business! Prying like that will not get you far in life.
-	- Oh, I'm sorry. I didn't mean to pry. Just trying to do my job.
-	- Woha man, calm down.
-	(neutral) Just change the hard drive. And don't forget to throw away the old one.
-	- Don't worry we always throw away the parts we don't use.
+(neutral) It is DONE!
+- What?
+- You again...
+(irritated03) I have finally created it! THE SUPER COMPUTER!
+- Woha! How did you do that?
+- Really now...
+(problem) I just removed all the unnecessary parts and this time I succeeded!
+(irritated02) Take a look immediately!
+- O-oh, okay.
+	(irritated03) You know what! Keep it until you have time to take a closer look! I'll be back for it later!
+	- ...thanks...
 ```
 
 </details>
 
-### 0703 Office girl (no computer)
+### 0702 Office girl (no computer)
 **Comes when:** gone young entrepreneur
 
 **What this visit is for:** The Young entrepreneur was deleted on day 6: the Office girl comes without a computer, desperate.
@@ -851,7 +835,7 @@ After the evening, space and time bluescreen.
 
 </details>
 
-### 0703 Young entrepreneur (no computer)
+### 0702 Young entrepreneur (no computer)
 **Comes when:** not gone young entrepreneur
 
 **What this visit is for:** The Young entrepreneur was not deleted: he comes in the Office girl's place, without a computer, as a special dialogue event now with glitched voice. What happens is open. An idea, not decided: he stands in front of the player, and when they turn to fetch parts he is there too, and when they look right...
@@ -878,6 +862,22 @@ After the evening, space and time bluescreen.
 - Can I call someone to come pick you up? You clearly seem out of it.
 (irritated03) No one can help me now! I'm doomed! Forever sentenced to a life in poverty! All that time! It never was money! I lost it all!
 - Dude, what?
+```
+
+</details>
+
+### 0703 Skater bro (leaves the computer)
+**What this visit is for:** Noticeably corrupted. His voice is strange, and he walks in very slowly with the computer. As he sets it down, a little blood seeps out under it. "I upgraded the computer, I just want to check the function." Inside, his organs have replaced the parts: kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU); CompuFunDB doesn't list that symptom. It works: plain Cambion, nothing odd in Windows. He leaves it. Throwing the organs away and putting in new parts works too, but when the player calls, nobody answers. Blood stays on the counter for the rest of the game.
+
+**Problem:** Organ Failure. Post-it: "None"
+
+**Still missing:**
+- has no drop-off conversation.
+
+<details><summary>Phone: 0 lines</summary>
+
+```
+
 ```
 
 </details>
