@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 70beefa6. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 40c00963. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -315,7 +315,7 @@ _clear, warp 0.3_
 Mid corruption signs start.
 Closing: the CompuFun logo turns Windows blue. The lit ceiling lights black out for a moment and stutter back on, and the logo changes while they are dark. If that doesn't hide it well enough, find a better cover.
 
-**Remembers:** at closing, for the rest of the week: sign logo blue
+**Remembers:** as the day starts: sign pointer escape; at closing, for the rest of the week: sign logo blue
 
 ### 0301 Office girl (leaves the computer)
 **What this visit is for:** The Young entrepreneur pranked her: High Contrast Black. Their emails go back and forth about it; nothing leads the player there.
@@ -683,7 +683,7 @@ _clear, warp 0.8_
 
 Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same way; it stays blue.
 
-**Remembers:** as the day starts: hat guy runs cambion, sign customer x; at closing, for the rest of the week: sign logo cambion
+**Remembers:** as the day starts: hat guy runs cambion, sign customer x, sign pointer escape is false; at closing, for the rest of the week: sign logo cambion
 
 ### 0601 Young entrepreneur (leaves the computer)
 **What this visit is for:** The deletion event. A Win95 [x] floats over him all of day 6, also when he picks up, and only that day. A click deletes him: he and his computer vanish (also from the counter) and are never mentioned again, except at the end. His voice glitches with Cambion.
