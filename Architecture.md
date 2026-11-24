@@ -26,7 +26,7 @@ The game draws three pictures, called buffers, and puts them together in the win
 | Buffer | Size | What it shows |
 | --- | --- | --- |
 | **Main buffer** | the window, at full resolution (design size 1920 × 1080) | the world buffer scaled up, the UI on top, and in the Screen View and CompuFunDB the sharp screen buffer on the 3D monitor |
-| **World buffer** | 480 × 270, fixed | the 3D room with the PSX look |
+| **World buffer** | 480 × 270 (on mobile, grows with the screen's shape) | the 3D room with the PSX look |
 | **Screen buffer** | 640 × 480 (VGA), fixed, one per monitor | the bench screen: the Win95 desktop of the customer's computer; the work computer: CompuFunDB in DOS |
 
 ```mermaid
@@ -40,6 +40,7 @@ flowchart LR
 - **The world buffer** has a fixed size, so the PSX feel is the same in every window. The main buffer scales it up with sharp pixels: 4 × in 1080p, 8 × at 4K. In a window where the scale is not a whole number, the pixels are a little uneven, or we add black bars.
 - **The screen buffer** has the size of the Win95 desktop. Each monitor that the player zooms into has one, and one `ui/screen_view.tscn` that shows it; its inspector says which monitor and which scene runs in it. In the close-up, the main buffer lays a sharp copy of it over the screen of the 3D monitor, at a whole-number scale: 2 × in 1080p, 4 × at 4K. A window that is too small scales it down.
 - **For now we design for a 1080p window.** Other window sizes and the size of the itch.io frame come later.
+- **Phones and tablets fill the screen.** Desktop and web show the 16:9 picture with black bars. On mobile the picture grows in the screen's extra direction: the world buffer grows with it at the same 4 × (480 × 330 on a folded iPhone Duo), and every view shows its whole 16:9 picture and more, above and below on a taller screen, at the sides on a wider one. The game turns with the device in both landscape directions. The details are in the repo, `docs/ios.md`.
 - **Renderer:** GL Compatibility (already set). The web build needs it. It has no decals, no SDFGI and no volumetric fog.
 
 The PSX look is two small shaders in `Godot/shaders/`:
