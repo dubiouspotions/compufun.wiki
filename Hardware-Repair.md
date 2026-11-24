@@ -17,7 +17,7 @@ Every computer has seven places. Each takes one part; the two RAM slots both tak
 | GPU (graphics card) | in a slot of the motherboard | – |
 | Hard drive | in a drive bay | – |
 
-A part goes in only when the part that it sits on is in: the motherboard first, then the CPU, then the fan.
+A part goes in only when the part that it sits on is in: the motherboard first, then the CPU, then the fan. The Hardware Puzzle lifts that rule (`Problem.any_order`), so the fan can go in before a missing CPU (Mascolls, #312, #314).
 
 ## A repair, step by step
 
@@ -31,7 +31,7 @@ A part goes in only when the part that it sits on is in: the motherboard first, 
 5. Get a new part from the storage room: turn left, click the storage door, and click the tray of that part on the parts desk. The trays never run out. With an unused part in your hand (one from storage that has not been in a computer), click its tray, or drag the part onto it, to put it back (#95). A part that was in a computer can't go back; it goes in the trash.
 6. Put the new part in. Click the side panel behind the case to put it back on, screw its two screws in, click the screwdriver's outline to stand the computer up, and switch it on.
 
-What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it in its empty place. The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. A screw that can turn beats a yellow ring; an empty screw hole shows dark, beats the same ring and shows a ghost screw (Mascolls, #196). Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
+What the player can use now has a thin pulsing outline that follows its shape (a part, a screw, the side panel), and where the part in the hand can go shows a see-through ghost of it in its empty place. While the case is open, every other empty place shows a faint white ghost of the part that belongs there, through any part on top (#312). The one under the mouse turns light blue. Over a screw the screwdriver fades in and hovers until the click. A screw that can turn beats a yellow ring; an empty screw hole shows dark, beats the same ring and shows a ghost screw (Mascolls, #196). Only the computer that the player works on lies down; an open computer that they leave stands until they come back, so two computers never lie over each other.
 
 ## When the hardware is fixed
 
@@ -60,7 +60,7 @@ A problem can leave something in the computer that doesn't belong there (`Proble
 
 A problem can say that the customer tampered with the hardware (Hardware Puzzle, Hat Guy, day 5):
 
-- **Misplaced pieces** (`Problem.misplaced`): a part lies askew on a place that doesn't take it, and that place stays empty until the player lifts the part off. Its own place starts empty, so every part needs another lifted first, and the mat holds them meanwhile. A part never goes into a place of another kind.
+- **Misplaced pieces** (`Problem.misplaced`): a part lies askew on a place that doesn't take it. Its own place starts empty. The place under it still takes its own part, which goes in underneath, and a misplaced part goes straight from where it lies to its own place, so no part blocks another (Mascolls, #312). A part never goes into a place of another kind.
 - **A missing part** (`Problem.missing_part`): one place that takes it starts empty, and no piece of it is anywhere; the player takes a new one from the storage. Hat Guy took his CPU (Mascolls may change which).
 
 A computer with misplaced pieces rattles as it tips over or stands up, so the player hears that something is loose before opening it. When the side panel comes off, the misplaced pieces drop a few centimetres onto the case and the board, clunk, and lie still after about a second; only then can they be taken.
