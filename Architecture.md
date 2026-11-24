@@ -139,7 +139,7 @@ The data is Godot resources and story files. Each resource type is a script with
 | `VoiceMood` | mood | how a line in that mood is said: the speed, the pitch, the pitch swing and more settings, such as strain | `Godot/voices/moods/` |
 | `VoiceEffect` | effect | an effect such as a corruption: a base, an alternate and a curve over the line | `Godot/voices/effects/` |
 | `Conversation` | conversation | the moment (drop-off, pick-up, phone, event), the brief, once or not, the voice effect, and what a `Reply` holds | in the errand's story file |
-| `CallOuts` | call-outs | the lines a waiting customer calls out while the player looks elsewhere, in sets: a customer's first set whose day, daypart and flags match plays, else their untagged set, else everyone's (#246) | `story/callouts/<customer>.callouts`, `everyone.callouts` |
+| `CallOuts` | call-outs | the lines a waiting customer calls out while the player looks elsewhere, in sets: a customer's first set whose day, daypart and flags match plays, else their untagged set, else everyone's (#246); a set tagged `[with everyone]` adds everyone's lines after its own | `story/callouts/<customer>.callouts`, `everyone.callouts` |
 | `Choice` | thing that the player can say | the player's line, the condition, the customer's answers (`Reply`), and what follows them: below the list (`-`), the same list again (`+`) or the end | in the errand's story file |
 | `Reply` | answer to a choice | the condition, the flags it sets, the lines (text and mood), the player's next choices, and what follows the list | in the errand's story file |
 | `Condition` | condition | the days (from, to), the flags that must be set, the flags that must not be set | in the file that uses it |
