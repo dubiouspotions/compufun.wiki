@@ -236,7 +236,7 @@ Another developer designs and builds the Win95 interface ([[Win95 interface]]). 
 
 The bench's screen buffer runs `ui/bench_screen.tscn`, which shows `win95/win95.tscn` of the connected job; the bench screen has it as an inspector field.
 
-Two details for the code: the screen buffer updates always, also when the Screen View is closed, so the 3D monitor stays live. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
+Two details for the code: the screen buffer updates while something draws it, the 3D monitor or the Screen View, so the 3D monitor stays live and a monitor out of sight costs nothing. `main.tscn` gives the monitor the texture at the start, because a `ViewportTexture` in `shop.tscn` cannot point to a viewport in another scene.
 
 ## The game state and the loop
 
