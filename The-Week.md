@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 60c8d294. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 0cc7b919. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -642,7 +642,7 @@ Closing: the posters jump off the walls like the Solitaire win, then it gets dar
 ### 0503 Nice guy (leaves the computer)
 **What this visit is for:** A calm errand. The Skater picks up his defragged computer this evening, with a special dialogue: he is hooked and needs it back.
 
-**Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
+**Problem:** Bad Gpu. Post-it: "Blue screen of death"
 
 <details><summary>Drop-off: 6 lines</summary>
 
