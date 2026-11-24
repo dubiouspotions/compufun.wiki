@@ -201,7 +201,7 @@ The corruption signs ([[In-world ‐ Corruption Signs]]) are Cambion's changes t
 - **A sign finds what it changes by group,** so it does not live inside that scene: `logo_signs`, `door_bell`, `shop_glass`, `shop_poster`, `trash_can`, `storage_room`, `book_spot`, `desk_mouse`, `alley_buildings`, `world_post`, `ui_layer`, `dialogue_overlay`, `shop_text` (the post-its and the calendar), `pipedream`, `job_slots` (the counter slots, for the blood under a computer), `win95_wordpads`, `solitaire_posters` (the sheets of `posters_bounce`). A sign keeps its own pictures and sounds in `Godot/corruption/<id>/`.
 - **A sign converges.** Every change of the game state shows the sign's current stage again, and stage 0 puts the shop back as it was.
 - **The logo changes in the dark.** When `logo_blue` or `logo_cambion` starts during play, the lit ceiling lights black out for a moment and stutter back on, and the logo changes while they are dark; after a jump (a new day, a restore) it shows at once. The dark time is `cover_seconds` on the ceiling light.
-- A computer runs Win95 Cambion while its customer's flag `<customer>_runs_cambion` is set (`Game.runs_cambion`). The [x] (`customer_x`) is a one-off: it shows only over the customer that its scene names (`target`, the young entrepreneur) while its flag is set, and a click sets `gone_<customer>`.
+- A computer runs Win95 Cambion while its customer's flag `<customer>_runs_cambion` is set (`Game.runs_cambion`); its System > General then shows Cambion's build, 4.06.6612 ([[Storyline]]). The [x] (`customer_x`) is a one-off: it shows only over the customer that its scene names (`target`, the young entrepreneur) while its flag is set, and a click sets `gone_<customer>`.
 
 ### The ceiling mouse (an easter egg)
 
