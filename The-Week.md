@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 850beb94. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 3c8a45c6. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -514,7 +514,7 @@ _clear, warp 0.45_
 ### 0403 Skater bro (leaves the computer)
 **What this visit is for:** His computer runs Cambion. He leaves it for a defrag, which finishes in the afternoon of day 5.
 
-**Problem:** Defrag. Post-it: "Mouse glitches"
+**Problem:** Defrag. Post-it: "Computer is sluggish"
 
 <details><summary>Drop-off: 5 lines</summary>
 
@@ -523,7 +523,7 @@ _clear, warp 0.45_
 + How's the board?
 	(happy) Rad. Learned a new trick yesterday.
 + So, what's your problem?
-	(problem) The mouse is all jumpy now, it sticks and then skips across the screen.
+	(problem) Everything's just slow and sucks, man. Can't even watch my pics without waiting for ages.
 	+ Is the whole computer slow?
 		(thinking) Kinda, yeah. Everything takes forever to open.
 	- OK, leave it with me. [end]
