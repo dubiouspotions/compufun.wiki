@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 8fe8a451. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit befa6317. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-2 things are still missing in the week; each visit lists its own.
+3 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -723,7 +723,7 @@ Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same 
 ### 0602 Top hat man (leaves the computer)
 **What this visit is for:** A rich mogul (Cole Vanderbilt on his computer). He wants his hard drive replaced, won't say what's wrong with it, and insists that the old one is thrown away.
 
-**Problem:** Broken Hard Drive. Post-it: "Blue screen of death"
+**Problem:** Replace Hard Drive. Post-it: "Replace the hard drive"
 
 <details><summary>Drop-off: 5 lines</summary>
 
