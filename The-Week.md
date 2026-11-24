@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 0cf6e92e. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 8fe8a451. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 2 things are still missing in the week; each visit lists its own.
 
@@ -780,7 +780,7 @@ _clear, warp 1.0_
 The ending times. The week ends after it, so anything goes.
 After the evening, space and time bluescreen.
 
-**Remembers:** as the day starts: sign customer x is false, sign win phone; at closing, for the rest of the week: sign pointer escape is false
+**Remembers:** as the day starts: sign customer x is false, sign win phone, sign pipedream; at closing, for the rest of the week: sign pointer escape is false
 
 ### 0701 Hat guy (leaves the computer)
 **What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!"
