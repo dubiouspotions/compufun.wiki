@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 3d905bee. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 70beefa6. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -779,7 +779,7 @@ _clear, warp 1.0_
 The ending times. The week ends after it, so anything goes.
 After the evening, space and time bluescreen.
 
-**Remembers:** as the day starts: sign customer x is false
+**Remembers:** as the day starts: sign customer x is false, sign win phone
 
 ### 0701 Skater bro (leaves the computer)
 **What this visit is for:** Noticeably corrupted. His voice is strange, and he walks in very slowly with the computer. As he sets it down, a little blood seeps out under it. "I upgraded the computer, I just want to check the function." Inside, his organs have replaced the parts: kidneys (RAM), heart (motherboard), lungs (fan), liver (GPU), brain (hard drive), spleen (CPU); CompuFunDB doesn't list that symptom. It works: plain Cambion, nothing odd in Windows. He leaves it. Throwing the organs away and putting in new parts works too, but when the player calls, nobody answers. Blood stays on the counter for the rest of the game.
