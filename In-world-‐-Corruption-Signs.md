@@ -8,8 +8,7 @@ When an idea below gets its scene, take it off this page.
 
 Late (clearly affected, no questions), day 5 to 7:
 
-- The phone is replaced by a 3D model of the phone on the modem icon from Windows settings:
-<img width="101" height="82" alt="image" src="https://github.com/user-attachments/assets/192c33ba-f153-4d20-a8cf-613f056866d8" />
+(none right now)
 
 ## Not placed in the week yet
 
