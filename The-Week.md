@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 80d2b33d. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 9085f942. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-3 things are still missing in the week; each visit lists its own.
+1 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -70,7 +70,7 @@ _clear, warp 0.0_
 
 + Can you think of anything else that might help me diagnose the issue?
 	(thinking) I guess it was a little hot when I unplugged it to bring it over.. I figured it was my cat Loka.
-	(happy) She tends to sleep on the box while I'm on the computer.
+	(happy) She tends to sleep on the box while I'm at the computer.
 - I'll take a look. Just leave it here and I'll call you when it's ready for pickup!
 	(happy) Dope! I appreciate it! Catch you on the flipside!
 	- Have a FUNtastic day!
@@ -250,18 +250,39 @@ Early corruption signs start: small and flashy, never obvious.
 
 **Problem:** Bootfloppy. Post-it: "Computer doesn't start - just a bunch of text"
 
-<details><summary>Drop-off: 5 lines</summary>
+<details><summary>Drop-off: 7 lines</summary>
 
 ```
 (neutral) Hello. Do you do business computers?
-+ What's your business?
+- What's your business?
 	(happy) Import and export. Mostly import. Okay, mostly ideas, so far.
-+ So, what's your problem?
-	(problem) My computer won't start. It just shows a bunch of text, something about a disk.
-	+ Did you put a floppy in?
-		(thinking) Just some software a guy gave me. Business stuff. Very cutting edge.
-	- OK, leave it with me. [end]
-		(neutral) Great. Time is money, you know.
+- We do all sorts of computers.
+	(thinking) Of course you do. Anything else would have been a bad business decision.
+
+- So, what is your problem?
+- Well...
+(problem) My computer won't start. It just shows a bunch of text, something about a disk.
+- Did you put a floppy in?
+(thinking) Just some software a guy gave me. Business stuff. Very cutting edge.
+- OK, leave it with me.
+(happy) Great. I'd really appreciate it if you fixed it as soon as possible. You'd really do me a solid there.
+(irritated01) Time is money, you know.
+- So I've heard...
+```
+
+</details>
+
+<details><summary>Pick-up: 3 lines</summary>
+
+```
+(happy) That was quick! You sure seems to know what's essential for running a successful business!
+- It was quite an easy fix actually.
+- Just doing my job.
+(neutral) Still! I see unleashed potential!
+- Oh, really?
+- What does that even mean?
+(neutral) I have to run! But you should come to our business after work sometime!
+- ...sure...
 ```
 
 </details>
@@ -432,8 +453,35 @@ _clear, warp 0.45_
 
 **Problem:** Email Virus. Post-it: "CD-tray keeps on opening and closing"
 
-**Still missing:**
-- has no drop-off conversation.
+<details><summary>Drop-off: 5 lines</summary>
+
+```
+(neutral) Hello. New day, new obstacles to overcome on the path to success.
+- Oh, I can see your computer is acting up again.
+- That is not normal behavior.
+(problem) Yeah. I mean, I can't concentrate when the CD tray is going in and out all the time. And every time I connect to the internet the mouse moves around by itself.
+- That sounds really weird. Did you change anything lately?
+(thinking) I didn't change a thing! Except maybe my future. I got this email with an excellent business opportunity so I'm now waiting to hear back from them.
+- Sounds like you will have a brilliant future...
+- Maybe an email virus then...
+(neutral) Well, I trust you to take care of it!
+(irritated01) And as I like to say: Time is money!
+- I know, I know.
+```
+
+</details>
+
+<details><summary>Pick-up: 2 lines</summary>
+
+```
+(irritated02) Now let's hope this was the last time I get interrupted on my mission for greatness.
+- Fingers crossed.
+- Just don't click on things you do not know what they are and you'll be fine.
+(happy) Nice chatting with you but I have no time to waste! See you at the after work!
+- ... when is it even?
+```
+
+</details>
 
 ### 0402 Handsome dude (leaves the computer)
 **What this visit is for:** A jock who doesn't care about computers, but his colleague at work has a cool screensaver, and he wants it too. The fix is the Pipes. No Cambion.
@@ -642,8 +690,34 @@ Closing: the CompuFun logo reads CambIon, hidden by the ceiling lights the same 
 
 **Problem:** Gpu Overheating. Post-it: "Visual artifacting"
 
-**Still missing:**
-- has no drop-off conversation.
+<details><summary>Drop-off: 4 lines</summary>
+
+```
+(irritated02) I didn't think we'd meet again so soon but as you understand there are things hindering my way to the millions.
+- What's wrong this time?
+- Millions? Of... dollars?
+(problem) Just start it and you'll see what's wrong.
+(irritated03) Everything is glitching and it just disturbs my workflow!
+- Okay, I'll take a look!
+(happy) Great! And as I like to say...
+- Time is money. Yeah, I know, I know.
+```
+
+</details>
+
+<details><summary>Pick-up: 3 lines</summary>
+
+```
+(angry) Give me that! I have no time to waste! Fame and fortune awaits!
+- Woha! Take it easy man. I've fixed the error.
+- I think I found the issue. It should work now.
+(irritated03) I sure hope so because I have no time for these technical shenanigans trying to deprive me of my glorious future.
+- ...
+(irritated03) TIME IS MONEY!!!
+- ...bye.
+```
+
+</details>
 
 ### 0602 Hat guy (leaves the computer)
 **What this visit is for:** Newly infected. He only wants to show off his "super computer": "I just removed all the unnecessary parts and this time I succeeded!" Opened, it has no parts and runs anyway, on Cambion. He leaves it with the player: "Keep it until you have time to take a closer look! I'll be back for it later!"
@@ -785,10 +859,26 @@ After the evening, space and time bluescreen.
 
 **Problem:** none
 
-<details><summary>Drop-off: 0 lines</summary>
+<details><summary>Drop-off: 8 lines</summary>
 
 ```
-
+(neutral) You never came to the after work...
+- Uh, you didn't tell me when and where it was.
+- What after work?
+(problem) I thought I could trust you. Turns out you can't trust anyone. It is so lonely at the top.
+- Dude. Are you alright?
+	(angry) I've wasted so much time. And thereby also so much money!
+- Hey. All is going to be okay.
+	(angry) I've wasted so much time. And thereby also so much money!
+- Money and fame isn't everything you know.
+	(angry) Don't you DARE!
+	- Sorry! I was just trying to make you feel better!
+		(irritated03) The ONLY thing worth more than money is TIME!
+(thinking) Depending on the conversion rate that is. If time is money, what currency are we even talking about? All my calculations. Are they wrong...?
+- Dude, you make no sense.
+- Can I call someone to come pick you up? You clearly seem out of it.
+(irritated03) No one can help me now! I'm doomed! Forever sentenced to a life in poverty! All that time! It never was money! I lost it all!
+- Dude, what?
 ```
 
 </details>
