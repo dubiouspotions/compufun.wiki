@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit e7766562. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit dee40a9b. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -90,20 +90,6 @@ _clear, warp 0.0_
 - You're welcome! Have a funtastic day!
 - No biggie. Stay safe!
 (neutral) Peace out! [leaving]
-```
-
-</details>
-
-<details><summary>Event: 5 lines (Placeholder for the writers: he pops up too early to ask whether his computer is done.)</summary>
-
-```
-brief: Placeholder for the writers: he pops up too early to ask whether his computer is done.
-(happy) Yo! Is my computer done yet?
-- Not yet. I'll call you when it's ready.
-	(neutral) Aw, man. Okay, okay.
-- You only just left!
-	(thinking) Time flies when you're shredding, dude.
-(neutral) Later, dude! [leaving]
 ```
 
 </details>
@@ -541,6 +527,20 @@ _clear, warp 0.45_
 		(thinking) Kinda, yeah. Everything takes forever to open.
 	- OK, leave it with me. [end]
 		(happy) Cool. Call me, dude.
+```
+
+</details>
+
+<details><summary>Event: 5 lines (Placeholder for the writers: he pops up too early to ask whether his computer is done; the defrag runs until day 5.)</summary>
+
+```
+brief: Placeholder for the writers: he pops up too early to ask whether his computer is done; the defrag runs until day 5.
+(happy) Yo! Is my computer done yet?
+- Not yet. I'll call you when it's ready.
+	(neutral) Aw, man. Okay, okay.
+- You only just left!
+	(thinking) Time flies when you're shredding, dude.
+(neutral) Later, dude! [leaving]
 ```
 
 </details>
