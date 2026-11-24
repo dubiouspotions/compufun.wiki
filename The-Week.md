@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 8bfef210. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 293afcbd. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 3 things are still missing in the week; each visit lists its own.
 
@@ -366,7 +366,7 @@ Closing: the CompuFun logo turns Windows blue. The lit ceiling lights black out 
 ### 0302 Hat guy (leaves the computer)
 **What this visit is for:** He thinks he is an expert, won't listen, and breaks his own computer: he removed ".exe" from every program in the Windows folder, where Win95 keeps them, so nothing starts. He is grumpy at pickup. A choice there: "Someone removed all the .exe." "Well, I did that." The player can tell him what they think of that.
 
-**Problem:** Noimages. Post-it: "Can't open images"
+**Problem:** Noimages. Post-it: "Can't open files or programs"
 
 <details><summary>Drop-off: 6 lines</summary>
 
