@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit f02e5cf5. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit aa5861c4. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -137,23 +137,24 @@ _clear, warp 0.0_
 
 **Problem:** Bad Ram. Post-it: "Stops before Windows starts"
 
-<details><summary>Drop-off: 7 lines</summary>
+<details><summary>Drop-off: 8 lines</summary>
 
 ```
 (neutral) Hello! Have you got a minute?
 - Busy day?
 	(neutral) Always. The newsletter doesn't write itself.
 - Nice button. What's it for?
-	(happy) Saving the old park from the parking lot people. Sign our petition sometime!
-
-- So, what's your problem?
-	(problem) My computer counts up its memory, and then it just stops.
-	(thinking) I think it's something with the RAM.
-	(neutral) I would do it myself but...
-	- I get it, there's so much to do out there.
+	(happy) Saving the old park from the asphalt overlords. You should sign our petition!
+- Right. So, computer problems?
+	(problem) Yes. On boot, BIOS fails POST. Somewhere in the 8M range.
+	(thinking) Most likely RAM, but it could be the mobo I suppose, a weak trace or a blown cap...
+	(neutral) I'd fix it myself. No time, no spares. Gotta get to my research.
 	- I'll take care of it for you.
-	(neutral) I need it for the newsletter, so please be quick.
-	- I'll do my best. Have a Funtastic day!
+	- Uh... POST...? It's fine, I'll fix it.
+	- Research...?
+		(irritated02) Something about a distro. It's... I'm investigating.
+	(neutral) I need my box for the newsletter, so please be quick.
+	- I'll do my best. Have a FUNtastic day!
 ```
 
 </details>
@@ -161,12 +162,12 @@ _clear, warp 0.0_
 <details><summary>Pick-up: 4 lines</summary>
 
 ```
-(neutral) It starts again? Wonderful.
+(neutral) It POSTs? Wonderful.
 - Happy I could help.
 	(neutral) Was it the new memory?
 	- Yeah.
 - That upgrade...
-(irritated02) Yeah, I figured. I'll have a word with my nephew.
+(irritated02) Yeah, I figured. Next time I'm not getting parts off of DALnet.
 - Maybe come back here next time you need an upgrade and I'll throw in a discount for you.
 	(happy) Thanks dude. I'll keep that in mind.
 	- Take care now.
