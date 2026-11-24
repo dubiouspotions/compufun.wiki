@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit e69acf62. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit bfa276cd. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -511,7 +511,7 @@ _clear, warp 0.45_
 </details>
 
 ### 0403 Skater bro (leaves the computer)
-**What this visit is for:** His computer runs Cambion. He leaves it for a defrag, which finishes on the evening of day 5.
+**What this visit is for:** His computer runs Cambion. He leaves it for a defrag, which finishes in the afternoon of day 5.
 
 **Problem:** Defrag. Post-it: "Mouse glitches"
 
