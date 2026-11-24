@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit a2a365b1. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 40c6af47. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 1 things are still missing in the week; each visit lists its own.
 
@@ -326,7 +326,7 @@ Closing: the CompuFun logo turns Windows blue. The lit ceiling lights black out 
 <details><summary>Drop-off: 8 lines</summary>
 
 ```
-(neutral) Hey mr I.T.-guy! Nick from work recommended this place. I have NO IDEA what happened but I need URGENT help!
+(neutral) Hey mr I.T -guy! Nick from work recommended this place. I have NO IDEA what happened but I need URGENT help!
 - Welcome to Compufun! I'll do my best to help. Tell me more.
 	(problem) The colors are all messed up! Open it and see for yourself!
 - ... that's pretty evident.
