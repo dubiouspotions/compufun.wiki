@@ -1,6 +1,7 @@
 Every computer problem is a problem file, `Godot/story/problems/<id>.problem`: the post-it, the symptoms (each as CompuFunDB shows it, with how it shows in the game), the repair steps and notes. Its mechanics are in `Godot/problems/<id>.tres`. The format is in the repo, `docs/dialogue.md` ("A problem"). Writers edit them in the Story Lab (Dev menu, F4, in the running game); a new problem file is a problem that a developer then builds.
 
 - `Godot/story/problems/bad_ram.problem`
+- `Godot/story/problems/bad_gpu.problem` (blue screen from a faulty graphics card; the nice guy, 0503, #318)
 - `Godot/story/problems/bootfloppy.problem`
 - `Godot/story/problems/broken_hard_drive.problem`
 - `Godot/story/problems/defrag.problem`
