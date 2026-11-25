@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit af940ba0. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 92018fae. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 3 things are still missing in the week; each visit lists its own.
 
@@ -553,7 +553,7 @@ _rain, warp 0.6_
 
 RAINY DAY
 Late corruption signs start at noon.
-Closing: the posters jump off the walls like the Solitaire win, then the signs on the counter follow as it gets dark. The next morning all is normal again.
+Closing: the Open sign, then the posters jump off the walls like the Solitaire win, then the signs on the counter follow as it gets dark. The next morning all is normal again.
 
 **Remembers:** at closing, until the next morning: posters bounce
 
