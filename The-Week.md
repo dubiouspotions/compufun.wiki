@@ -1,6 +1,6 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 325955bf. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit fdd40322. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
-3 things are still missing in the week; each visit lists its own.
+2 things are still missing in the week; each visit lists its own.
 
 ## Day 1: Friday, May 31, 1996
 _clear, warp 0.0_
@@ -99,7 +99,7 @@ _clear, warp 0.0_
 
 **Problem:** No Sound. Post-it: "Can't hear sounds"
 
-<details><summary>Drop-off: 5 lines</summary>
+<details><summary>Drop-off: 7 lines</summary>
 
 ```
 (neutral) Good day.
@@ -113,6 +113,10 @@ _clear, warp 0.0_
 	- OK, leave it with me.
 		(neutral) I need it for the tax returns, so fingers crossed it's an easy fix.
 		- I'll call you as soon as I've fixed it. Have a Funtastic day!
+	- You asked Clippy how to fix your sound?
+		(problem) But he's always so helpful! I ask him questions all the time!
+		- Well, he won't be able to help you in this case. But I should be! I'll call you when the problem i sorted! Have a Funtastic day!
+(neutral) ...
 ```
 
 </details>
@@ -847,26 +851,21 @@ After the evening, space and time bluescreen.
 
 **Problem:** none
 
-<details><summary>Drop-off: 8 lines</summary>
+<details><summary>Drop-off: 5 lines (He should only ask if the player has upgraded their Os in scary ways.)</summary>
 
 ```
-(neutral) You never came to the after work...
-- Uh, you didn't tell me when and where it was.
-- What after work?
-(problem) I thought I could trust you. Turns out you can't trust anyone. It is so lonely at the top.
-- Dude. Are you alright?
-	(angry) I've wasted so much time. And thereby also so much money!
-- Hey. All is going to be okay.
-	(angry) I've wasted so much time. And thereby also so much money!
-- Money and fame isn't everything you know.
-	(angry) Don't you DARE!
-	- Sorry! I was just trying to make you feel better!
-		(irritated03) The ONLY thing worth more than money is TIME!
-(thinking) Depending on the conversion rate that is. If time is money, what currency are we even talking about? All my calculations. Are they wrong...?
-- Dude, you make no sense.
-- Can I call someone to come pick you up? You clearly seem out of it.
-(irritated03) No one can help me now! I'm doomed! Forever sentenced to a life in poverty! All that time! It never was money! I lost it all!
-- Dude, what?
+brief: He should only ask if the player has upgraded their Os in scary ways.
+(neutral) YOu nEeD to uPDaTE
+- Uhm, sorry.. What?
+	(neutral) DoN'T fORgeT to UpDaTE yUOr oS
+	- My OS? What are you talking about? Are you hurt?
+		(irritated03) UpDaTE yUOr oS uPDaTE UPdatEUPDATEupdateOsOsososososososososososoooooooooo
+		- Whoa - Calm down! [end]
+- My Os? We just run an old database here..
+	(neutral) UpDaTE yUOr oS You NeEd tO
+	- Are you ok?
+		(irritated03) uPDaTE uPdATE OoooooS UpDaaatE [look left]
+		- Are you alright? Do you need medical attention or something? [end]
 ```
 
 </details>
@@ -878,6 +877,19 @@ After the evening, space and time bluescreen.
 
 **Still missing:**
 - has no drop-off conversation.
+
+<details><summary>Phone: 3 lines (That cambion has taken over the mind of Skater bro enough for him to give his organs to the computer.)</summary>
+
+```
+brief: That cambion has taken over the mind of Skater bro enough for him to give his organs to the computer.
+(irritated01) I've updated my OS. I'm it. It's me. It's so fast now.
+- Wow, man - Are you ok? Is that blood?
+	(irritated03) The computer was to slow. But I figured it out! It needed more! More everything! I need it to go faster and it needed parts. I gave it parts. Parts of me.. So it could go faster!
+	- What are you talking about? Parts of you? What the hell have you done!?
+		(irritated01) I.. I'm a little tired. I'm going to go away and lay down now. I am slowing. But the computer is fast now. The OS can run free.
+```
+
+</details>
 
 <details><summary>Phone: 0 lines</summary>
 
