@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit eeda984e. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 65f611c2. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 2 things are still missing in the week; each visit lists its own.
 
@@ -50,7 +50,7 @@ _clear, warp 0.0_
 </details>
 
 ### 0102 Skater bro (leaves the computer)
-**What this visit is for:** His computer runs Cambion: the calculator answers 666 to every sum (the Calc666 bug, secret). Nothing points the player there; they find it by chance.
+**What this visit is for:** His computer runs Cambion: like every Cambion computer's, its calculator answers 666 to every sum (the Calc666 bug, secret). Nothing points the player there; they find it by chance.
 
 **Problem:** Dust Overheat. Post-it: "Windows starts and turns off"
 
