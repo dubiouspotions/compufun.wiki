@@ -17,7 +17,7 @@ Every computer has seven places. Each takes one part; the two RAM slots both tak
 | GPU (graphics card) | in a slot of the motherboard | – |
 | Hard drive | in a drive bay | – |
 
-A part goes in only when the part that it sits on is in: the motherboard first, then the CPU, then the fan. The Hardware Puzzle lifts that rule (`Problem.any_order`), so the fan can go in before a missing CPU (Mascolls, #312, #314).
+A part goes in only when the part that it sits on is in: the motherboard first, then the CPU, then the fan. The Hardware Puzzle keeps it too: the fan won't go in over its empty CPU socket; the hand rattles and a see-through ghost CPU shows in the socket for a moment (#384, which replaced the `any_order` exception of #312 and #314).
 
 ## A repair, step by step
 
