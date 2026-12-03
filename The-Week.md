@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit f53eb790. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit f75003ac. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 2 things are still missing in the week; each visit lists its own.
 
@@ -865,7 +865,7 @@ brief: He should only ask if the player has upgraded their Os in scary ways.
 - My Os? We just run an old database here..
 	(neutral) UpDaTE yUOr oS You NeEd tO
 	- Are you ok?
-		(irritated03) uPDaTE uPdATE OoooooS UpDaaatE [look left]
+		(irritated03) uPDaTE uPdATE OoooooS UpDaaatE
 		- Are you alright? Do you need medical attention or something? [end]
 ```
 
