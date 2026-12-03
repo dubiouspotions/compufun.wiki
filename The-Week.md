@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 10753869. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit b004066b. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 2 things are still missing in the week; each visit lists its own.
 
@@ -149,6 +149,7 @@ _clear, warp 0.0_
 	(neutral) Always. The newsletter doesn't write itself.
 - Nice button. What's it for?
 	(happy) Oh, this? It's just a group a couple of my friends online and me are part of. You probably haven't heard of it. We fight for online freedom.
+
 - Right. So, computer problems?
 	(problem) Yes. On boot, BIOS fails POST. Somewhere in the 8M range.
 	(thinking) Most likely RAM, but it could be the mobo I suppose, a weak trace or a blown cap...
