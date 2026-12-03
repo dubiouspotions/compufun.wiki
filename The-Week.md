@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit a87ab0ec. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit eeda984e. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 2 things are still missing in the week; each visit lists its own.
 
@@ -876,10 +876,7 @@ brief: He should only ask if the player has upgraded their Os in scary ways.
 
 **Problem:** Organ Failure. Post-it: "None"
 
-**Still missing:**
-- has no drop-off conversation.
-
-<details><summary>Phone: 3 lines (That cambion has taken over the mind of Skater bro enough for him to give his organs to the computer.)</summary>
+<details><summary>Drop-off: 3 lines (That cambion has taken over the mind of Skater bro enough for him to give his organs to the computer.)</summary>
 
 ```
 brief: That cambion has taken over the mind of Skater bro enough for him to give his organs to the computer.
