@@ -1,4 +1,4 @@
-The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 214abb9f. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
+The week, day by day: who comes, what each visit is for, and what is said. CI builds this page from the story files in the repo (`Godot/story/`) on every push to `main`, from commit 19dcab88. Don't edit it here: edit the week in the Story Lab (F4 in the running game). The writers' guide is [[Writing Dialogue and Planning the Week]].
 
 2 things are still missing in the week; each visit lists its own.
 
@@ -45,6 +45,16 @@ _clear, warp 0.0_
 (trust) DON'T BOTHER ME ABOUT THEM! [voice angry]
 (bye) I'll be on the playa, specifically not thinking of you or FUGGING CompuFun! [voice irritated02]
 (bye) See ya in seven days sucker! Adios! [voice happy]
+```
+
+</details>
+
+<details><summary>Skip: 1 lines</summary>
+
+```
+(trust) You think you're special and don't need my instructions? Suit yourself.. [voice irritated03]
+- I'm sure - I've got this. [end]
+- No, I changed my mind: Please teach me all you know, Sensei!
 ```
 
 </details>
